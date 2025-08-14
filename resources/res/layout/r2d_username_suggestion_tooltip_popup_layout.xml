@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:gravity="center" android:layout_gravity="top" android:orientation="vertical" android:id="@+id/tooltip_content_view" android:fitsSystemWindows="false" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <LinearLayout android:gravity="center" android:id="@+id/content_holder" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <androidx.appcompat.widget.LinearLayoutCompat android:orientation="vertical" android:id="@+id/suggestionLayout" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <TextView android:gravity="center_horizontal" android:id="@+id/suggestionTitle" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+            <androidx.appcompat.widget.LinearLayoutCompat android:layout_gravity="start" android:orientation="vertical" android:id="@+id/suggestions" android:layout_width="match_parent" android:layout_height="200dp" android:weightSum="3">
+                <com.pokerstars.casinog.views.MfSuggestionView android:id="@+id/firstSuggestion" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"/>
+                <com.pokerstars.casinog.views.MfSuggestionView android:id="@+id/secondSuggestion" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"/>
+                <com.pokerstars.casinog.views.MfSuggestionView android:id="@+id/thirdSuggestion" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"/>
+            </androidx.appcompat.widget.LinearLayoutCompat>
+        </androidx.appcompat.widget.LinearLayoutCompat>
+    </LinearLayout>
+</RelativeLayout>

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:height="6dp" android:width="12dp" android:viewportWidth="12" android:viewportHeight="6">
+    <path android:fillColor="@color/lp_datepicker_dropdown_arrow_color" android:pathData="M1.2381,0.1806C0.9236,-0.089 0.4501,-0.0526 0.1806,0.2619C-0.089,0.5764 -0.0526,1.0499 0.2619,1.3195L5.5119,5.8194C5.7928,6.0602 6.2072,6.0602 6.4881,5.8194L11.7381,1.3195C12.0526,1.0499 12.089,0.5764 11.8194,0.2619C11.5499,-0.0526 11.0764,-0.089 10.7619,0.1806L6,4.2622L1.2381,0.1806Z"/>
+</vector>

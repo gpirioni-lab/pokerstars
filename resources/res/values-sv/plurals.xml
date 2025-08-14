@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="exo_controls_fastforward_by_amount_description">
+        <item quantity="one">Spola framåt %d sekund</item>
+        <item quantity="other">Spola framåt %d sekunder</item>
+    </plurals>
+    <plurals name="exo_controls_rewind_by_amount_description">
+        <item quantity="one">Spola tillbaka %d sekund</item>
+        <item quantity="other">Spola tillbaka %d sekunder</item>
+    </plurals>
+    <plurals name="lp_accessibility_links">
+        <item quantity="one">%1$s länk </item>
+        <item quantity="other">%1$s länkar </item>
+    </plurals>
+    <plurals name="lp_ttr_message_days">
+        <item quantity="one"> %1$s dag</item>
+        <item quantity="other"> %1$s dagar</item>
+    </plurals>
+    <plurals name="lp_ttr_message_hours">
+        <item quantity="one"> %1$s timme</item>
+        <item quantity="other"> %1$s timmar</item>
+    </plurals>
+    <plurals name="lp_ttr_message_minutes">
+        <item quantity="one"> %1$s minut</item>
+        <item quantity="other"> %1$s minuter</item>
+    </plurals>
+    <plurals name="lp_unread_message">
+        <item quantity="one">%1$d OLÄST MEDDELANDE</item>
+        <item quantity="other">%1$d OLÄSTA MEDDELANDEN</item>
+    </plurals>
+    <plurals name="lpmessaging_ui_quick_replies_count">
+        <item quantity="one">%1$d totalt för artikel</item>
+        <item quantity="other">%1$d totalt antal artiklar</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d ny avisering</item>
+        <item quantity="other">%d nya aviseringar</item>
+    </plurals>
+    <plurals name="ua_selected_count">
+        <item quantity="one">%1$d valt</item>
+        <item quantity="other">%1$d valda</item>
+    </plurals>
+</resources>

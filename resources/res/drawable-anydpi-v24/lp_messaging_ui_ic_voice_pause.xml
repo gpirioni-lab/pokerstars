@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:height="24dp" android:width="24dp" android:viewportWidth="32" android:viewportHeight="32">
+    <path android:fillColor="#00000000" android:pathData="M12.582,9.276v14M20.73,9.276v14" android:strokeColor="@color/consumer_bubble_voice_pause_button_color" android:strokeWidth="3" android:strokeLineCap="round" android:fillType="1"/>
+</vector>

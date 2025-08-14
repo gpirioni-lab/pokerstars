@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:height="22dp" android:width="22dp" android:viewportWidth="22" android:viewportHeight="22">
+    <path android:fillColor="#000000" android:pathData="M10.9658,20.6123C17.9658,20.6123 20.9658,8.7611 20.9658,5.9464C20.9658,3.1317 16.4858,0.8602 10.9658,0.8602C5.4458,0.8602 0.9658,3.1416 0.9658,5.9464C0.9658,8.7512 3.9658,20.6123 10.9658,20.6123Z" android:strokeColor="@drawable/$ic_live_casino_shield_one__0" android:strokeWidth="1.1"/>
+    <path android:fillColor="#000000" android:pathData="M14.4658,17.6494V17.0569L12.4658,16.7211C12.4658,15.5261 12.4658,14.3113 12.4658,13.1558V7.1216L12.5258,4.0304L12.3058,3.823L8.3058,4.9983V5.6994L10.0358,5.4921V13.2052C10.0358,14.3607 10.0358,15.5755 10.0358,16.7705L7.9658,17.0569V17.6494H14.4658Z"/>
+    <path android:fillColor="#ffffff" android:pathData="M13.9658,17.1557V16.5631L11.9658,16.2273C11.9658,15.0323 11.9658,13.8176 11.9658,12.6621V6.6278L12.0258,3.5366L11.8058,3.3292L7.8058,4.5045V5.2057L9.5358,4.9983V12.7115C9.5358,13.867 9.5358,15.0817 9.5358,16.2767L7.4658,16.5631V17.1557H13.9658Z"/>
+</vector>

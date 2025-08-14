@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:height="40dp" android:width="40dp" android:viewportWidth="40" android:viewportHeight="40">
+    <path android:pathData="M30.0328207,22.2013889 L19.2057508,22.2013889" android:strokeColor="#fff" android:strokeWidth="1" android:strokeLineCap="round"/>
+    <path android:pathData="M 21.8765803 18 L 18 21.4458492 L 21.8765803 24.8916984 " android:strokeColor="#fff" android:strokeWidth="1" android:strokeLineCap="round" android:strokeLineJoin="round"/>
+    <group android:translateX="9" android:translateY="7">
+        <path android:pathData="M 0.090469598 10.4284877 L 9.57279437 0.946162975 L 19.0551191 10.4284877 " android:strokeColor="#fff" android:strokeWidth="1.14" android:strokeLineCap="round" android:strokeLineJoin="round"/>
+        <path android:pathData="M2.10351873,11.5 L2.10351873,20.48114 C2.10351873,20.9487538 2.43988251,21.3278538 2.8547819,21.3278538 L6.97394449,21.3278538 L10.0179606,21.3278538 L15.04207,21.3278538 L17.04207,21.3278538 L17.04207,19" android:strokeColor="#fff" android:strokeWidth="1.14" android:strokeLineCap="round" android:strokeLineJoin="round"/>
+    </group>
+</vector>

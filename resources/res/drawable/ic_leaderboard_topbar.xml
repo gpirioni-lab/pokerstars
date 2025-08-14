@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:height="@dimen/navbar_buttons_size" android:width="@dimen/navbar_buttons_size" android:viewportWidth="250" android:viewportHeight="250">
+    <group android:translateX="7" android:translateY="7">
+        <path android:fillColor="@color/lobby_topbar_default" android:pathData="M96 178l45 0 0 -52.86316 -0.0651 0 0 -62.589472C140.93488 60.08421 139.43705 58 137.48336 58l-37.966717 0c-1.888568 0 -3.45152 1.957895 -3.45152 4.547368l0 37.957892 0 3.1579 0 74.33684L96 178Zm-4 -74l-32.086957 0C57.76087 104 56 105.94902 56 108.52676l0 64.94648C56 175.9881 57.695652 178 59.913043 178L92 178 92 104Zm88.8061 69.22581l0 -44.58065C180.8061 126.06452 179.12567 124 176.92819 124L145 124l0 54 32.12208 0C179.25494 178 181 176 181 173.35484l-0.1939 -0.12903z"/>
+        <path android:pathData="M236 118A118 118 0 0 1 118 236 118 118 0 0 1 0 118 118 118 0 0 1 118 0 118 118 0 0 1 236 118Z" android:strokeColor="#979797" android:strokeWidth="12"/>
+    </group>
+</vector>

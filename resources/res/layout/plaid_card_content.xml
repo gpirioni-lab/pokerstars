@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:orientation="vertical" android:background="?attr/plaidCardBackground" android:padding="@dimen/plaid_space_1x" android:layout_width="match_parent" android:layout_height="match_parent">
+    <TextView android:id="@+id/plaid_card_label" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/PlaidText.B5.Semibold"/>
+    <TextView android:id="@+id/plaid_card_title" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/PlaidText.H3.Regular"/>
+    <TextView android:id="@+id/plaid_card_detail" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/PlaidText.B3.Regular"/>
+</LinearLayout>

@@ -1,0 +1,13 @@
+package org.bouncycastle.pqc.crypto.sphincsplus;
+
+class IndexedDigest {
+    final byte[] digest;
+    final int idx_leaf;
+    final long idx_tree;
+
+    IndexedDigest(long j10, int i10, byte[] bArr) {
+        this.idx_tree = j10;
+        this.idx_leaf = i10;
+        this.digest = bArr;
+    }
+}

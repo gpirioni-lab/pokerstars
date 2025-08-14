@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="exo_controls_fastforward_by_amount_description">
+        <item quantity="one">%d초 빨리 감기</item>
+        <item quantity="other">%d초 빨리 감기</item>
+    </plurals>
+    <plurals name="exo_controls_rewind_by_amount_description">
+        <item quantity="one">%d초 되감기</item>
+        <item quantity="other">%d초 되감기</item>
+    </plurals>
+    <plurals name="lp_accessibility_links">
+        <item quantity="one">%1$s개 링크</item>
+        <item quantity="other">%1$s개 링크</item>
+    </plurals>
+    <plurals name="lp_ttr_message_days">
+        <item quantity="one">%1$s일</item>
+        <item quantity="other">%1$s일</item>
+    </plurals>
+    <plurals name="lp_ttr_message_hours">
+        <item quantity="one">%1$s시간</item>
+        <item quantity="other">%1$s시간</item>
+    </plurals>
+    <plurals name="lp_ttr_message_minutes">
+        <item quantity="one">%1$s분</item>
+        <item quantity="other">%1$s분</item>
+    </plurals>
+    <plurals name="lp_unread_message">
+        <item quantity="one">%1$d개의 읽지 않은 메시지</item>
+        <item quantity="other">%1$d개의 읽지 않은 메시지</item>
+    </plurals>
+    <plurals name="lpmessaging_ui_quick_replies_count">
+        <item quantity="one">총 %1$d개 항목</item>
+        <item quantity="other">총 %1$d개 항목</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">새 알림 %d개</item>
+        <item quantity="other">새 알림 %d개</item>
+    </plurals>
+    <plurals name="ua_selected_count">
+        <item quantity="other">%1$d개 선택됨</item>
+    </plurals>
+</resources>

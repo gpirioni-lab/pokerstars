@@ -1,0 +1,8 @@
+package com.google.android.exoplayer2.video;
+
+import com.google.android.exoplayer2.decoder.VideoDecoderOutputBuffer;
+
+@Deprecated
+public interface VideoDecoderOutputBufferRenderer {
+    void setOutputBuffer(VideoDecoderOutputBuffer videoDecoderOutputBuffer);
+}

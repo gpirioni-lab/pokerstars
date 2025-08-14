@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@+id/stacksLayout" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:id="@+id/stacksTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintLeft_toLeftOf="0" app:layout_constraintRight_toRightOf="0" app:layout_constraintTop_toTopOf="0"/>
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@+id/stacksSmallestLayout" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintLeft_toLeftOf="0" app:layout_constraintRight_toLeftOf="@+id/stacksAverageLayout" app:layout_constraintTop_toBottomOf="@+id/stacksTitle">
+            <TextView android:layout_gravity="center_horizontal" android:id="@+id/stacksSmallestValue" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <TextView android:layout_gravity="center_horizontal" android:id="@+id/stacksSmallestTitle" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        </LinearLayout>
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@+id/stacksAverageLayout" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintLeft_toRightOf="@+id/stacksSmallestLayout" app:layout_constraintRight_toLeftOf="@+id/stacksLeaderLayout" app:layout_constraintTop_toBottomOf="@+id/stacksTitle">
+            <TextView android:layout_gravity="center_horizontal" android:id="@+id/stacksAverageValue" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <TextView android:layout_gravity="center_horizontal" android:id="@+id/stacksAverageTitle" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        </LinearLayout>
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@+id/stacksLeaderLayout" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintLeft_toRightOf="@+id/stacksAverageLayout" app:layout_constraintRight_toRightOf="0" app:layout_constraintTop_toBottomOf="@+id/stacksTitle">
+            <TextView android:layout_gravity="center_horizontal" android:id="@+id/stacksLeaderValue" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <TextView android:layout_gravity="center_horizontal" android:id="@+id/stacksLeaderTitle" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</merge>

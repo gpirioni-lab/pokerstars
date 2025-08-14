@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="exo_controls_playback_speeds">
+        <item>أسرع بـ 0.25 مرة</item>
+        <item>أسرع بـ 0.5 مرات</item>
+        <item>أسرع بـ 0.75 مرة</item>
+        <item>عادية</item>
+        <item>أسرع بـ 1.25 مرة</item>
+        <item>أسرع بـ 1.5 مرة</item>
+        <item>أسرع بمرتين</item>
+    </array>
+    <array name="lp_feedback_array">
+        <item>@string/lp_feedback_1</item>
+        <item>@string/lp_feedback_2</item>
+        <item>@string/lp_feedback_3</item>
+        <item>@string/lp_feedback_4</item>
+        <item>@string/lp_feedback_5</item>
+    </array>
+    <array name="lp_message_status_accessibility_text">
+        <item>مُرسلة</item>
+        <item>مستلمة</item>
+        <item>مقروءة</item>
+        <item>غير مستلمة</item>
+        <item>جارٍ الإرسال</item>
+    </array>
+    <array name="message_receive_text">
+        <item>مُرسلة</item>
+        <item>مستلمة</item>
+        <item>مقروءة</item>
+        <item>غير مستلمة</item>
+        <item>جارٍ الإرسال</item>
+    </array>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.sumsub.sns.core.widget.SNSBackgroundView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:orientation="vertical" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.sumsub.sns.core.widget.SNSToolbarView android:id="@+id/sns_toolbar" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <com.sumsub.sns.core.widget.SNSH1TextView android:gravity="center" android:id="@+id/sns_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/sns_margin_medium" android:paddingEnd="@dimen/sns_margin_medium"/>
+        <com.sumsub.sns.core.widget.SNSSubtitle2TextView android:gravity="center" android:id="@+id/sns_subtitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sns_margin_small" android:paddingStart="@dimen/sns_margin_medium" android:paddingEnd="@dimen/sns_margin_medium"/>
+        <LinearLayout android:orientation="vertical" android:id="@+id/sns_list" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sns_margin_medium_small" android:layout_marginBottom="@dimen/sns_margin_medium" android:paddingStart="@dimen/sns_margin_medium" android:paddingEnd="@dimen/sns_margin_medium"/>
+    </LinearLayout>
+</com.sumsub.sns.core.widget.SNSBackgroundView>

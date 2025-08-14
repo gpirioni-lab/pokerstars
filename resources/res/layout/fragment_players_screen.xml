@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:layout_width="match_parent" android:layout_height="match_parent">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@+id/mainLayout" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="vertical" android:id="@+id/backgroundFrame" android:background="@color/lobby_tab_background" android:layout_width="0dp" android:layout_height="0dp" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0">
+            <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+                <LinearLayout android:orientation="horizontal" android:id="@+id/llLabelContainer" android:layout_width="match_parent" android:layout_height="wrap_content" android:weightSum="5" android:layout_alignParentTop="true">
+                    <TextView android:gravity="center" android:id="@+id/tvRankLabel" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"/>
+                    <TextView android:gravity="start" android:id="@+id/tvPlayerLabel" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="2"/>
+                    <TextView android:gravity="center" android:id="@+id/tvBountyLabel" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"/>
+                    <TextView android:gravity="center" android:id="@+id/tvChipsLabel" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"/>
+                </LinearLayout>
+                <FrameLayout android:id="@+id/flListContainer" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@+id/llLabelContainer">
+                    <androidx.recyclerview.widget.RecyclerView android:id="@+id/rvRecyclerView" android:layout_width="match_parent" android:layout_height="match_parent"/>
+                    <LinearLayout android:orientation="horizontal" android:id="@+id/llStickyItem" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="wrap_content" android:weightSum="5">
+                        <TextView android:gravity="center" android:id="@+id/tvRank" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"/>
+                        <TextView android:gravity="start" android:id="@+id/tvPlayer" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="2"/>
+                        <TextView android:gravity="center" android:id="@+id/tvBounty" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"/>
+                        <TextView android:gravity="center" android:id="@+id/tvChips" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"/>
+                    </LinearLayout>
+                </FrameLayout>
+            </RelativeLayout>
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</FrameLayout>

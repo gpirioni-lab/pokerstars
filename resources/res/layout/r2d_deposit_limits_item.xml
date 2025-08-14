@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:id="@+id/mainLayout" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <RelativeLayout android:id="@+id/rlDescription" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="50dp" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0">
+        <TextView android:textColorHighlight="@android:color/transparent" android:id="@+id/tvDetails" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentTop="true" android:layout_alignParentStart="true"/>
+    </RelativeLayout>
+    <RelativeLayout android:id="@+id/rlDepositInputContainer" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toTopOf="@+id/errorView" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toBottomOf="@+id/llSwitchContainer">
+        <EditText android:id="@+id/etFocus" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="0dp" android:layout_height="0dp"/>
+        <androidx.appcompat.widget.LinearLayoutCompat android:id="@+id/llCurrencyToggleContainer" android:layout_width="150dp" android:layout_height="30dp" android:weightSum="2" android:layout_alignParentTop="true" android:layout_centerHorizontal="true">
+            <TextView android:gravity="center" android:id="@+id/tvUserCurrency" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"/>
+            <TextView android:gravity="center" android:id="@+id/tvDefaultCurrency" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"/>
+        </androidx.appcompat.widget.LinearLayoutCompat>
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@+id/depositContainer" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@+id/llCurrencyToggleContainer">
+            <com.google.android.material.textfield.TextInputLayout android:theme="@style/AccentTheme" android:id="@+id/tilDaily" android:layout_width="0dp" android:layout_height="wrap_content" app:errorEnabled="true" app:hintEnabled="true" app:layout_constraintEnd_toStartOf="@+id/vDailyAndWeeklyDivider" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0">
+                <com.google.android.material.textfield.TextInputEditText android:id="@+id/etDaily" android:background="@android:color/transparent" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="1"/>
+            </com.google.android.material.textfield.TextInputLayout>
+            <View android:id="@+id/vDailyAndWeeklyDivider" android:layout_width="wrap_content" android:layout_height="match_parent" app:layout_constraintEnd_toStartOf="@+id/tilWeekly" app:layout_constraintStart_toEndOf="@+id/tilDaily" app:layout_constraintTop_toTopOf="0"/>
+            <com.google.android.material.textfield.TextInputLayout android:id="@+id/tilWeekly" android:layout_width="0dp" android:layout_height="wrap_content" app:errorEnabled="true" app:hintEnabled="true" app:layout_constraintEnd_toStartOf="@+id/vWeeklyAndMonthlyDivider" app:layout_constraintStart_toEndOf="@+id/vDailyAndWeeklyDivider" app:layout_constraintTop_toTopOf="0">
+                <com.google.android.material.textfield.TextInputEditText android:id="@+id/etWeekly" android:background="@android:color/transparent" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="1"/>
+            </com.google.android.material.textfield.TextInputLayout>
+            <View android:id="@+id/vWeeklyAndMonthlyDivider" android:layout_width="wrap_content" android:layout_height="match_parent" app:layout_constraintEnd_toStartOf="@+id/tilMonthly" app:layout_constraintStart_toEndOf="@+id/tilWeekly" app:layout_constraintTop_toTopOf="0"/>
+            <com.google.android.material.textfield.TextInputLayout android:id="@+id/tilMonthly" android:layout_width="0dp" android:layout_height="wrap_content" app:errorEnabled="true" app:hintEnabled="true" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toEndOf="@+id/vWeeklyAndMonthlyDivider" app:layout_constraintTop_toTopOf="0">
+                <com.google.android.material.textfield.TextInputEditText android:id="@+id/etMonthly" android:background="@android:color/transparent" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="1"/>
+            </com.google.android.material.textfield.TextInputLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </RelativeLayout>
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@+id/llSwitchContainer" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constrainedHeight="true" app:layout_constrainedWidth="true" app:layout_constraintBottom_toTopOf="@+id/rlDepositInputContainer" app:layout_constraintEnd_toEndOf="0" app:layout_constraintTop_toBottomOf="@+id/rlDescription">
+        <TextView android:id="@+id/tvSwitchLabel" android:background="@android:color/transparent" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <androidx.appcompat.widget.SwitchCompat android:theme="@style/AccentTheme" android:id="@+id/scNoLimits" android:layout_width="wrap_content" android:layout_height="36dp" android:scaleX="1.3" android:scaleY="1.3" style="@style/Widget.AppCompat.CompoundButton.Switch"/>
+    </LinearLayout>
+    <com.pokerstars.casinog.views.MfErrorView android:id="@+id/errorView" android:visibility="gone" android:layout_width="0dp" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toBottomOf="@+id/rlDepositInputContainer"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

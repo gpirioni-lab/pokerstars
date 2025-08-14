@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:id="@+id/mainLayout" android:layout_width="wrap_content" android:layout_height="match_parent">
+    <ImageView android:id="@+id/btnImageTemplate" android:layout_width="wrap_content" android:layout_height="match_parent" android:scaleType="fitCenter" android:adjustViewBounds="true"/>
+    <RelativeLayout android:gravity="center" android:id="@+id/btnTableLayout" android:layout_width="wrap_content" android:layout_height="match_parent">
+        <ImageView android:id="@+id/btnTableBg" android:layout_width="wrap_content" android:layout_height="match_parent" android:scaleType="fitCenter" android:adjustViewBounds="true" android:layout_alignStart="@+id/btnCardsLayout" android:layout_alignEnd="@+id/btnCardsLayout"/>
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@+id/btnCardsLayout" android:layout_width="wrap_content" android:layout_height="match_parent" android:divider="@drawable/divider_cards" android:showDividers="middle">
+            <com.pokerstars.casinog.views.SpriteImageView android:id="@+id/btnImage1" style="@style/TableIcon"/>
+            <com.pokerstars.casinog.views.SpriteImageView android:id="@+id/btnImage2" style="@style/TableIcon"/>
+            <com.pokerstars.casinog.views.SpriteImageView android:id="@+id/btnImage3" style="@style/TableIcon"/>
+            <com.pokerstars.casinog.views.SpriteImageView android:id="@+id/btnImage4" style="@style/TableIcon"/>
+            <com.pokerstars.casinog.views.SpriteImageView android:id="@+id/btnImage5" style="@style/TableIcon"/>
+            <com.pokerstars.casinog.views.SpriteImageView android:id="@+id/btnImage6" style="@style/TableIcon"/>
+            <TextView android:id="@+id/tvCompactTag" android:layout_width="wrap_content" android:layout_height="match_parent"/>
+        </LinearLayout>
+    </RelativeLayout>
+</FrameLayout>

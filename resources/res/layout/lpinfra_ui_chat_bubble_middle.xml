@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <com.liveperson.infra.ui.view.ui.CustomTextView android:textSize="12sp" android:textColor="#33333333" android:gravity="center" android:id="@+id/lpui_message_text" android:padding="5dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Middle bubble" app:font_name="@string/custom_font_name_conversation_feed"/>
+</LinearLayout>

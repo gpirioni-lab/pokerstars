@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="exo_controls_fastforward_by_amount_description">
+        <item quantity="one">Prasukti pirmyn %d sekundę</item>
+        <item quantity="few">Prasukti pirmyn %d sekundes</item>
+        <item quantity="many">Prasukti pirmyn %d sekundės</item>
+        <item quantity="other">Prasukti pirmyn %d sekundžių</item>
+    </plurals>
+    <plurals name="exo_controls_rewind_by_amount_description">
+        <item quantity="one">Atsukti atgal %d sekundę</item>
+        <item quantity="few">Atsukti atgal %d sekundes</item>
+        <item quantity="many">Atsukti atgal %d sekundės</item>
+        <item quantity="other">Atsukti atgal %d sekundžių</item>
+    </plurals>
+    <plurals name="lp_accessibility_links">
+        <item quantity="one">%1$s nuor.</item>
+        <item quantity="other">%1$s nuor.</item>
+    </plurals>
+    <plurals name="lp_ttr_message_days">
+        <item quantity="one">%1$s d.</item>
+        <item quantity="other">%1$s d.</item>
+    </plurals>
+    <plurals name="lp_ttr_message_hours">
+        <item quantity="one">%1$s val.</item>
+        <item quantity="other">%1$s val.</item>
+    </plurals>
+    <plurals name="lp_ttr_message_minutes">
+        <item quantity="one">%1$s min.</item>
+        <item quantity="other">%1$s min.</item>
+    </plurals>
+    <plurals name="lp_unread_message">
+        <item quantity="one">%1$d NEPERSKAITYTA ŽINUTĖ</item>
+        <item quantity="other">%1$d NEPERSKAITYTA ŽINUČIŲ</item>
+    </plurals>
+    <plurals name="lpmessaging_ui_quick_replies_count">
+        <item quantity="one">%1$d iš viso elementų</item>
+        <item quantity="other">%1$d iš viso elementų</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d naujas pranešimas</item>
+        <item quantity="few">%d nauji pranešimai</item>
+        <item quantity="many">%d naujo pranešimo</item>
+        <item quantity="other">%d naujų pranešimų</item>
+    </plurals>
+    <plurals name="ua_selected_count">
+        <item quantity="one">Pasirinkta: %1$d</item>
+        <item quantity="few">Pasirinkta: %1$d</item>
+        <item quantity="many">Pasirinkta: %1$d</item>
+        <item quantity="other">Pasirinkta: %1$d</item>
+    </plurals>
+</resources>

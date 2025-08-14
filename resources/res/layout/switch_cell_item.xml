@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:orientation="vertical" android:id="@+id/mainLayout" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <ImageView android:id="@+id/icon" android:tag="icon" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:contentDescription="@string/empty_string" android:layout_alignParentStart="true"/>
+    <RelativeLayout android:id="@+id/textLayout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_alignWithParentIfMissing="true" android:layout_marginEnd="8dp" android:layout_toStartOf="@+id/cellSwitch" android:layout_toEndOf="@+id/icon">
+        <TextView android:textAppearance="?attr/textAppearanceListItem" android:gravity="left|center_vertical|center_horizontal|center|start" android:id="@+id/title" android:tag="title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignWithParentIfMissing="true"/>
+        <TextView android:id="@+id/subtitle" android:tag="subtitle" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@+id/title" android:layout_alignWithParentIfMissing="true"/>
+    </RelativeLayout>
+    <androidx.appcompat.widget.SwitchCompat android:theme="@style/AccentTheme" android:id="@+id/cellSwitch" android:tag="switch" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_alignParentEnd="true" app:showText="false" style="@style/Widget.AppCompat.CompoundButton.Switch"/>
+</RelativeLayout>

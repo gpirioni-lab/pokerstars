@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="exo_controls_playback_speeds">
+        <item>0,25-kratna</item>
+        <item>0,5-kratna</item>
+        <item>0,75-kratna</item>
+        <item>Običajna</item>
+        <item>1,25-kratna</item>
+        <item>1,5-kratna</item>
+        <item>2-kratna</item>
+    </array>
+    <array name="lp_feedback_array">
+        <item>@string/lp_feedback_1</item>
+        <item>@string/lp_feedback_2</item>
+        <item>@string/lp_feedback_3</item>
+        <item>@string/lp_feedback_4</item>
+        <item>@string/lp_feedback_5</item>
+    </array>
+    <array name="lp_message_status_accessibility_text">
+        <item>Poslano</item>
+        <item>Dostavljeno</item>
+        <item>Prebrano</item>
+        <item>Ni dostavljeno</item>
+        <item>Pošiljanje</item>
+    </array>
+    <array name="message_receive_text">
+        <item>Poslano</item>
+        <item>Dostavljeno</item>
+        <item>Prebrano</item>
+        <item>Ni dostavljeno</item>
+        <item>Pošiljanje</item>
+    </array>
+</resources>

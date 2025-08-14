@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:background="@android:color/background_dark" android:layout_width="match_parent" android:layout_height="match_parent">
+    <FrameLayout android:id="@+id/game_view_holder_layout_base_view" android:layout_width="match_parent" android:layout_height="match_parent">
+        <org.cocos2dx.lib.ResizeLayout android:id="@+id/cocos_game_container" android:layout_width="match_parent" android:layout_height="match_parent"/>
+        <LinearLayout android:orientation="vertical" android:id="@+id/table_chat_container" android:layout_width="0dp" android:layout_height="0dp">
+            <RelativeLayout android:orientation="horizontal" android:id="@+id/table_chat_edit_text_container" android:background="#000" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <EditText android:id="@+id/table_chat_edit_text" android:background="@drawable/mppoker_edit_background_normal" android:layout_width="0dp" android:layout_height="wrap_content" android:singleLine="true" android:layout_toLeftOf="@+id/table_chat_minimize" android:layout_centerVertical="true" android:imeOptions="actionUnspecified|actionSend|flagNoExtractUi" android:layout_alignParentStart="true"/>
+                <ImageView android:id="@+id/table_chat_minimize" android:tag="minimize" android:layout_width="20dp" android:layout_height="25dp" android:layout_marginLeft="5dp" android:layout_marginRight="5dp" android:layout_centerVertical="true" android:rotation="180" android:layout_alignParentEnd="true"/>
+            </RelativeLayout>
+        </LinearLayout>
+        <RelativeLayout android:layout_gravity="bottom" android:id="@+id/hand_history_container" android:background="#000" android:paddingLeft="15dp" android:paddingTop="3dp" android:paddingRight="15dp" android:paddingBottom="10dp" android:visibility="visible" android:layout_width="match_parent" android:layout_height="0dp">
+            <include android:id="@+id/hand_history_horizontal_menu_view" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="5dp" layout="@layout/mppoker_horizontal_menu_view"/>
+            <ScrollView android:id="@+id/hand_history_details_container" android:background="#000" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@+id/hand_history_horizontal_menu_view">
+                <TextView android:textColor="#fff" android:id="@+id/hand_history_details_text_view" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+            </ScrollView>
+            <FrameLayout android:id="@+id/hand_history_summary_web_view_container" android:background="@android:color/transparent" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@+id/hand_history_horizontal_menu_view"/>
+        </RelativeLayout>
+        <org.cocos2dx.lib.ResizeLayout android:id="@+id/cocos_replayer_game_container" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent"/>
+        <include android:id="@+id/add_stacks_view" android:visibility="gone" layout="@layout/mppoker_add_stacks_layout"/>
+        <FrameLayout android:id="@+id/tourn_deal_web_view_container" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent"/>
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@+id/side_game_frame_layout" android:layout_width="match_parent" android:layout_height="match_parent">
+            <LinearLayout android:orientation="horizontal" android:id="@+id/side_game_web_view_container" android:visibility="gone" android:layout_width="500dp" android:layout_height="0dp" app:layout_constraintDimensionRatio="4:1" app:layout_constraintEnd_toEndOf="0" app:layout_constraintHorizontal_bias="0.5" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0"/>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </FrameLayout>
+</FrameLayout>

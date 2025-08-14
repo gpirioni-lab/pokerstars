@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="exo_controls_fastforward_by_amount_description">
+        <item quantity="one">Премотајте напред %d секунда</item>
+        <item quantity="other">Премотајте напред %d секунди</item>
+    </plurals>
+    <plurals name="exo_controls_rewind_by_amount_description">
+        <item quantity="one">Премотајте %d секунда</item>
+        <item quantity="other">Премотајте %d секунди</item>
+    </plurals>
+    <plurals name="lp_accessibility_links">
+        <item quantity="one">%1$s врска</item>
+        <item quantity="other">%1$s врски</item>
+    </plurals>
+    <plurals name="lp_ttr_message_days">
+        <item quantity="one">%1$s ден</item>
+        <item quantity="other">%1$s дена</item>
+    </plurals>
+    <plurals name="lp_ttr_message_hours">
+        <item quantity="one">%1$s час</item>
+        <item quantity="other">%1$s часа</item>
+    </plurals>
+    <plurals name="lp_ttr_message_minutes">
+        <item quantity="one">%1$s минута</item>
+        <item quantity="other">%1$s минути</item>
+    </plurals>
+    <plurals name="lp_unread_message">
+        <item quantity="one">%1$d НЕПРОЧИТАНА ПОРАКА</item>
+        <item quantity="other">%1$d НЕПРОЧИТАНИ ПОРАКИ</item>
+    </plurals>
+    <plurals name="lpmessaging_ui_quick_replies_count">
+        <item quantity="one">вкупно %1$d ставка</item>
+        <item quantity="other">вкупно %1$d ставки</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d ново известување</item>
+        <item quantity="other">%d нови известувања</item>
+    </plurals>
+</resources>

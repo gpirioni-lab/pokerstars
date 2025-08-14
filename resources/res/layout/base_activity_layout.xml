@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:id="@+id/base_activity_root" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent">
+    <com.pokerstars.mpbba.impl.views.CustomDrawerLayout android:layout_gravity="start" android:id="@+id/base_activity_navigation_drawer" android:layout_width="match_parent" android:layout_height="match_parent">
+        <FrameLayout android:id="@+id/base_activity_black_bg" android:background="#000" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent"/>
+        <include layout="@layout/base_activity_main_layout"/>
+        <FrameLayout android:layout_gravity="start" android:id="@+id/base_activity_left_drawer_container_view" style="@style/DrawerStyle"/>
+        <FrameLayout android:layout_gravity="end" android:id="@+id/base_activity_right_drawer_container_view" style="@style/DrawerStyle"/>
+    </com.pokerstars.mpbba.impl.views.CustomDrawerLayout>
+    <include layout="@layout/floating_view_container_layout"/>
+</FrameLayout>

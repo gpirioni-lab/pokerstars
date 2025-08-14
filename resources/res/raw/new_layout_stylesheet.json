@@ -1,0 +1,197 @@
+{
+  "@starsGray-color": "#ffffff",
+  "@item-tag-style": {
+    "margin": "6 0 0 6",
+    "padding": "0 4"
+  },
+  "@lobby-banner-style": {
+    "webView": {
+      "height": "@promo-web-widget-height",
+      "margin": "0 0 0 24"
+    }
+  },
+  "@lobby-one-item-per-row-no-title-style": {
+    "item": {
+      "card": {
+        "radius": "8dp",
+        "elevation": "3",
+        "margin": "16dp 24dp"
+      },
+      "tag1": "@item-tag-style",
+      "tag2": "@item-tag-style",
+      "tag3": "@item-tag-style"
+    },
+    "title": {
+      "hidden": "true"
+    },
+    "verticalLayout": "false",
+    "gameCount": {
+      "hidden": "true"
+    }
+  },
+  "@lobby-one-item-half-row-wide-no-count-style": {
+    "base": "@lobby-icons-mosaic-square-style",
+    "gameCount": {
+      "hidden": "true"
+    }
+  },
+  "@lobby-rectangle-item-style": {
+    "title": {
+      "base": "@widget-icons-title-style",
+      "margin": "@lobby-title-margin"
+    },
+    "list": "@widget-icons-list-style",
+    "detail": "@widget-icons-detail-style",
+    "mainLayout": {
+      "padding": "0dp 24dp 0dp 0dp"
+    },
+    "collection": "@widget-icons-collection-style",
+    "item": {
+      "positionLabel": {
+        "fontSize": "75",
+        "color": "@lobby-default-font-darker-color"
+      },
+      "positionShadow": {
+        "uri-normal": "&game_shadow"
+      },
+      "card": {
+        "bgnd": "@default-color-white",
+        "radius": "@casino-card-radius",
+        "elevation": "3"
+      },
+      "variantCount": {
+        "base": "@lobby-category-game-name-style",
+        "fontSize": "@default-font-size",
+        "size": "@lobby-icons-item-title-size"
+      },
+      "tag": {
+        "margin": "6"
+      },
+      "multiplayerIcon": {
+        "margin": "6",
+        "size": {
+          "w": "20",
+          "h": "20"
+        }
+      },
+      "freeSpinsIcon": {
+        "margin": "6",
+        "size": {
+          "w": "20",
+          "h": "20"
+        }
+      },
+      "marketingIcon": {
+        "uri-normal": "&ic_marketing_exclusive",
+        "size": {
+          "w": "wrap_content",
+          "h": "0"
+        }
+      },
+      "detail": "@lobby-category-game-buyin-style",
+      "betLimits": "@label-betLimits-style",
+      "jackpotOverlay": "@lobby-icon-mosaic-jackpot-style",
+      "jackpotAsOverlay": "true",
+      "tag1": {
+        "base": "@lobby-vertical-category-item-tag-style",
+        "margin": "6 0 0 6"
+      },
+      "tag2": "@lobby-vertical-category-item-tag-style",
+      "tag3": "@lobby-vertical-category-item-tag-style",
+      "casinoGameTitle": "@widget-icons-no-image-title-style"
+    },
+    "album": "@lobby-icons-mosaic-widget-style"
+  },
+  "@navbar-btn-mystars-style": {
+    "vertical-gravity": "center",
+    "base": "@navbar-btn-image-style",
+    "uri-normal": "&ic_pkr_my_stars"
+  },
+  "@navbar-btn-balance-new-style": {
+    "bodyLayout": {
+      "margin": "0 16 0 0"
+    },
+    "navbar_textview": {
+      "height": "@navbar_buttons_h_{app.device}",
+      "font": "@default-font",
+      "fontSize": "16",
+      "color-pressed": "@starsGreen-color",
+      "color": {
+        "_KEY_": "{player.theme}",
+        "darkTheme": "@starsWhite-color",
+        "*": "@starsDark-color"
+      },
+      "vertical-gravity": "center",
+      "padding": "0 8"
+    }
+  },
+  "@lobby-image-actions-style": {
+    "imageToActionMainLayout": {
+      "padding": "0dp 16dp 0dp"
+    },
+    "title": {
+      "base": "@widget-icons-title-style",
+      "margin": "0dp 8dp 0dp",
+      "padding": "0dp"
+    }
+  },
+
+  "@square-4-items-inside-style": {
+    "mainLayout": {
+      "padding": "0dp 24dp 0dp 0dp"
+    },
+    "title": {
+      "base": "@widget-icons-title-style",
+      "margin": "@lobby-title-margin"
+    },
+    "list": "@widget-icons-list-style",
+    "detail": "@widget-icons-detail-style",
+    "gameCount": {
+      "base": "@widget-icons-title-style",
+      "margin": "0 0 0 4"
+    },
+    "collection": "@widget-icons-collection-style16x9",
+    "album": "@lobby-icons-mosaic-widget-style",
+    "item": {
+      "card": {
+        "radius": "8dp",
+        "elevation": "3",
+        "margin": "0"
+      },
+      "tag1": "@item-tag-style",
+      "tag2": "@item-tag-style",
+      "tag3": "@item-tag-style"
+    }
+  },
+  "@single-square-item-style": {
+    "mainLayout": {
+      "padding": "0dp 24dp 0dp 0dp"
+    },
+    "title": {
+      "base": "@widget-icons-title-style",
+      "margin": "@lobby-title-margin"
+    },
+    "list": "@widget-icons-list-style",
+    "detail": "@widget-icons-detail-style",
+    "collection": {
+      "gap": "4"
+    },
+    "album": "@lobby-icons-mosaic-widget-style",
+    "gameCount": {
+      "hidden": "true"
+    },
+    "item": {
+      "card": {
+        "radius": "8dp",
+        "elevation": "3"
+      },
+      "tag1": "@item-tag-style",
+      "tag2": "@item-tag-style",
+      "tag3": "@item-tag-style"
+    }
+  },
+  "@new-row-style": {
+    "@base": "@lobby-icons-widget-mosaic-style",
+    "mosaicSpanSize": 80
+  }
+}

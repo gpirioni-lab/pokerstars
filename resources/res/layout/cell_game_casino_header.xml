@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:id="@+id/card" android:clipToPadding="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:stateListAnimator="@animator/lift_on_touch">
+    <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ImageView android:id="@+id/icon" android:layout_width="match_parent" android:layout_height="wrap_content" android:scaleType="centerCrop" android:adjustViewBounds="true" android:layout_centerHorizontal="true"/>
+        <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentTop="true" android:layout_alignParentStart="true">
+            <TextView android:textStyle="bold" android:textColor="#ffffffff" android:id="@+id/tag1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lines="1" android:translationX="-5dp"/>
+            <TextView android:textStyle="bold" android:textColor="#ffffffff" android:id="@+id/tag2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lines="1" android:translationX="-5dp"/>
+            <TextView android:textStyle="bold" android:textColor="#ffffffff" android:id="@+id/tag3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lines="1" android:translationX="-5dp"/>
+        </LinearLayout>
+        <TextView android:id="@+id/jackpot" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lines="1" android:layout_alignBottom="@+id/icon" android:layout_alignStart="@+id/icon" android:layout_alignEnd="@+id/icon"/>
+        <androidx.appcompat.widget.AppCompatImageView android:id="@+id/multiplayerIcon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignTop="@+id/icon" android:layout_alignEnd="@+id/icon" app:srcCompat="@drawable/ic_multiple_seat"/>
+        <androidx.appcompat.widget.AppCompatImageView android:id="@+id/marketingIcon" android:layout_width="24dp" android:layout_height="24dp" android:layout_alignTop="@+id/icon" android:layout_alignEnd="@+id/icon"/>
+        <androidx.appcompat.widget.AppCompatImageView android:id="@+id/freeSpinsIcon" android:layout_width="24dp" android:layout_height="24dp" android:layout_alignTop="@+id/icon" android:layout_alignEnd="@+id/icon" app:srcCompat="@drawable/ic_freespins_available"/>
+        <TextView android:ellipsize="marquee" android:id="@+id/betLimits" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:layout_alignBottom="@+id/jackpot" android:layout_alignEnd="@+id/icon"/>
+    </RelativeLayout>
+</androidx.cardview.widget.CardView>

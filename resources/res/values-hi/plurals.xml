@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="exo_controls_fastforward_by_amount_description">
+        <item quantity="one">वीडियो को %d सेकंड आगे बढ़ाएं</item>
+        <item quantity="other">वीडियो को %d सेकंड आगे बढ़ाएं</item>
+    </plurals>
+    <plurals name="exo_controls_rewind_by_amount_description">
+        <item quantity="one">वीडियो को %d सेकंड पीछे ले जाएं</item>
+        <item quantity="other">वीडियो को %d सेकंड पीछे ले जाएं</item>
+    </plurals>
+    <plurals name="lp_accessibility_links">
+        <item quantity="one">%1$s लिंक </item>
+        <item quantity="other">%1$s लिंक </item>
+    </plurals>
+    <plurals name="lp_ttr_message_days">
+        <item quantity="one"> %1$s दिन</item>
+        <item quantity="other"> %1$s दिन</item>
+    </plurals>
+    <plurals name="lp_ttr_message_hours">
+        <item quantity="one"> %1$s घंटा</item>
+        <item quantity="other"> %1$s घंटे</item>
+    </plurals>
+    <plurals name="lp_ttr_message_minutes">
+        <item quantity="one"> %1$s मिनट</item>
+        <item quantity="other"> %1$s मिनट</item>
+    </plurals>
+    <plurals name="lp_unread_message">
+        <item quantity="one">%1$d अपठित संदेश</item>
+        <item quantity="other">%1$d अपठित संदेश</item>
+    </plurals>
+    <plurals name="lpmessaging_ui_quick_replies_count">
+        <item quantity="one">%1$d कुल आइटम</item>
+        <item quantity="other">%1$d कुल आइटम</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d नई सूचनाएं</item>
+        <item quantity="other">%d नई सूचनाएं</item>
+    </plurals>
+    <plurals name="ua_selected_count">
+        <item quantity="one">%1$d चयनित</item>
+        <item quantity="other">%1$d चयनित</item>
+    </plurals>
+</resources>

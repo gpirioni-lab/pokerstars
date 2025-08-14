@@ -1,0 +1,330 @@
+{
+  "stackedLayout": [
+    {
+      "widgets": [
+        {
+          "fractionalWidth": "2/3",
+          "aspectRatio": "2/1",
+          "uuid": "widget-lobby-top-cell-web",
+          "style": "lobby-banner-style",
+          "data": {
+            "zone": "POKERSTARSCASINONGTOPV3",
+            "topCell": "true"
+          }
+        },
+        {
+          "fractionalWidth": "1/3",
+          "aspectRatio": "1/1",
+          "uuid": "widget-lobby-cell-item",
+          "catId": "my_games",
+          "style": "square-4-items-inside-style",
+          "mosaicRules": [
+            "11"
+          ],
+          "lbl": "{l10n.recently_played}",
+          "detail": {
+            "title": "{i18n.TXTCLI_More+}"
+          }
+        }
+      ]
+    },
+    {
+      "widgets": [
+        {
+          "uuid": "widget-vertical-multi-swim-lane",
+          "fractionalWidth": "2/3",
+          "aspectRatio": "2/1",
+          "widgets": [
+            {
+              "fractionalHeight": "1/2",
+              "uuid": "widget-lobby-cell-item",
+              "catId": "casino_mdr",
+              "style": "lobby-icons-widget-mosaic-style",
+              "mosaicRules": [
+                "1"
+              ],
+              "lbl": "$1,000,000 {i18n.casino_races}",
+              "detail": {
+                "title": "{i18n.TXTCLI_More+}"
+              }
+            },
+            {
+              "fractionalHeight": "1/2",
+              "uuid": "widget-lobby-cell-item",
+              "catId": "featured_games",
+              "style": "lobby-icons-widget-mosaic-style",
+              "mosaicRules": [
+                "1"
+              ],
+              "lbl": "{l10n.featured_games}",
+              "detail": {
+                "title": "{i18n.TXTCLI_More+}"
+              }
+            }
+          ]
+        },
+        {
+          "fractionalWidth": "1/3",
+          "aspectRatio": "1/1",
+          "uuid": "widget-lobby-cell-item",
+          "catId": "game_of_the_week",
+          "style": "single-square-item-style",
+          "mosaicRules": [
+            "1"
+          ],
+          "lbl": "{l10n.game_of_the_week}",
+          "detail": {
+            "title": "{i18n.TXTMOB_See_All}"
+          }
+        }
+      ]
+    },
+    {
+      "widgets": [
+        {
+          "fractionalWidth": "1/2",
+          "aspectRatio": "3/2",
+          "uuid": "widget-lobby-cell-item",
+          "catId": "featured_games",
+          "style": "lobby-rectangle-item-style",
+          "mosaicRules": [
+            "11",
+            "1",
+            "112",
+            "11"
+          ],
+          "lbl": "{l10n.featured_games}",
+          "detail": {
+            "title": "{i18n.TXTCLI_More+}"
+          }
+        },
+        {
+          "fractionalWidth": "1/2",
+          "aspectRatio": "3/2",
+          "uuid": "widget-lobby-cell-item",
+          "catId": "slots",
+          "style": "lobby-rectangle-item-style",
+          "mosaicRules": [
+            "11",
+            "11",
+            "124"
+          ],
+          "lbl": "{l10n.slots}",
+          "detail": {
+            "title": "{i18n.TXTCLI_More+}"
+          }
+        }
+      ]
+    },
+    {
+      "widgets": [
+        {
+          "fractionalWidth": "1/1",
+          "aspectRatio": "4/1",
+          "uuid": "widget-lobby-image-call-to-action",
+          "style": "lobby-image-actions-style",
+          "lbl": "Poker",
+          "actionItems": [
+            {
+              "title": "Sit & GO's",
+              "img": "sit_n_go_cta",
+              "action": {
+                "uuid": "action-lobby-show_all",
+                "d": "poker-sagflashnlhe",
+                "title": "{i18n.TXTMOB_Spin_X_Go_Flash}",
+                "presentationType": 1
+              }
+            },
+            {
+              "title": "Cash games",
+              "img": "cash_games_cta",
+              "action": {
+                "uuid": "action-lobby-show_all",
+                "d": "poker-cashnlhe",
+                "title": "NL Hold'em",
+                "presentationType": 1
+              }
+            },
+            {
+              "title": "Tournaments",
+              "img": "tournaments_cta",
+              "action": {
+                "uuid": "action-lobby-show_all",
+                "d": "poker-mttupcoming",
+                "title": "{i18n.TXTMOB_Upcoming_Tournaments}",
+                "presentationType": 1
+              }
+            },
+            {
+              "title": "Spin & GO's",
+              "img": "spin_n_go_cta",
+              "action": {
+                "uuid": "action-lobby-show_all",
+                "d": "poker-sagnlhe",
+                "title": "{i18n.TXTCLI_Spin_X_Go}",
+                "presentationType": 1
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "widgets": [
+        {
+          "fractionalWidth": "1/2",
+          "aspectRatio": "3/1",
+          "uuid": "widget-lobby-image-call-to-action",
+          "style": "lobby-image-actions-style",
+          "actionItems": [
+            {
+              "img": "live_casino_cta",
+              "action": {
+                "uuid": "action-lobby-show_all",
+                "d": "sn.livedealer",
+                "presentationType": 1
+              }
+            }
+          ],
+          "lbl": "{i18n.TXTCLI_Live_Casino}"
+        },
+        {
+          "fractionalWidth": "1/2",
+          "aspectRatio": "3/1",
+          "uuid": "widget-lobby-cell-item",
+          "catId": "exclusive_slot_games",
+          "style": "lobby-icons-widget-mosaic-style",
+          "mosaicRules": [
+            "1"
+          ],
+          "lbl": "{l10n.exclusive_slot_games}",
+          "detail": {
+            "title": "{i18n.TXTCLI_More+}"
+          }
+        }
+      ]
+    },
+    {
+      "widgets": [
+        {
+          "visibility": "{player.casinoRacesVisible}",
+          "uuid": "casino-races-lobby-widget",
+          "style": "@lobby-casino-races-widget-style"
+        }
+      ]
+    },
+    {
+      "widgets": [
+        {
+          "fractionalWidth": "1/1",
+          "aspectRatio": "7/1",
+          "uuid": "widget-lobby-cell-item",
+          "catId": "poker-sagnlhe",
+          "style": "pkr-lobby-horizontal-narrow-icons-style",
+          "mosaicRules": [
+            "4"
+          ],
+          "lbl": "{i18n.TXTCLI_Spin_X_Go}",
+          "detail": {
+            "title": "{i18n.TXTCLI_More}"
+          }
+        }
+      ]
+    },
+    {
+      "widgets": [
+        {
+          "fractionalWidth": "1/1",
+          "aspectRatio": "7/1",
+          "uuid": "widget-lobby-cell-item",
+          "catId": "poker-cashflhe",
+          "style": "pkr-lobby-horizontal-narrow-icons-style",
+          "mosaicRules": [
+            "4"
+          ],
+          "lbl": "Limit Hold'em",
+          "detail": {
+            "title": "{i18n.TXTCLI_More}"
+          }
+        }
+      ]
+    },
+    {
+      "widgets": [
+        {
+          "visibility": "{dyn.hsp:ng-must-go-widget}",
+          "uuid": "widget-lobby-must-go-jackpots",
+          "catId": "must_drop_games",
+          "orientation": "{dyn.orientation}",
+          "lbl": "Must Go Jackpot",
+          "style": "lobby-widget-jackpot-must-go-style",
+          "mosaicRules": [
+            "1"
+          ],
+          "detail": {
+            "title": {
+              "_KEY_": "{app.device}",
+              "*": "{i18n.TXTCLI_More}",
+              "tablet": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "visibility": [
+        "{player.isLoggedIn}",
+        "{dyn.cbg:visible}"
+      ],
+      "uuid": "widget-lobby-sotd",
+      "style": "lobby-sotd-widget-style"
+    },
+    {
+      "visibility": [
+        "{player.isLoggedIn}",
+        "{dyn.cbg:visible_multi}"
+      ],
+      "uuid": "widget-lobby-sotd-multi",
+      "style": "lobby-icons-mosaic-square-style",
+      "catId": "sotd",
+      "mosaicRules": [
+        "2"
+      ],
+      "lbl": {
+        "_KEY_": "{static.license:RO}",
+        "*": "Rotirea Zilei",
+        "0": "{i18n.TXTWCL_Spin_of_the_Day}"
+      }
+    },
+    {
+      "widgets": [
+        {
+          "fractionalWidth": "1/1",
+          "aspectRatio": "3/1",
+          "uuid": "widget-lobby-cell-item",
+          "catId": "game_of_the_week",
+          "style": "@lobby-one-item-per-row-no-title-style",
+          "mosaicRules": [
+            "4"
+          ]
+        }
+      ]
+    },
+    {
+      "widgets": [
+        {
+          "footerSublicense": "{player.footerSublicenseVegas}",
+          "uuid": "widget-legal-footer",
+          "style": "legal-footer-casino-style"
+        }
+      ]
+    }
+  ]
+}
+
+
+
+
+
+
+

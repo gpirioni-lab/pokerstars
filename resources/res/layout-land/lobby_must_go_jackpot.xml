@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:id="@+id/mainLayoutMustGoJackpot" android:layout_width="match_parent" android:layout_height="350dp">
+    <View android:id="@+id/backgroundView" android:layout_width="match_parent" android:layout_height="match_parent"/>
+    <com.pokerstars.casinog.views.MfLottieAnimationView android:id="@+id/must_go_star" android:layout_width="140dp" android:layout_height="140dp" android:layout_marginTop="10dp" android:layout_marginStart="10dp" android:layout_marginEnd="20dp" app:layout_constraintEnd_toStartOf="@+id/jackpots_constraint_layout" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0" app:lottie_loop="true" app:lottie_rawRes="@raw/must_go_jackpot_animation"/>
+    <androidx.appcompat.widget.LinearLayoutCompat android:orientation="horizontal" android:id="@+id/jackpots_constraint_layout" android:layout_width="0dp" android:layout_height="140dp" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toEndOf="@+id/must_go_star" app:layout_constraintTop_toTopOf="@+id/backgroundView">
+        <com.pokerstars.casinog.views.JackpotMustGoJackpotView android:id="@+id/first_jackpot_holder" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"/>
+        <com.pokerstars.casinog.views.JackpotMustGoJackpotView android:id="@+id/second_jackpot_holder" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"/>
+        <com.pokerstars.casinog.views.JackpotMustGoJackpotView android:id="@+id/third_jackpot_holder" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"/>
+    </androidx.appcompat.widget.LinearLayoutCompat>
+    <include android:id="@+id/lobby_icons_cell_item" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_centerVertical="true" app:layout_constraintBottom_toBottomOf="@+id/jackpots_guarantee" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toBottomOf="@+id/jackpots_constraint_layout" layout="@layout/lobby_icons_cell_item"/>
+    <TextView android:id="@+id/jackpots_guarantee" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="0"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

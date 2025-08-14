@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:id="@+id/mainLayout" android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:orientation="vertical" android:id="@+id/llTopContainer" android:layout_width="0dp" android:layout_height="0dp" android:animateLayoutChanges="true" app:layout_constraintBottom_toTopOf="@+id/confirmButton" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0">
+        <TextView android:id="@+id/title" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <com.pokerstars.casinog.views.MfInfoLabelView android:id="@+id/infoLabelView" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <TextView android:id="@+id/description" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <androidx.recyclerview.widget.RecyclerView android:id="@+id/preferredList" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <com.google.android.material.textfield.TextInputLayout android:theme="@style/AccentTheme" android:textColorHint="@color/menu_dark_grey" android:gravity="center_vertical" android:id="@+id/tilSearch" android:layout_width="match_parent" android:layout_height="wrap_content" app:hintEnabled="false">
+            <com.google.android.material.textfield.TextInputEditText android:gravity="left|center_vertical|center_horizontal|center|start" android:id="@+id/etSearch" android:background="@android:color/transparent" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="1" android:inputType="text" android:imeOptions="actionDone"/>
+        </com.google.android.material.textfield.TextInputLayout>
+        <androidx.recyclerview.widget.RecyclerView android:id="@+id/list" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent"/>
+    </LinearLayout>
+    <Button android:id="@+id/confirmButton" android:visibility="gone" android:layout_width="0dp" android:layout_height="50dp" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toBottomOf="@+id/llTopContainer"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:layout_width="match_parent" android:layout_height="match_parent" android:layoutDirection="ltr">
+    <FrameLayout android:id="@+id/lpui_fragment_container" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="?android:attr/actionBarSize"/>
+    <include android:id="@+id/lpui_tool_bar" android:visibility="visible" layout="@layout/lpmessaging_ui_toolbar_chat"/>
+    <include android:id="@+id/lpui_tool_bar_pci" android:visibility="visible" layout="@layout/lpmessaging_ui_toolbar_pci"/>
+    <include android:id="@+id/lpui_tool_bar_cobrowse" android:visibility="gone" layout="@layout/lpmessaging_ui_toolbar_cobrowse"/>
+    <include android:id="@+id/lpui_tool_bar_caption_preview" android:visibility="visible" layout="@layout/lpmessaging_ui_toolbar_caption_preview"/>
+</FrameLayout>

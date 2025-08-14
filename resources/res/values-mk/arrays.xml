@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="exo_controls_playback_speeds">
+        <item>0,25 пати</item>
+        <item>0,5 пати</item>
+        <item>0,75 пати</item>
+        <item>Нормално</item>
+        <item>1,25 пати</item>
+        <item>1,5 пати</item>
+        <item>2 пати</item>
+    </array>
+    <array name="lp_feedback_array">
+        <item>@string/lp_feedback_1</item>
+        <item>@string/lp_feedback_2</item>
+        <item>@string/lp_feedback_3</item>
+        <item>@string/lp_feedback_4</item>
+        <item>@string/lp_feedback_5</item>
+    </array>
+    <array name="lp_message_status_accessibility_text">
+        <item>Испратено</item>
+        <item>Испорачано</item>
+        <item>Прочитано</item>
+        <item>Не е испорачано</item>
+        <item>Се испраќа</item>
+    </array>
+    <array name="message_receive_text">
+        <item>Испратено</item>
+        <item>Испорачано</item>
+        <item>Прочитано</item>
+        <item>Не е испорачано</item>
+        <item>Се испраќа</item>
+    </array>
+</resources>

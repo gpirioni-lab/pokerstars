@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:id="@+id/backgroundFrame" android:layout_width="match_parent" android:layout_height="match_parent">
+    <include layout="@layout/icons_container"/>
+    <com.google.android.material.appbar.AppBarLayout android:id="@+id/appBarLayout" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.google.android.material.appbar.CollapsingToolbarLayout android:id="@+id/collapsingToolbar" android:background="@color/lobby_tab_background" android:layout_width="match_parent" android:layout_height="match_parent" app:layout_scrollFlags="33">
+            <com.pokerstars.casinog.views.MfWebView android:id="@+id/bannerView" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_collapseMode="2"/>
+            <androidx.appcompat.widget.Toolbar android:layout_gravity="bottom" android:id="@+id/toolbar" android:background="@color/lobby_tab_background" android:layout_width="match_parent" android:layout_height="wrap_content" app:contentInsetEnd="0dp" app:contentInsetStart="0dp" app:layout_collapseMode="1">
+                <com.pokerstars.casinog.views.ScalableTabLayout android:layout_gravity="fill" android:id="@+id/tabLayout" android:layout_width="match_parent" android:layout_height="0dp" app:tabGravity="0" app:tabIndicatorAnimationMode="1" app:tabIndicatorColor="@color/colorAccentTheme" app:tabIndicatorHeight="2dp" app:tabMaxWidth="0dp" app:tabMinWidth="40dp" app:tabMode="0" app:tabPaddingBottom="0dp" app:tabPaddingTop="0dp"/>
+            </androidx.appcompat.widget.Toolbar>
+        </com.google.android.material.appbar.CollapsingToolbarLayout>
+    </com.google.android.material.appbar.AppBarLayout>
+    <androidx.viewpager2.widget.ViewPager2 android:id="@+id/casinoBarPager" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true" app:layout_behavior="@string/appbar_scrolling_view_behavior"/>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

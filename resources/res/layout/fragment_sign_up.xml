@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:id="@+id/mainLayout" android:layout_width="match_parent" android:layout_height="match_parent" android:nestedScrollingEnabled="true">
+    <ScrollView android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:paddingTop="8dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:animateLayoutChanges="true">
+            <com.google.android.material.textfield.TextInputLayout android:theme="@style/TextLabelTheme" android:textColorHint="@color/menu_dark_grey" android:id="@+id/starsIdLayout" android:layout_width="match_parent" android:layout_height="wrap_content" app:counterEnabled="true" app:counterMaxLength="@integer/stars_id_limit" app:counterTextColor="@color/color_control_normal" app:errorEnabled="true" app:hintEnabled="true">
+                <com.google.android.material.textfield.TextInputEditText android:id="@+id/starsId" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="" android:maxLines="1" android:maxLength="@integer/stars_id_limit" android:inputType="none|text|textNoSuggestions|textUri|textPassword|textVisiblePassword" android:imeOptions="actionNext"/>
+            </com.google.android.material.textfield.TextInputLayout>
+            <com.google.android.material.textfield.TextInputLayout android:theme="@style/TextLabelTheme" android:textColorHint="@color/menu_dark_grey" android:id="@+id/passwordLayout" android:layout_width="match_parent" android:layout_height="wrap_content" app:counterEnabled="true" app:counterMaxLength="@integer/password_limit" app:counterTextColor="@color/color_control_normal" app:errorEnabled="true" app:hintEnabled="true">
+                <com.google.android.material.textfield.TextInputEditText android:id="@+id/password" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="" android:maxLines="1" android:maxLength="@integer/password_limit" android:inputType="textPassword" android:imeOptions="actionNext"/>
+            </com.google.android.material.textfield.TextInputLayout>
+            <com.google.android.material.textfield.TextInputLayout android:theme="@style/TextLabelTheme" android:textColorHint="@color/menu_dark_grey" android:id="@+id/emailAddressLayout" android:layout_width="match_parent" android:layout_height="wrap_content" app:errorEnabled="true" app:hintEnabled="true">
+                <com.google.android.material.textfield.TextInputEditText android:id="@+id/emailAddress" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="" android:maxLines="1" android:maxLength="@integer/email_limit" android:inputType="textEmailAddress" android:imeOptions="actionDone"/>
+            </com.google.android.material.textfield.TextInputLayout>
+            <RelativeLayout android:theme="@style/AccentTheme" android:id="@+id/country" android:paddingTop="@dimen/activity_vertical_margin" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="4dp" android:paddingEnd="4dp">
+                <TextView android:ellipsize="end" android:gravity="start" android:id="@+id/countryTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lines="1" android:layout_toStartOf="@+id/countryName" android:layout_alignParentStart="true"/>
+                <TextView android:id="@+id/countryName" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toStartOf="@+id/countryChevron"/>
+                <ImageView android:id="@+id/countryChevron" android:layout_width="wrap_content" android:layout_height="wrap_content" android:rotation="-90" android:layout_alignParentEnd="true" app:srcCompat="@drawable/ic_chevron_down"/>
+                <View android:background="#727272" android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginTop="4dp" android:layout_below="@+id/countryTitle"/>
+            </RelativeLayout>
+            <RelativeLayout android:theme="@style/AccentTheme" android:id="@+id/province" android:paddingTop="@dimen/activity_vertical_margin" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="4dp" android:paddingEnd="4dp">
+                <TextView android:ellipsize="end" android:gravity="start" android:id="@+id/provinceLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lines="1" android:layout_toStartOf="@+id/provinceName" android:layout_alignParentStart="true"/>
+                <TextView android:id="@+id/provinceName" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toStartOf="@+id/provinceChevron"/>
+                <ImageView android:id="@+id/provinceChevron" android:layout_width="wrap_content" android:layout_height="wrap_content" android:rotation="-90" android:layout_alignParentEnd="true" app:srcCompat="@drawable/ic_chevron_down"/>
+                <View android:id="@+id/horizontalDivider" android:background="#727272" android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginTop="4dp" android:layout_below="@+id/provinceLabel"/>
+                <TextView android:id="@+id/provinceHint" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@+id/horizontalDivider"/>
+            </RelativeLayout>
+            <RelativeLayout android:theme="@style/AccentTheme" android:id="@+id/stateLayout" android:paddingTop="@dimen/activity_vertical_margin" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="4dp" android:paddingEnd="4dp">
+                <TextView android:ellipsize="end" android:gravity="start" android:id="@+id/stateLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lines="1" android:layout_centerVertical="true" android:layout_toStartOf="@+id/stateName" android:layout_alignParentStart="true"/>
+                <TextView android:id="@+id/stateName" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_toStartOf="@+id/stateChevron"/>
+                <ImageView android:id="@+id/stateChevron" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:rotation="-90" android:layout_alignParentEnd="true" app:srcCompat="@drawable/ic_chevron_down"/>
+            </RelativeLayout>
+            <View android:id="@+id/focus_thief" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="1dp" android:layout_height="1dp"/>
+            <TextView android:id="@+id/disclaimer" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+            <RelativeLayout android:id="@+id/verificationLayout" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <CheckBox android:theme="@style/AccentTheme" android:id="@+id/verification" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                <TextView android:textSize="12sp" android:textColor="@color/error_red" android:id="@+id/verificationError" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@+id/verification" android:layout_marginStart="4dp" android:layout_marginEnd="4dp" android:layout_alignStart="@+id/verification"/>
+            </RelativeLayout>
+            <CheckBox android:theme="@style/AccentTheme" android:id="@+id/marketing" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <Space android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"/>
+            <Button android:id="@+id/signUp" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+            <ImageView android:id="@+id/signUpBadges" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        </LinearLayout>
+    </ScrollView>
+    <View android:id="@+id/suggestionDismiss" android:layout_width="match_parent" android:layout_height="match_parent"/>
+    <androidx.cardview.widget.CardView android:layout_gravity="bottom" android:id="@+id/suggestionLayout" android:visibility="gone" android:layout_width="280dp" android:layout_height="wrap_content" android:layout_marginStart="16dp" app:cardElevation="5dp" app:layout_anchor="@+id/starsIdLayout" app:layout_anchorGravity="800053">
+        <LinearLayout android:orientation="vertical" android:padding="16dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:id="@+id/suggestionTitle" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <ListView android:id="@+id/suggestions" android:layout_width="match_parent" android:layout_height="wrap_content" android:divider="@null" android:dividerHeight="0dp"/>
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

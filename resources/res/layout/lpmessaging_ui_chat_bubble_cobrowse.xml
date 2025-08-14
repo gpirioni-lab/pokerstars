@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.percentlayout.widget.PercentRelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:background="@drawable/lpmessaging_ui_background_color_selector" android:padding="@dimen/margin_half" android:clickable="true" android:descendantFocusability="blocksDescendants" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_widthPercent="75%">
+        <ImageView android:id="@+id/lpui_agent_bubbleAvatar" android:background="@drawable/lpinfra_ui_avatar_bubble_shape" android:layout_width="@dimen/lp_avatar_size" android:layout_height="@dimen/lp_avatar_size" android:layout_marginLeft="@dimen/avatar_margin_leading" android:layout_marginRight="@dimen/avatar_margin_trailing" android:layout_alignBottom="@+id/cardview" android:layout_alignParentLeft="true" android:contentDescription="@string/lp_accessibility_agent_icon" android:importantForAccessibility="no"/>
+        <androidx.cardview.widget.CardView android:id="@+id/cardview" android:layout_width="200dp" android:layout_height="wrap_content" android:layout_toRightOf="@+id/lpui_agent_bubbleAvatar" app:cardBackgroundColor="#e7e7e7" app:cardCornerRadius="8dp">
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:padding="16dp" android:focusable="true" android:focusableInTouchMode="true" android:clickable="true" android:descendantFocusability="blocksDescendants" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <androidx.cardview.widget.CardView android:background="@color/lp_transparent" android:layout_width="wrap_content" android:layout_height="wrap_content" app:cardBackgroundColor="@color/lp_transparent" app:cardCornerRadius="50dp">
+                    <ImageView android:id="@+id/image_icon" android:layout_width="50dp" android:layout_height="50dp"/>
+                </androidx.cardview.widget.CardView>
+                <com.liveperson.infra.ui.view.ui.CustomTextView android:textSize="@dimen/small_text_size" android:textColor="@color/conversation_controller_message_text_color" android:gravity="center" android:id="@+id/message_text" android:paddingBottom="12dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12dp" app:font_name="@string/custom_font_name_conversation_feed"/>
+                <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <androidx.cardview.widget.CardView android:layout_gravity="center" android:id="@+id/btn_reject_container" android:padding="0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="4dp" android:contentDescription="@string/cobrowseRejectBtn" app:cardBackgroundColor="@android:color/transparent" app:cardCornerRadius="80dp" app:cardElevation="0dp">
+                        <ImageView android:id="@+id/btn_reject" android:layout_width="40dp" android:layout_height="40dp" android:contentDescription="@string/cobrowseRejectBtn"/>
+                    </androidx.cardview.widget.CardView>
+                    <androidx.cardview.widget.CardView android:layout_gravity="center" android:id="@+id/btn_join_container" android:padding="0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4dp" android:contentDescription="@string/cobrowseAcceptBtn" app:cardBackgroundColor="@android:color/transparent" app:cardCornerRadius="80dp" app:cardElevation="0dp">
+                        <ImageView android:id="@+id/btn_join" android:layout_width="40dp" android:layout_height="40dp" android:contentDescription="@string/cobrowseAcceptBtn"/>
+                    </androidx.cardview.widget.CardView>
+                </LinearLayout>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+        <com.liveperson.infra.ui.view.ui.CustomTextView android:textColor="@color/agent_bubble_timestamp_text_color" android:id="@+id/lpui_message_timestamp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margin_half" android:layout_below="@+id/cardview" android:layout_alignLeft="@+id/cardview" app:font_name="@string/custom_font_name_conversation_feed"/>
+    </RelativeLayout>
+</androidx.percentlayout.widget.PercentRelativeLayout>

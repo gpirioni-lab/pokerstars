@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt">
+    <View android:id="@+id/viewStrip" style="@style/LPStyle.StripRange"/>
+    <com.liveperson.lpdatepicker.ui.CustomTextView android:id="@+id/dayOfMonthText" app:font_name="@string/custom_font_name_non_conversation_feed" style="@style/LPStyle.DayOfMonth"/>
+</merge>

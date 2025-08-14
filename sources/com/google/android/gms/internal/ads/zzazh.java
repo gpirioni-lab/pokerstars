@@ -1,0 +1,15 @@
+package com.google.android.gms.internal.ads;
+
+public final class zzazh {
+    private static final zzgrt zza = new zzazf();
+
+    public static int zza(int i10) {
+        if (i10 == 0) {
+            return 1;
+        }
+        if (i10 != 1) {
+            return i10 != 2 ? 0 : 3;
+        }
+        return 2;
+    }
+}

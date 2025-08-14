@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:height="33dp" android:width="38dp" android:viewportWidth="48" android:viewportHeight="43">
+    <group android:translateX="1.5" android:translateY="7.5">
+        <path android:pathData="M25.1666 2.8511L33.5006 2.8511C39.5756 2.8511 44.5006 7.7761 44.5006 13.8511C44.5006 19.9261 39.5756 24.8511 33.5006 24.8511L11.4996 24.8511C5.4246 24.8511 0.4996 19.9261 0.4996 13.8511C0.4996 7.7761 5.4246 2.8511 11.4996 2.8511L19.1666 2.8511L25.1666 2.8511Z" android:strokeColor="@color/drawableBackground" android:strokeWidth="1.5"/>
+        <path android:fillColor="@color/drawableBackground" android:pathData="M25.3511 2.8511C25.3511 4.4261 24.0751 5.7021 22.5001 5.7021C20.9251 5.7021 19.6491 4.4261 19.6491 2.8511C19.6491 1.2761 20.9251 0.0001 22.5001 0.0001C24.0751 0.0001 25.3511 1.2761 25.3511 2.8511" android:fillType="1"/>
+        <path android:fillColor="@color/drawableBackground" android:pathData="M25.3458 24.8668C25.3458 26.4418 24.0698 27.7178 22.4948 27.7178C20.9198 27.7178 19.6438 26.4418 19.6438 24.8668C19.6438 23.2928 20.9198 22.0158 22.4948 22.0158C24.0698 22.0158 25.3458 23.2928 25.3458 24.8668" android:fillType="1"/>
+    </group>
+</vector>

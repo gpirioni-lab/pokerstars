@@ -1,0 +1,4 @@
+package el;
+
+class b {
+}

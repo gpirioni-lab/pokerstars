@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="exo_controls_fastforward_by_amount_description">
+        <item quantity="one">Превъртане с %d секунда напред</item>
+        <item quantity="other">Превъртане с(ъс) %d секунди напред</item>
+    </plurals>
+    <plurals name="exo_controls_rewind_by_amount_description">
+        <item quantity="one">Превъртане с %d секунда назад</item>
+        <item quantity="other">Превъртане с(ъс) %d секунди назад</item>
+    </plurals>
+    <plurals name="lp_accessibility_links">
+        <item quantity="one">%1$s връзка</item>
+        <item quantity="other">%1$s връзки</item>
+    </plurals>
+    <plurals name="lp_ttr_message_days">
+        <item quantity="one"> %1$s ден</item>
+        <item quantity="other"> %1$s дни</item>
+    </plurals>
+    <plurals name="lp_ttr_message_hours">
+        <item quantity="one"> %1$s час</item>
+        <item quantity="other"> %1$s часа</item>
+    </plurals>
+    <plurals name="lp_ttr_message_minutes">
+        <item quantity="one"> %1$s минута</item>
+        <item quantity="other"> %1$s минути</item>
+    </plurals>
+    <plurals name="lp_unread_message">
+        <item quantity="one">%1$d НЕПРОЧЕТЕНО СЪОБЩЕНИЕ</item>
+        <item quantity="other">%1$d НЕПРОЧЕТЕНИ СЪОБЩЕНИЯ</item>
+    </plurals>
+    <plurals name="lpmessaging_ui_quick_replies_count">
+        <item quantity="one">%1$d общ елемент</item>
+        <item quantity="other">%1$d общи елементи</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d ново известие</item>
+        <item quantity="other">%d нови известия</item>
+    </plurals>
+    <plurals name="ua_selected_count">
+        <item quantity="one">Избрани са %1$d</item>
+        <item quantity="other">Избрани са %1$d</item>
+    </plurals>
+</resources>

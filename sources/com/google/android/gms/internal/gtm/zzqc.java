@@ -1,0 +1,51 @@
+package com.google.android.gms.internal.gtm;
+
+import java.io.FileNotFoundException;
+import java.io.IOException;
+import java.io.InputStream;
+import java.net.HttpURLConnection;
+import java.net.URL;
+
+final class zzqc implements zzqd {
+    private HttpURLConnection zza;
+    private InputStream zzb = null;
+
+    zzqc() {
+    }
+
+    public final InputStream zza(String str) throws IOException {
+        HttpURLConnection httpURLConnection = (HttpURLConnection) new URL(str).openConnection();
+        httpURLConnection.setReadTimeout(20000);
+        httpURLConnection.setConnectTimeout(20000);
+        this.zza = httpURLConnection;
+        int responseCode = httpURLConnection.getResponseCode();
+        if (responseCode == 200) {
+            InputStream inputStream = httpURLConnection.getInputStream();
+            this.zzb = inputStream;
+            return inputStream;
+        }
+        String str2 = "Bad response: " + responseCode;
+        if (responseCode == 404) {
+            throw new FileNotFoundException(str2);
+        } else if (responseCode == 503) {
+            throw new zzqh(str2);
+        } else {
+            throw new IOException(str2);
+        }
+    }
+
+    public final void zzb() {
+        HttpURLConnection httpURLConnection = this.zza;
+        try {
+            InputStream inputStream = this.zzb;
+            if (inputStream != null) {
+                inputStream.close();
+            }
+        } catch (IOException e10) {
+            zzho.zzb("HttpUrlConnectionNetworkClient: Error when closing http input stream: ".concat(String.valueOf(e10.getMessage())), e10);
+        }
+        if (httpURLConnection != null) {
+            httpURLConnection.disconnect();
+        }
+    }
+}

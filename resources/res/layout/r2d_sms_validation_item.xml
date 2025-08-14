@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:id="@+id/mainLayout" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@+id/clPhoneView" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="50dp" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0">
+        <LinearLayout android:orientation="horizontal" android:id="@+id/llPrefix" android:layout_width="wrap_content" android:layout_height="match_parent" android:weightSum="1" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0">
+            <androidx.appcompat.widget.LinearLayoutCompat android:gravity="right|center_vertical|center_horizontal|center|end" android:orientation="horizontal" android:id="@+id/llContainer" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_weight="0.5">
+                <TextView android:id="@+id/tvPhoneCodePrefix" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                <TextView android:id="@+id/tvPhoneCode" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            </androidx.appcompat.widget.LinearLayoutCompat>
+            <com.google.android.material.textfield.TextInputLayout android:theme="@style/AccentTheme" android:textColorHint="@color/menu_dark_grey" android:gravity="top" android:id="@+id/tilMobileNumber" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_weight="0.5" app:errorEnabled="true" app:errorTextColor="@color/error_red" app:hintEnabled="true">
+                <com.google.android.material.textfield.TextInputEditText android:gravity="start" android:id="@+id/etMobileNumber" android:background="@android:color/transparent" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="1" android:inputType="number"/>
+            </com.google.android.material.textfield.TextInputLayout>
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <com.google.android.material.textfield.TextInputLayout android:theme="@style/AccentTheme" android:textColorHint="@color/menu_dark_grey" android:id="@+id/tilValidationCode" android:visibility="gone" android:layout_width="0dp" android:layout_height="wrap_content" app:hintEnabled="true" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toBottomOf="@+id/clPhoneView">
+        <com.google.android.material.textfield.TextInputEditText android:gravity="start" android:id="@+id/etValidationCode" android:background="@android:color/transparent" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="1" android:inputType="number"/>
+    </com.google.android.material.textfield.TextInputLayout>
+    <TextView android:id="@+id/tvResendValidationCode" android:layout_width="0dp" android:layout_height="wrap_content" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toBottomOf="@+id/tilValidationCode"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

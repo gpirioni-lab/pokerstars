@@ -1,0 +1,228 @@
+package com.google.common.collect;
+
+import com.google.common.annotations.GwtCompatible;
+import com.google.common.base.Preconditions;
+import com.google.common.primitives.Ints;
+import com.google.errorprone.annotations.CanIgnoreReturnValue;
+import java.io.Serializable;
+import java.lang.Comparable;
+import java.math.BigInteger;
+import java.util.NoSuchElementException;
+
+@GwtCompatible
+@ElementTypesAreNonnullByDefault
+public abstract class DiscreteDomain<C extends Comparable> {
+    final boolean supportsFastOffset;
+
+    private static final class BigIntegerDomain extends DiscreteDomain<BigInteger> implements Serializable {
+        /* access modifiers changed from: private */
+        public static final BigIntegerDomain INSTANCE = new BigIntegerDomain();
+        private static final BigInteger MAX_LONG = BigInteger.valueOf(Long.MAX_VALUE);
+        private static final BigInteger MIN_LONG = BigInteger.valueOf(Long.MIN_VALUE);
+        private static final long serialVersionUID = 0;
+
+        BigIntegerDomain() {
+            super(true);
+        }
+
+        private Object readResolve() {
+            return INSTANCE;
+        }
+
+        public String toString() {
+            return "DiscreteDomain.bigIntegers()";
+        }
+
+        public long distance(BigInteger bigInteger, BigInteger bigInteger2) {
+            return bigInteger2.subtract(bigInteger).max(MIN_LONG).min(MAX_LONG).longValue();
+        }
+
+        public BigInteger next(BigInteger bigInteger) {
+            return bigInteger.add(BigInteger.ONE);
+        }
+
+        /* access modifiers changed from: package-private */
+        public BigInteger offset(BigInteger bigInteger, long j10) {
+            CollectPreconditions.checkNonnegative(j10, "distance");
+            return bigInteger.add(BigInteger.valueOf(j10));
+        }
+
+        public BigInteger previous(BigInteger bigInteger) {
+            return bigInteger.subtract(BigInteger.ONE);
+        }
+    }
+
+    private static final class IntegerDomain extends DiscreteDomain<Integer> implements Serializable {
+        /* access modifiers changed from: private */
+        public static final IntegerDomain INSTANCE = new IntegerDomain();
+        private static final long serialVersionUID = 0;
+
+        IntegerDomain() {
+            super(true);
+        }
+
+        private Object readResolve() {
+            return INSTANCE;
+        }
+
+        public String toString() {
+            return "DiscreteDomain.integers()";
+        }
+
+        public long distance(Integer num, Integer num2) {
+            return ((long) num2.intValue()) - ((long) num.intValue());
+        }
+
+        public Integer maxValue() {
+            return Integer.MAX_VALUE;
+        }
+
+        public Integer minValue() {
+            return Integer.MIN_VALUE;
+        }
+
+        public Integer next(Integer num) {
+            int intValue = num.intValue();
+            if (intValue == Integer.MAX_VALUE) {
+                return null;
+            }
+            return Integer.valueOf(intValue + 1);
+        }
+
+        /* access modifiers changed from: package-private */
+        public Integer offset(Integer num, long j10) {
+            CollectPreconditions.checkNonnegative(j10, "distance");
+            return Integer.valueOf(Ints.checkedCast(num.longValue() + j10));
+        }
+
+        public Integer previous(Integer num) {
+            int intValue = num.intValue();
+            if (intValue == Integer.MIN_VALUE) {
+                return null;
+            }
+            return Integer.valueOf(intValue - 1);
+        }
+    }
+
+    private static final class LongDomain extends DiscreteDomain<Long> implements Serializable {
+        /* access modifiers changed from: private */
+        public static final LongDomain INSTANCE = new LongDomain();
+        private static final long serialVersionUID = 0;
+
+        LongDomain() {
+            super(true);
+        }
+
+        private Object readResolve() {
+            return INSTANCE;
+        }
+
+        public String toString() {
+            return "DiscreteDomain.longs()";
+        }
+
+        public long distance(Long l10, Long l11) {
+            long longValue = l11.longValue() - l10.longValue();
+            if (l11.longValue() > l10.longValue() && longValue < 0) {
+                return Long.MAX_VALUE;
+            }
+            if (l11.longValue() >= l10.longValue() || longValue <= 0) {
+                return longValue;
+            }
+            return Long.MIN_VALUE;
+        }
+
+        public Long maxValue() {
+            return Long.MAX_VALUE;
+        }
+
+        public Long minValue() {
+            return Long.MIN_VALUE;
+        }
+
+        public Long next(Long l10) {
+            long longValue = l10.longValue();
+            if (longValue == Long.MAX_VALUE) {
+                return null;
+            }
+            return Long.valueOf(longValue + 1);
+        }
+
+        /* access modifiers changed from: package-private */
+        public Long offset(Long l10, long j10) {
+            CollectPreconditions.checkNonnegative(j10, "distance");
+            long longValue = l10.longValue() + j10;
+            if (longValue < 0) {
+                Preconditions.checkArgument(l10.longValue() < 0, "overflow");
+            }
+            return Long.valueOf(longValue);
+        }
+
+        public Long previous(Long l10) {
+            long longValue = l10.longValue();
+            if (longValue == Long.MIN_VALUE) {
+                return null;
+            }
+            return Long.valueOf(longValue - 1);
+        }
+    }
+
+    public static DiscreteDomain<BigInteger> bigIntegers() {
+        return BigIntegerDomain.INSTANCE;
+    }
+
+    public static DiscreteDomain<Integer> integers() {
+        return IntegerDomain.INSTANCE;
+    }
+
+    public static DiscreteDomain<Long> longs() {
+        return LongDomain.INSTANCE;
+    }
+
+    public abstract long distance(C c10, C c11);
+
+    @CanIgnoreReturnValue
+    public C maxValue() {
+        throw new NoSuchElementException();
+    }
+
+    @CanIgnoreReturnValue
+    public C minValue() {
+        throw new NoSuchElementException();
+    }
+
+    public abstract C next(C c10);
+
+    /* access modifiers changed from: package-private */
+    public C offset(C c10, long j10) {
+        CollectPreconditions.checkNonnegative(j10, "distance");
+        long j11 = 0;
+        C c11 = c10;
+        while (j11 < j10) {
+            c11 = next(c11);
+            if (c11 != null) {
+                j11++;
+            } else {
+                String valueOf = String.valueOf(c10);
+                StringBuilder sb2 = new StringBuilder(valueOf.length() + 51);
+                sb2.append("overflowed computing offset(");
+                sb2.append(valueOf);
+                sb2.append(", ");
+                sb2.append(j10);
+                sb2.append(")");
+                throw new IllegalArgumentException(sb2.toString());
+            }
+        }
+        return c11;
+    }
+
+    public abstract C previous(C c10);
+
+    protected DiscreteDomain() {
+        this(false);
+    }
+
+    private DiscreteDomain(boolean z10) {
+        this.supportsFastOffset = z10;
+    }
+}

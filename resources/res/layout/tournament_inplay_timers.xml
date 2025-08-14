@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt">
+    <RelativeLayout android:id="@+id/timersLayout" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:id="@+id/runningTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentStart="true"/>
+        <TextView android:id="@+id/runningValue" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@+id/runningTitle" android:layout_alignParentStart="true"/>
+        <TextView android:id="@+id/nextBreakTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentEnd="true"/>
+        <TextView android:id="@+id/onBreakTitle" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentEnd="true"/>
+        <TextView android:id="@+id/nextBreakValue" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@+id/nextBreakTitle" android:layout_alignParentEnd="true"/>
+    </RelativeLayout>
+</merge>

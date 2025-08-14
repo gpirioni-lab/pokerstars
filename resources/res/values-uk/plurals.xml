@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="exo_controls_fastforward_by_amount_description">
+        <item quantity="one">Перемотати вперед на %d секунду</item>
+        <item quantity="few">Перемотати вперед на %d секунди</item>
+        <item quantity="many">Перемотати вперед на %d секунд</item>
+        <item quantity="other">Перемотати вперед на %d секунди</item>
+    </plurals>
+    <plurals name="exo_controls_rewind_by_amount_description">
+        <item quantity="one">Перемотати назад на %d секунду</item>
+        <item quantity="few">Перемотати назад на %d секунди</item>
+        <item quantity="many">Перемотати назад на %d секунд</item>
+        <item quantity="other">Перемотати назад на %d секунди</item>
+    </plurals>
+    <plurals name="lp_accessibility_links">
+        <item quantity="one">%1$s посилання</item>
+        <item quantity="other">Посилань: %1$s</item>
+    </plurals>
+    <plurals name="lp_ttr_message_days">
+        <item quantity="one">%1$s день</item>
+        <item quantity="other">Днів: %1$s</item>
+    </plurals>
+    <plurals name="lp_ttr_message_hours">
+        <item quantity="one">%1$s год.</item>
+        <item quantity="other">Годин: %1$s</item>
+    </plurals>
+    <plurals name="lp_ttr_message_minutes">
+        <item quantity="one">%1$s хв.</item>
+        <item quantity="other">Хвилин: %1$s</item>
+    </plurals>
+    <plurals name="lp_unread_message">
+        <item quantity="one">%1$d НЕПРОЧИТАНЕ ПОВІДОМЛЕННЯ</item>
+        <item quantity="other">НЕПРОЧИТАНИХ ПОВІДОМЛЕНЬ: %1$d</item>
+    </plurals>
+    <plurals name="lpmessaging_ui_quick_replies_count">
+        <item quantity="one">Усього %1$d елемент</item>
+        <item quantity="other">Усього елементів: %1$d</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d нове сповіщення</item>
+        <item quantity="few">%d нові сповіщення</item>
+        <item quantity="many">%d нових сповіщень</item>
+        <item quantity="other">%d нового сповіщення</item>
+    </plurals>
+    <plurals name="ua_selected_count">
+        <item quantity="one">Вибрано %1$d</item>
+        <item quantity="few">Вибрано %1$d</item>
+        <item quantity="many">Вибрано %1$d</item>
+        <item quantity="other">Вибрано %1$d</item>
+    </plurals>
+</resources>

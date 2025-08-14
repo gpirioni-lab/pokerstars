@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="exo_controls_fastforward_by_amount_description">
+        <item quantity="one">הרצה %d שניות קדימה</item>
+        <item quantity="two">הרצה %d שניות קדימה</item>
+        <item quantity="other">הרצה %d שניות קדימה</item>
+    </plurals>
+    <plurals name="exo_controls_rewind_by_amount_description">
+        <item quantity="one">הרצה %d שניות אחורה</item>
+        <item quantity="two">הרצה %d שניות אחורה</item>
+        <item quantity="other">הרצה %d שניות אחורה</item>
+    </plurals>
+    <plurals name="lp_accessibility_links">
+        <item quantity="one">‎%1$s קישור</item>
+        <item quantity="other">‎%1$s קישורים</item>
+    </plurals>
+    <plurals name="lp_ttr_message_days">
+        <item quantity="one">יום %1$s</item>
+        <item quantity="other">%1$s ימים</item>
+    </plurals>
+    <plurals name="lp_ttr_message_hours">
+        <item quantity="one">שעה %1$s</item>
+        <item quantity="other">%1$s שעות</item>
+    </plurals>
+    <plurals name="lp_ttr_message_minutes">
+        <item quantity="one"> ‎%1$s דקה</item>
+        <item quantity="other">%1$s דקות</item>
+    </plurals>
+    <plurals name="lp_unread_message">
+        <item quantity="one">%1$d הודעה שלא נקראה</item>
+        <item quantity="other">%1$d הודעות שלא נקראו</item>
+    </plurals>
+    <plurals name="lpmessaging_ui_quick_replies_count">
+        <item quantity="one">%1$d סה“כ פריט</item>
+        <item quantity="other">%1$d סה“כ פריטים</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">התראה חדשה אחת (%d)</item>
+        <item quantity="two">%d התראות חדשות</item>
+        <item quantity="many">%d התראות חדשות</item>
+        <item quantity="other">%d התראות חדשות</item>
+    </plurals>
+    <plurals name="ua_selected_count">
+        <item quantity="one">%1$dנבחר</item>
+        <item quantity="two">%1$dנבחרו</item>
+        <item quantity="many">%1$dנבחרו</item>
+        <item quantity="other">%1$dנבחרו</item>
+    </plurals>
+</resources>

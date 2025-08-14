@@ -1,0 +1,12 @@
+package com.google.android.gms.internal.measurement;
+
+final class zzfl implements zzje {
+    static final zzje zza = new zzfl();
+
+    private zzfl() {
+    }
+
+    public final boolean zza(int i10) {
+        return zzfk.zza(i10) != null;
+    }
+}

@@ -1,0 +1,7 @@
+package jf;
+
+public final /* synthetic */ class e implements Runnable {
+    public final void run() {
+        f.L();
+    }
+}

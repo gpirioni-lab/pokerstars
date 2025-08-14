@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:id="@+id/mainLayout" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <com.pokerstars.casinog.views.MfInfoLabelView android:id="@+id/infoLabelView" android:layout_width="0dp" android:layout_height="wrap_content" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0"/>
+    <com.google.android.material.textfield.TextInputLayout android:theme="@style/AccentTheme" android:id="@+id/tilLimit" android:layout_width="0dp" android:layout_height="wrap_content" app:endIconDrawable="@drawable/ic_lock" app:endIconMode="-1" app:errorEnabled="true" app:hintEnabled="true" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toBottomOf="@+id/infoLabelView">
+        <com.google.android.material.textfield.TextInputEditText android:id="@+id/etLimit" android:background="@android:color/transparent" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="1"/>
+    </com.google.android.material.textfield.TextInputLayout>
+    <com.pokerstars.casinog.views.MfQuickLimitAmountsView android:id="@+id/quick_amounts" android:layout_width="0dp" android:layout_height="wrap_content" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toBottomOf="@+id/tilLimit"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

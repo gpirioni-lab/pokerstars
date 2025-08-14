@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:theme="@style/AccentTheme" android:id="@+id/mainLayout" android:layout_width="match_parent" android:layout_height="match_parent">
+    <androidx.core.widget.NestedScrollView android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+            <TextView android:id="@+id/blacklistedCheckDescription" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+            <com.pokerstars.casinog.views.MfInfoLabelView android:id="@+id/selectDocumentTypeLabel" android:layout_width="match_parent" android:layout_height="0dp"/>
+            <com.google.android.material.textfield.TextInputLayout android:id="@+id/tilDocumentNumber" android:layout_width="match_parent" android:layout_height="wrap_content" app:errorEnabled="true" app:hintEnabled="true">
+                <com.google.android.material.textfield.TextInputEditText android:id="@+id/etDocumentNumber" android:background="@android:color/transparent" android:nextFocusDown="@+id/etDateOfBirth" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="1"/>
+            </com.google.android.material.textfield.TextInputLayout>
+            <com.google.android.material.textfield.TextInputLayout android:id="@+id/tilDateOfBirth" android:layout_width="match_parent" android:layout_height="wrap_content" app:errorEnabled="true" app:hintEnabled="true">
+                <com.google.android.material.textfield.TextInputEditText android:id="@+id/etDateOfBirth" android:background="@android:color/transparent" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="1" android:imeOptions="actionDone"/>
+            </com.google.android.material.textfield.TextInputLayout>
+            <View android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"/>
+            <com.pokerstars.casinog.views.MfSwitchView android:id="@+id/acknowledgeSwitch" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+            <com.pokerstars.casinog.views.MfErrorView android:id="@+id/errorView" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+            <Button android:layout_gravity="center_horizontal" android:id="@+id/continueButton" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt">
+    <item android:top="17dp" android:bottom="7dp">
+        <shape android:shape="rectangle">
+            <size android:height="100dp" android:width="206dp"/>
+            <solid android:color="@color/default_dialog_background_color"/>
+            <stroke android:width="1dp" android:color="@color/starsBorders"/>
+            <corners android:radius="10dp"/>
+            <padding android:top="17dp"/>
+        </shape>
+    </item>
+    <item android:gravity="top|left|center_vertical|center_horizontal|center" android:left="30dp" android:top="-12dp">
+        <rotate android:fromDegrees="45">
+            <shape android:shape="rectangle">
+                <size android:height="24dp" android:width="24dp"/>
+                <stroke android:width="1dp" android:color="@color/starsBorders"/>
+            </shape>
+        </rotate>
+    </item>
+    <item android:gravity="top|left|center_vertical|center_horizontal|center" android:left="30dp" android:top="-11dp">
+        <rotate android:fromDegrees="45">
+            <shape android:shape="rectangle">
+                <size android:height="24dp" android:width="24dp"/>
+                <solid android:color="@color/default_dialog_background_color"/>
+            </shape>
+        </rotate>
+    </item>
+</layer-list>

@@ -1,0 +1,10 @@
+package com.google.android.material.carousel;
+
+import com.google.android.material.shape.CornerSize;
+import com.google.android.material.shape.ShapeAppearanceModel;
+
+public final /* synthetic */ class b implements ShapeAppearanceModel.CornerSizeUnaryOperator {
+    public final CornerSize apply(CornerSize cornerSize) {
+        return MaskableFrameLayout.lambda$setShapeAppearanceModel$0(cornerSize);
+    }
+}

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt">
+    <com.pokerstars.casinog.views.BaseSlider android:id="@+id/range_slider" android:layout_width="0dp" android:layout_height="0dp" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintHeight_min="60dp" app:layout_constraintLeft_toRightOf="@+id/tv_min" app:layout_constraintRight_toLeftOf="@+id/tv_max" app:layout_constraintTop_toTopOf="0" app:layout_constraintWidth_max="560dp"/>
+    <TextView android:gravity="center" android:id="@+id/tv_min" android:layout_width="0dp" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintLeft_toLeftOf="0" app:layout_constraintRight_toLeftOf="@+id/range_slider" app:layout_constraintTop_toTopOf="0" app:layout_constraintWidth_percent="0.1"/>
+    <TextView android:gravity="center" android:id="@+id/tv_max" android:layout_width="0dp" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintLeft_toRightOf="@+id/range_slider" app:layout_constraintRight_toRightOf="0" app:layout_constraintTop_toTopOf="0" app:layout_constraintWidth_percent="0.1"/>
+</merge>

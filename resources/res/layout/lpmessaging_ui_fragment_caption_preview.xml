@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:orientation="vertical" android:background="@color/lp_caption_preview_fragment_background_color" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent" android:layoutDirection="ltr">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginBottom="@dimen/lp_caption_preview_edit_text_height">
+        <ImageView android:id="@+id/lpui_caption_preview_image" android:layout_width="match_parent" android:layout_height="match_parent" android:contentDescription="@string/lp_accessibility_photo_preview"/>
+        <TextView android:textSize="@dimen/xxlarge_text_size" android:textColor="@color/lp_enter_msg_text" android:gravity="center_horizontal" android:id="@+id/lpui_caption_preview_text" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+    </LinearLayout>
+    <LinearLayout android:layout_gravity="bottom" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+        <View android:id="@+id/lpui_caption_enter_message_divider" android:background="@color/enter_message_top_separator_color" android:layout_width="match_parent" android:layout_height="1dp"/>
+        <include android:id="@+id/lpui_base_enter_message" android:layout_width="match_parent" android:layout_height="wrap_content" layout="@layout/lpinfra_ui_base_enter_message_layout"/>
+    </LinearLayout>
+</FrameLayout>

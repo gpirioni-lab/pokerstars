@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:height="276dp" android:width="276dp" android:viewportWidth="276" android:viewportHeight="276">
+    <path android:fillColor="@drawable/$races_info_instantbonus_big__0" android:pathData="M17.386,0.5L258.614,0.5A16.886,16.886 0,0 1,275.5 17.386L275.5,258.614A16.886,16.886 0,0 1,258.614 275.5L17.386,275.5A16.886,16.886 0,0 1,0.5 258.614L0.5,17.386A16.886,16.886 0,0 1,17.386 0.5z" android:fillType="1"/>
+    <group>
+        <clip-path android:pathData="M17.386,0.5L258.614,0.5A16.886,16.886 0,0 1,275.5 17.386L275.5,258.614A16.886,16.886 0,0 1,258.614 275.5L17.386,275.5A16.886,16.886 0,0 1,0.5 258.614L0.5,17.386A16.886,16.886 0,0 1,17.386 0.5z"/>
+        <path android:fillColor="#fff" android:pathData="M146.513,74.72l36.563,38.892 6.857,-38.892h-43.42zM86.064,74.72l6.857,38.892 36.563,-38.892h-43.42zM103.494,113.747l29.99,0.001h4.516l34.504,-0.001 -34.505,-36.703 -34.504,36.703zM191.106,113.747h35.892l-29.535,-36.06 -6.357,36.06zM49,113.747h35.892l-6.358,-36.06 -29.534,36.06zM192.233,121.61l-1.127,0.003 -41.836,90.967 77.73,-90.97h-34.767zM93.688,121.61l44.311,96.644 44.31,-96.644h-88.62zM49,121.613l77.727,90.967 -41.836,-90.967L49,121.613z" android:fillType="1"/>
+    </group>
+</vector>

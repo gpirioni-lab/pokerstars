@@ -1,0 +1,108 @@
+package com.google.android.gms.internal.ads;
+
+import android.net.Uri;
+import androidx.annotation.Nullable;
+import com.google.android.exoplayer2.C;
+import com.plaid.internal.f;
+
+public final class zzcv {
+    private static final String zzA = Integer.toString(8, 36);
+    private static final String zzB = Integer.toString(9, 36);
+    private static final String zzC = Integer.toString(10, 36);
+    private static final String zzD = Integer.toString(11, 36);
+    private static final String zzE = Integer.toString(12, 36);
+    private static final String zzF = Integer.toString(13, 36);
+    public static final Object zza = new Object();
+    public static final zzn zzb = zzcu.zza;
+    private static final Object zzr = new Object();
+    private static final zzbp zzs;
+    private static final String zzt = Integer.toString(1, 36);
+    private static final String zzu = Integer.toString(2, 36);
+    private static final String zzv = Integer.toString(3, 36);
+    private static final String zzw = Integer.toString(4, 36);
+    private static final String zzx = Integer.toString(5, 36);
+    private static final String zzy = Integer.toString(6, 36);
+    private static final String zzz = Integer.toString(7, 36);
+    public Object zzc = zza;
+    @Deprecated
+    @Nullable
+    public Object zzd;
+    public zzbp zze = zzs;
+    public long zzf;
+    public long zzg;
+    public long zzh;
+    public boolean zzi;
+    public boolean zzj;
+    @Deprecated
+    public boolean zzk;
+    @Nullable
+    public zzbf zzl;
+    public boolean zzm;
+    public long zzn;
+    public long zzo;
+    public int zzp;
+    public int zzq;
+
+    static {
+        zzar zzar = new zzar();
+        zzar.zza("androidx.media3.common.Timeline");
+        zzar.zzb(Uri.EMPTY);
+        zzs = zzar.zzc();
+    }
+
+    public final boolean equals(@Nullable Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (obj != null && zzcv.class.equals(obj.getClass())) {
+            zzcv zzcv = (zzcv) obj;
+            if (zzfk.zzD(this.zzc, zzcv.zzc) && zzfk.zzD(this.zze, zzcv.zze) && zzfk.zzD((Object) null, (Object) null) && zzfk.zzD(this.zzl, zzcv.zzl) && this.zzf == zzcv.zzf && this.zzg == zzcv.zzg && this.zzh == zzcv.zzh && this.zzi == zzcv.zzi && this.zzj == zzcv.zzj && this.zzm == zzcv.zzm && this.zzo == zzcv.zzo && this.zzp == zzcv.zzp && this.zzq == zzcv.zzq) {
+                return true;
+            }
+            return false;
+        }
+        return false;
+    }
+
+    public final int hashCode() {
+        int i10;
+        int hashCode = ((this.zzc.hashCode() + f.SDK_ASSET_ICON_PROGRESS_VALUE) * 31) + this.zze.hashCode();
+        zzbf zzbf = this.zzl;
+        if (zzbf == null) {
+            i10 = 0;
+        } else {
+            i10 = zzbf.hashCode();
+        }
+        long j10 = this.zzf;
+        long j11 = this.zzg;
+        long j12 = this.zzh;
+        int i11 = (((((((((((((hashCode * 961) + i10) * 31) + ((int) (j10 ^ (j10 >>> 32)))) * 31) + ((int) (j11 ^ (j11 >>> 32)))) * 31) + ((int) (j12 ^ (j12 >>> 32)))) * 31) + (this.zzi ? 1 : 0)) * 31) + (this.zzj ? 1 : 0)) * 31) + (this.zzm ? 1 : 0);
+        long j13 = this.zzo;
+        return ((((((i11 * 961) + ((int) (j13 ^ (j13 >>> 32)))) * 31) + this.zzp) * 31) + this.zzq) * 31;
+    }
+
+    public final zzcv zza(Object obj, @Nullable zzbp zzbp, @Nullable Object obj2, long j10, long j11, long j12, boolean z10, boolean z11, @Nullable zzbf zzbf, long j13, long j14, int i10, int i11, long j15) {
+        zzbf zzbf2 = zzbf;
+        this.zzc = obj;
+        this.zze = zzbp == null ? zzs : zzbp;
+        this.zzd = null;
+        this.zzf = C.TIME_UNSET;
+        this.zzg = C.TIME_UNSET;
+        this.zzh = C.TIME_UNSET;
+        this.zzi = z10;
+        this.zzj = z11;
+        this.zzk = zzbf2 != null;
+        this.zzl = zzbf2;
+        this.zzn = 0;
+        this.zzo = j14;
+        this.zzp = 0;
+        this.zzq = 0;
+        this.zzm = false;
+        return this;
+    }
+
+    public final boolean zzb() {
+        zzdy.zzf(this.zzk == (this.zzl != null));
+        return this.zzl != null;
+    }
+}

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@+id/playerInfoLayout" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:id="@+id/playerPositionTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintLeft_toLeftOf="0" app:layout_constraintTop_toTopOf="0"/>
+        <TextView android:id="@+id/playerPositionValue" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintRight_toRightOf="0" app:layout_constraintTop_toTopOf="@+id/playerPositionTitle"/>
+        <TextView android:gravity="left|center_vertical|center_horizontal|center|start" android:id="@+id/playersRemainingTitle" android:layout_width="0dp" android:layout_height="wrap_content" android:maxLines="2" app:layout_constraintBottom_toBottomOf="@+id/playersRemainingBarrier" app:layout_constraintLeft_toLeftOf="0" app:layout_constraintRight_toLeftOf="@+id/playersRemainingValue" app:layout_constraintTop_toBottomOf="@+id/playerPositionTitle"/>
+        <TextView android:gravity="right|center_vertical|center_horizontal|center|end" android:id="@+id/playersRemainingValue" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="2" app:layout_constraintBottom_toBottomOf="@+id/playersRemainingBarrier" app:layout_constraintRight_toRightOf="0" app:layout_constraintTop_toBottomOf="@+id/playerPositionTitle"/>
+        <androidx.constraintlayout.widget.Barrier android:id="@+id/playersRemainingBarrier" android:layout_width="wrap_content" android:layout_height="wrap_content" app:barrierDirection="3" app:constraint_referenced_ids="playersRemainingTitle,playersRemainingValue"/>
+        <androidx.constraintlayout.widget.Group android:id="@+id/playerPosition" android:layout_width="wrap_content" android:layout_height="wrap_content" app:constraint_referenced_ids="playerPositionTitle,playerPositionValue"/>
+        <androidx.constraintlayout.widget.Group android:id="@+id/playersRemaining" android:layout_width="wrap_content" android:layout_height="wrap_content" app:constraint_referenced_ids="playersRemainingTitle,playersRemainingValue"/>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</merge>

@@ -1,0 +1,3107 @@
+{
+  "settings-poker": [
+    {
+      "uuid": "widget-section-header",
+      "style": "account-no-header-style",
+      "items": [
+        {
+          "uuid": "widget-cell-switch",
+          "title": "{i18n.TXTCLI_4_Color_Deck}",
+          "style": "settings-secondary-switch-wgt-style",
+          "action": {
+            "uuid": "prefs-poker-action-toggle",
+            "d": "fourcolordeck"
+          }
+        },
+        {
+          "uuid": "widget-cell-divider-line",
+          "style": "account-indent-line-divider-widget-style"
+        },
+        {
+          "visibility": "{player.showStackInBBVisible}",
+          "uuid": "widget-cell-switch",
+          "title": "{i18n.TXTCLI_Stack_in_Big_Blinds}",
+          "style": "settings-secondary-switch-wgt-style",
+          "action": {
+            "uuid": "prefs-poker-action-toggle",
+            "d": "showstackinbb"
+          }
+        },
+        {
+          "visibility": "{player.showStackInBBVisible}",
+          "uuid": "widget-cell-divider-line",
+          "style": "account-indent-line-divider-widget-style"
+        },
+        {
+          "visibility": [
+            "{static.license:NL!}",
+            "{dyn.hsp:noCashAutoRebuy!}"
+          ],
+          "uuid": "widget-cell-switch",
+          "title": "{i18n.TXTCLI_Auto_Rebuy_XRing_GamesX}",
+          "style": "settings-secondary-switch-wgt-style",
+          "action": {
+            "uuid": "prefs-poker-action-toggle",
+            "d": "autorebuycashgames"
+          }
+        },
+        {
+          "visibility": [
+            "{static.license:SE|NL!}",
+            "{dyn.hsp:noCashAutoRebuy!}"
+          ],
+          "uuid": "widget-cell-divider-line",
+          "style": "account-indent-line-divider-widget-style"
+        },
+        {
+          "visibility": "{static.license:PT!}",
+          "uuid": "widget-cell-switch",
+          "title": "{i18n.TXTCLI_Automatically_muck_hands}",
+          "style": "settings-secondary-switch-wgt-style",
+          "action": {
+            "uuid": "prefs-poker-action-toggle",
+            "d": "automuckhands"
+          }
+        },
+        {
+          "visibility": "{static.license:PT!}",
+          "uuid": "widget-cell-divider-line",
+          "style": "account-indent-line-divider-widget-style"
+        },
+        {
+          "uuid": "widget-cell-switch",
+          "title": "{i18n.TXTCLI_Auto_switch_tables}",
+          "style": "settings-secondary-switch-wgt-style",
+          "action": {
+            "uuid": "prefs-action-toggle",
+            "d": "mfprefs_autoswitchtables_on"
+          }
+        },
+        {
+          "uuid": "widget-cell-divider-line",
+          "style": "account-indent-line-divider-widget-style"
+        },
+        {
+          "visibility": "{player.throwablesVisible}",
+          "uuid": "widget-cell-switch",
+          "title": "{i18n.TXTCLI_Throwables}",
+          "style": "settings-secondary-switch-wgt-style",
+          "action": {
+            "uuid": "prefs-poker-action-toggle",
+            "d": "tablethrowables"
+          }
+        },
+        {
+          "visibility": "{player.throwablesVisible}",
+          "uuid": "widget-cell-divider-line",
+          "style": "account-indent-line-divider-widget-style"
+        },
+        {
+          "uuid": "widget-cell-switch",
+          "title": "{i18n.TXTMOB_Card_Animation}",
+          "style": "settings-secondary-switch-wgt-style",
+          "action": {
+            "uuid": "prefs-poker-action-toggle",
+            "d": "cardanimation"
+          }
+        },
+        {
+          "uuid": "widget-cell-divider-line",
+          "style": "account-indent-line-divider-widget-style"
+        },
+        {
+          "uuid": "widget-cell-switch",
+          "title": "{i18n.TXTMOB_Gameplay_Animation}",
+          "style": "settings-secondary-switch-wgt-style",
+          "action": {
+            "uuid": "prefs-poker-action-toggle",
+            "d": "tableambientanimation"
+          }
+        },
+        {
+          "uuid": "widget-cell-divider-line",
+          "style": "account-indent-line-divider-widget-style"
+        },
+        {
+          "visibility": "{dyn.hsp:rabbit-hunt}",
+          "uuid": "widget-cell-switch",
+          "title": "{i18n.TXTCLI_Rabbit_Hunt}",
+          "style": "settings-secondary-switch-wgt-style",
+          "action": {
+            "uuid": "prefs-poker-action-toggle",
+            "d": "tablearabbithunt"
+          }
+        },
+        {
+          "visibility": "{dyn.hsp:rabbit-hunt}",
+          "uuid": "widget-cell-divider-line",
+          "style": "account-indent-line-divider-widget-style"
+        },
+        {
+          "visibility": "{dyn.hsp:card-sort-setting}",
+          "uuid": "widget-cell-switch",
+          "title": "{i18n.TXTCLI_Card_Sorting}",
+          "style": "settings-secondary-switch-wgt-style",
+          "action": {
+            "uuid": "prefs-poker-action-toggle",
+            "d": "tableacardsorting"
+          }
+        },
+        {
+          "visibility": "{dyn.hsp:card-sort-setting}",
+          "uuid": "widget-cell-divider-line",
+          "style": "account-indent-line-divider-widget-style"
+        },
+        {
+          "visibility": "{dyn.hsp:winning-hand-animation}",
+          "uuid": "widget-cell-switch",
+          "title": "{i18n.TXTMOB_Winning_Hand_Animation}",
+          "style": "settings-secondary-switch-wgt-style",
+          "action": {
+            "uuid": "prefs-poker-action-toggle",
+            "d": "wincardanimation"
+          }
+        },
+        {
+          "visibility": "{dyn.hsp:winning-hand-animation}",
+          "uuid": "widget-cell-divider-line",
+          "style": "account-indent-line-divider-widget-style"
+        },
+        {
+          "visibility": "{static.license:ES|PT|FR!}",
+          "uuid": "widget-cell-multiline",
+          "title": "{i18n.TXTCLI_Run_it_twice}",
+          "style": "menu-secondary-settings-multiline-cell-style",
+          "action": {
+            "uuid": "action-sn-show",
+            "d": "sn.settings-run-it-twice"
+          },
+          "detail": {
+            "title": "{player.runItTwice}"
+          }
+        },
+        {
+          "visibility": "{static.license:ES|PT|FR!}",
+          "uuid": "widget-cell-divider-line",
+          "style": "account-indent-line-divider-widget-style"
+        },
+        {
+          "visibility": "{player.prestigeVisible}",
+          "uuid": "widget-cell-switch",
+          "title": "{i18n.TXTCLI_Prestige}",
+          "style": "settings-secondary-switch-wgt-style",
+          "action": {
+            "uuid": "prefs-poker-action-toggle",
+            "d": "tableprestige"
+          }
+        },
+        {
+          "visibility": "{player.prestigeVisible}",
+          "uuid": "widget-cell-divider-line",
+          "style": "account-indent-line-divider-widget-style"
+        },
+        {
+          "uuid": "widget-cell-switch",
+          "title": "{i18n.TXTCLI_Ambient_Table_Sounds}",
+          "style": "settings-secondary-switch-wgt-style",
+          "action": {
+            "uuid": "prefs-poker-action-toggle",
+            "d": "tableambientsound"
+          }
+        },
+        {
+          "uuid": "widget-cell-divider-line",
+          "style": "account-indent-line-divider-widget-style"
+        },
+        {
+          "visibility": false,
+          "uuid": "widget-cell-switch",
+          "title": "{i18n.TXTMOB_Player_messages}",
+          "style": "settings-secondary-switch-wgt-style",
+          "action": {
+            "uuid": "prefs-poker-action-toggle",
+            "d": "playermessages"
+          }
+        },
+        {
+          "visibility": false,
+          "uuid": "widget-cell-divider-line",
+          "style": "account-indent-line-divider-widget-style"
+        },
+        {
+          "visibility": false,
+          "uuid": "widget-cell-multiline",
+          "title": "{i18n.TXTCLI_Automatically_Trigger_the_Time_ELL}",
+          "style": "menu-secondary-settings-multiline-cell-style",
+          "action": {
+            "uuid": "action-sn-show",
+            "d": "sn.settings-time-bank"
+          },
+          "detail": {
+            "title": "{player.timeBankStr}"
+          }
+        },
+        {
+          "visibility": false,
+          "uuid": "widget-cell-divider-line",
+          "style": "account-indent-line-divider-widget-style"
+        },
+        {
+          "visibility": "{cfg.withSettingsBettingButtons}",
+          "uuid": "widget-cell-push",
+          "title": "{i18n.TXTMOB_Preset_betting_amounts}",
+          "style": "menu-secondary-cell-style",
+          "action": {
+            "uuid": "action-sn-show",
+            "d": "sn.settings-betting-buttons"
+          }
+        },
+        {
+          "visibility": "{cfg.withSettingsBettingButtons}",
+          "uuid": "widget-cell-divider-line",
+          "style": "account-indent-line-divider-widget-style"
+        }
+      ]
+    }
+  ],
+  "settings-time-bank": [
+    {
+      "uuid": "widget-section-header",
+      "detail": {
+        "key": "player_time_bank"
+      },
+      "style": "account-no-header-style",
+      "items": [
+        {
+          "uuid": "widget-cell-checked",
+          "title": "{i18n.TXTCLI_Always}",
+          "style": "settings-checked-cell-style",
+          "action": {
+            "uuid": "action-set-time-bank-state",
+            "d": 1
+          },
+          "detail": {
+            "visibility": "{player.time_bank_always}"
+          }
+        },
+        {
+          "uuid": "widget-cell-divider-line",
+          "style": "account-indent-line-divider-widget-style"
+        },
+        {
+          "uuid": "widget-cell-checked",
+          "title": "{i18n.TXTCLI_When_you_have_money_invested_i_ELL}",
+          "style": "settings-checked-cell-style",
+          "action": {
+            "uuid": "action-set-time-bank-state",
+            "d": 0
+          },
+          "detail": {
+            "visibility": "{player.time_bank_when_money_invested}"
+          }
+        },
+        {
+          "uuid": "widget-cell-divider-line",
+          "style": "account-indent-line-divider-widget-style"
+        },
+        {
+          "uuid": "widget-cell-checked",
+          "title": "{i18n.TXTCLI_Never}",
+          "style": "settings-checked-cell-style",
+          "action": {
+            "uuid": "action-set-time-bank-state",
+            "d": 2
+          },
+          "detail": {
+            "visibility": "{player.time_bank_never}"
+          }
+        },
+        {
+          "uuid": "widget-cell-divider-line",
+          "style": "account-indent-line-divider-widget-style"
+        }
+      ]
+    }
+  ],
+  "settings-run-it-twice": [
+    {
+      "uuid": "widget-section-header",
+      "style": "account-header-no-title-style",
+      "detail": {
+        "key": "player_rit_mode"
+      },
+      "items": [
+        {
+          "uuid": "widget-cell-checked",
+          "title": "{i18n.TXTCLI_Never}",
+          "style": "settings-checked-cell-style",
+          "action": {
+            "uuid": "action-set-rit-mode",
+            "d": 0
+          },
+          "detail": {
+            "visibility": "{player.rit_never}"
+          }
+        },
+        {
+          "uuid": "widget-cell-divider-line",
+          "style": "account-indent-line-divider-widget-style"
+        },
+        {
+          "uuid": "widget-cell-checked",
+          "title": "{i18n.TXTCLI_Always}",
+          "style": "settings-checked-cell-style",
+          "action": {
+            "uuid": "action-set-rit-mode",
+            "d": 1
+          },
+          "detail": {
+            "visibility": "{player.rit_always}"
+          }
+        },
+        {
+          "uuid": "widget-cell-divider-line",
+          "style": "account-indent-line-divider-widget-style"
+        },
+        {
+          "uuid": "widget-cell-checked",
+          "title": "{i18n.TXTCLI_By_Table_Xdefault_is_ONX}",
+          "style": "settings-checked-cell-style",
+          "action": {
+            "uuid": "action-set-rit-mode",
+            "d": 2
+          },
+          "detail": {
+            "visibility": "{player.rit_table_on}"
+          }
+        },
+        {
+          "uuid": "widget-cell-divider-line",
+          "style": "account-indent-line-divider-widget-style"
+        },
+        {
+          "uuid": "widget-cell-checked",
+          "title": "{i18n.TXTCLI_By_Table_Xdefault_is_OFFX}",
+          "style": "settings-checked-cell-style",
+          "action": {
+            "uuid": "action-set-rit-mode",
+            "d": 3
+          },
+          "detail": {
+            "visibility": "{player.rit_table_off}"
+          }
+        },
+        {
+          "uuid": "widget-cell-divider-line",
+          "style": "account-indent-line-divider-widget-style"
+        }
+      ]
+    }
+  ],
+  "settings-business-events": [
+    {
+      "uuid": "widget-section-header",
+      "style": "account-header-no-title-style",
+      "detail": {
+        "key": "app_business_event_endpoint"
+      },
+      "items": [
+        {
+          "uuid": "widget-cell-checked",
+          "title": "Default",
+          "style": "settings-checked-cell-style",
+          "action": {
+            "uuid": "action-business-events-endpoint",
+            "d": 0
+          },
+          "detail": {
+            "visibility": "{dyn.withSnowplowDefault}"
+          }
+        },
+        {
+          "uuid": "widget-cell-checked",
+          "title": "Kibana",
+          "style": "settings-checked-cell-style",
+          "action": {
+            "uuid": "action-business-events-endpoint",
+            "d": 1
+          },
+          "detail": {
+            "visibility": "{dyn.withSnowplowKibana}"
+          }
+        },
+        {
+          "uuid": "widget-cell-checked",
+          "title": "Databricks",
+          "style": "settings-checked-cell-style",
+          "action": {
+            "uuid": "action-business-events-endpoint",
+            "d": 2
+          },
+          "detail": {
+            "visibility": "{dyn.withSnowplowDatabricks}"
+          }
+        },
+        {
+          "uuid": "widget-cell-checked",
+          "title": "Production",
+          "style": "settings-checked-cell-style",
+          "action": {
+            "uuid": "action-business-events-endpoint",
+            "d": 3
+          },
+          "detail": {
+            "visibility": "{dyn.withSnowplowProduction}"
+          }
+        }
+      ]
+    },
+    {
+      "uuid": "widget-cell-text",
+      "title": "Changes will take effect after app restart",
+      "style": "settings-description-wgt-style"
+    }
+  ],
+  "settings-announcements": [
+    {
+      "uuid": "widget-section-header",
+      "style": "account-header-no-title-style",
+      "items": [
+        {
+          "uuid": "widget-cell-checked",
+          "title": "{i18n.TXTCLI_Block_Pop_Up_Announcements}",
+          "style": "settings-checked-cell-style",
+          "action": {
+            "uuid": "action-set-announcements-display",
+            "d": 1
+          },
+          "detail": {
+            "visibility": "{player.announcements_block_pop_up}"
+          }
+        },
+        {
+          "uuid": "widget-cell-divider-line",
+          "style": "account-indent-line-divider-widget-style"
+        },
+        {
+          "uuid": "widget-cell-checked",
+          "title": "{i18n.TXTCLI_Block_Pop_Up_and_Chat_Announce_ELL}",
+          "style": "settings-checked-cell-style",
+          "action": {
+            "uuid": "action-set-announcements-display",
+            "d": 2
+          },
+          "detail": {
+            "visibility": "{player.announcements_block_pop_up_and_chat}"
+          }
+        },
+        {
+          "uuid": "widget-cell-divider-line",
+          "style": "account-indent-line-divider-widget-style"
+        },
+        {
+          "uuid": "widget-cell-checked",
+          "title": "{i18n.TXTCLI_Show_All}",
+          "style": "settings-checked-cell-style",
+          "action": {
+            "uuid": "action-set-announcements-display",
+            "d": 0
+          },
+          "detail": {
+            "visibility": "{player.announcements_show_all}"
+          }
+        },
+        {
+          "uuid": "widget-cell-divider-line",
+          "style": "account-indent-line-divider-widget-style"
+        }
+      ]
+    }
+  ],
+  "pkr-tournament-detail": [
+    {
+      "uuid": "tournament-buyin-widget",
+      "style": "pkr-tournament-buyin-widget-style"
+    },
+    {
+      "uuid": "common-divider-widget",
+      "style": "pkr-gap-divider-widget-style"
+    },
+    {
+      "visibility": "{tourn.withDescrMessage}",
+      "uuid": "common-divider-widget",
+      "style": "pkr-full-divider-widget-style"
+    },
+    {
+      "visibility": "{tourn.withDescrMessage}",
+      "uuid": "poker-attributed-label-widget",
+      "custom": {
+        "title": "{tourn.descrMessage}",
+        "excludeLink": true
+      },
+      "style": "@pkr-tournament-centered-label-widget-style"
+    },
+    {
+      "uuid": "common-divider-widget",
+      "style": "pkr-full-divider-widget-style"
+    },
+    {
+      "visibility": [
+        "{tourn.isTournamentCancelled}"
+      ],
+      "uuid": "common-push-widget",
+      "style": "pkr-common-push-widget-style",
+      "detail": {
+        "countdown": false,
+        "leftImg": "&ic_pkr_tnmnt_starts_in",
+        "leftLbl": {
+          "title": "{i18n.TXTCLI_Cancelled}",
+          "style": "@pkr-label-value"
+        }
+      }
+    },
+    {
+      "visibility": [
+        "{tourn.isSubscribed}",
+        "{tourn.isRegistering!}",
+        "{tourn.isTournamentCancelled!}"
+      ],
+      "uuid": "common-push-widget",
+      "style": "pkr-common-push-widget-style",
+      "detail": {
+        "countdown": "tourn.isLateRegOrReentryOpen",
+        "leftImg": "&ic_pkr_tnmnt_starts_in",
+        "leftLbl": {
+          "title": {
+            "0": "{0} {1}",
+            "_KEY_": "{tourn.isLateRegOrReentryOpen}",
+            "*": "{0} {1}\n{2} {3}"
+          },
+          "args": [
+            {
+              "value": "tourn.timePrefix",
+              "style": "@pkr-label-description"
+            },
+            {
+              "value": "tourn.startTime",
+              "style": "@pkr-label-value"
+            },
+            {
+              "value": "tourn.lateRegOrReentryTitle",
+              "style": "@pkr-label-description"
+            },
+            {
+              "value": "tourn.lateRegEnds",
+              "style": "@pkr-label-value"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "visibility": [
+        "{tourn.isSubscribed}",
+        "{tourn.isRegistering}",
+        "{tourn.isMTT}"
+      ],
+      "uuid": "common-push-widget",
+      "style": "pkr-common-push-widget-style",
+      "detail": {
+        "countdown": true,
+        "leftImg": "&ic_pkr_tnmnt_starts_in",
+        "leftLbl": {
+          "title": {
+            "0": "{0} {1}",
+            "_KEY_": "{tourn.isLateRegOrReentryOpen}",
+            "*": "{0} {1}\n{2} {3}"
+          },
+          "args": [
+            {
+              "value": "tourn.timePrefix",
+              "style": "@pkr-label-description"
+            },
+            {
+              "value": "tourn.startTime",
+              "style": "@pkr-label-value"
+            },
+            {
+              "value": "tourn.lateRegOrReentryTitle",
+              "style": "@pkr-label-description"
+            },
+            {
+              "value": "tourn.lateRegEnds",
+              "style": "@pkr-label-value"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "visibility": [
+        "{tourn.isSubscribed!}",
+        "{tourn.isMTT!}"
+      ],
+      "uuid": "common-push-widget",
+      "style": "pkr-common-push-widget-style",
+      "detail": {
+        "countdown": true,
+        "leftImg": "&ic_pkr_tnmnt_starts_in",
+        "leftLbl": {
+          "title": "{i18n.TXTCLI_Starts_when_N0_entrants_regist_ELL*}",
+          "args": [
+            {
+              "value": "tourn.minMaxPlayers",
+              "style": "@label-medium"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "visibility": [
+        "{tourn.isSubscribed}",
+        "{tourn.isRegistering}",
+        "{tourn.isMTT!}"
+      ],
+      "uuid": "common-push-widget",
+      "style": "pkr-common-push-widget-style",
+      "detail": {
+        "countdown": true,
+        "leftImg": "&ic_pkr_tnmnt_starts_in",
+        "leftLbl": {
+          "title": "{i18n.TXTMOB_Starts_when_N0_players_registe_ELL*}",
+          "args": [
+            {
+              "value": "tourn.minMaxPlayers",
+              "style": "@label-medium"
+            },
+            {
+              "value": "tourn.entrants",
+              "style": "@label-medium"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "visibility": "{tourn.isMultiDay}",
+      "uuid": "common-push-widget",
+      "style": "pkr-common-push-widget-style-multiday",
+      "title": "{tourn.multiDayInfo}"
+    },
+    {
+      "visibility": "{tourn.isDelayed}",
+      "uuid": "common-push-widget",
+      "style": "pkr-common-push-widget-red-style",
+      "detail": {
+        "leftImg": "&ic_pkr_session_reminder",
+        "title": "{i18n.TXTCLI_The_tournament_has_been_delaye_ELL}"
+      }
+    },
+    {
+      "visibility": "{tourn.isDelayed}",
+      "uuid": "common-divider-widget",
+      "style": "pkr-gap-10-divider-widget-style"
+    },
+    {
+      "uuid": "common-divider-widget",
+      "style": "pkr-common-divider-widget-style"
+    },
+    {
+      "uuid": "common-push-widget",
+      "title": "{i18n.TXTCLI_Prizes}",
+      "style": "pkr-common-push-widget-style",
+      "action": {
+        "uuid": "action-sn-show",
+        "d": "sn.tournament.prizes",
+        "mode": {
+          "_KEY_": "{app.tablet_device}",
+          "0": "modal",
+          "*": "dialog"
+        }
+      },
+      "detail": {
+        "dynamic": true,
+        "leftImg": "&ic_pkr_tnmnt_prizes",
+        "title": "{tourn.prizePool}"
+      }
+    },
+    {
+      "visibility": "{tourn.tournamentIdAvailable}",
+      "uuid": "common-divider-widget",
+      "style": "pkr-common-divider-widget-style"
+    },
+    {
+      "visibility": "{tourn.tournamentIdAvailable}",
+      "uuid": "common-push-widget",
+      "title": "{i18n.TXTCLI_Structure}",
+      "action": {
+        "uuid": "action-sn-show",
+        "d": "sn.tournament.blinds",
+        "mode": {
+          "_KEY_": "{app.tablet_device}",
+          "0": "modal",
+          "*": "dialog"
+        }
+      },
+      "style": "pkr-common-push-widget-style",
+      "detail": {
+        "dynamic": true,
+        "leftImg": "&pkr_tnmnt_ic_blind_structure",
+        "rightLbl": {
+          "title": "{0} {1}\n{2} {3} ({4})",
+          "args": [
+            {
+              "value": "i18n.TXTCLI_Starting_Chips",
+              "style": "@pkr-label-description"
+            },
+            {
+              "value": "tourn.startingStack",
+              "style": "@pkr-label-description"
+            },
+            {
+              "value": {
+                "_KEY_": "{tourn.isRunning}",
+                "0": "i18n.TXTCLI_Starting_level",
+                "*": "i18n.TXTCLI_Current_level"
+              },
+              "style": "@pkr-label-description"
+            },
+            {
+              "value": "tourn.blinds",
+              "style": "@pkr-label-description"
+            },
+            {
+              "value": "tourn.ante",
+              "style": "@pkr-label-description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "uuid": "common-divider-widget",
+      "style": "pkr-common-divider-widget-style"
+    },
+    {
+      "uuid": "common-push-widget",
+      "title": "{i18n.TXTCLI_Satellites}",
+      "visibility": "{tourn.isSatelliteAvailable}",
+      "style": "pkr-common-push-widget-style",
+      "action": {
+        "uuid": "action-lobby-show_all",
+        "d": "poker-tournamentSatellites",
+        "title": "{i18n.TXTCLI_Satellites}",
+        "lobby": "poker",
+        "mode": {
+          "_KEY_": "{app.tablet_device}",
+          "0": "modal",
+          "*": "widedialog"
+        }
+      },
+      "detail": {
+        "leftImg": "&ic_pkr_satellite",
+        "catId": "poker-satellites",
+        "title": "{tourn.satelliteCount}"
+      }
+    },
+    {
+      "uuid": "common-push-widget",
+      "title": "{i18n.TXTCLI_Information}",
+      "style": "pkr-common-push-widget-style",
+      "action": {
+        "uuid": "action-sn-show",
+        "d": "sn.tournament.info",
+        "mode": {
+          "_KEY_": "{app.tablet_device}",
+          "0": "modal",
+          "*": "dialog"
+        }
+      },
+      "detail": {
+        "leftImg": "&ic_pkr_information"
+      }
+    },
+    {
+      "visibility": [
+        "{tourn.isRunning!}",
+        "{tourn.isMTT}"
+      ],
+      "uuid": "common-divider-widget",
+      "style": "pkr-common-divider-widget-style"
+    },
+    {
+      "visibility": [
+        "{tourn.isRunning!}",
+        "{tourn.isMTT}"
+      ],
+      "uuid": "common-push-widget",
+      "title": "{i18n.TXTCLI_Enrolled}",
+      "style": "pkr-common-push-widget-style",
+      "detail": {
+        "dynamic": true,
+        "leftImg": "&ic_pkr_tnmnt_speed",
+        "title": "{tourn.entrants}"
+      }
+    },
+    {
+      "visibility": "{tourn.isRunning}",
+      "uuid": "common-divider-widget",
+      "style": "pkr-common-divider-widget-style"
+    },
+    {
+      "visibility": "{tourn.isRunning}",
+      "uuid": "common-push-widget",
+      "title": "{i18n.TXTCLI_In_Play}",
+      "style": "pkr-common-push-widget-style",
+      "action": {
+        "uuid": "action-sn-show",
+        "d": "sn.tournament.inplayvertical",
+        "mode": {
+          "_KEY_": "{app.tablet_device}",
+          "0": "modal",
+          "*": "dialog"
+        },
+        "showRegisterButton": true
+      },
+      "detail": {
+        "dynamic": true,
+        "leftImg": "&ic_pkr_play",
+        "rightLbl": {
+          "style": "pkr-label-description",
+          "title": "{i18n.TXTCLI_Players} {0} / {1}",
+          "args": [
+            {
+              "value": "{tourn.currPlayers}",
+              "style": "pkr-label-description"
+            },
+            {
+              "value": "{tourn.entrants}",
+              "style": "pkr-label-description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "uuid": "common-divider-widget",
+      "style": "pkr-full-divider-widget-style"
+    },
+    {
+      "uuid": "common-divider-widget",
+      "style": "pkr-gap-divider-widget-style"
+    }
+  ],
+  "pkr-tournament-info": [
+    {
+      "uuid": "common-divider-widget",
+      "style": "pkr-gap-divider-widget-style"
+    },
+    {
+      "visibility": "{tourn.isSNGsubscribed}",
+      "uuid": "common-push-widget",
+      "title": "",
+      "style": "pkr-common-push-widget-style",
+      "detail": {
+        "countdown": true,
+        "leftLbl": {
+          "title": "{i18n.TXTMOB_Starts_when_N0_players_registe_ELL*}",
+          "args": [
+            {
+              "value": "tourn.minMaxPlayers",
+              "style": "@label-medium"
+            },
+            {
+              "value": {
+                "_KEY_": "{tourn.isSubscribed}",
+                "1": "tourn.entrants",
+                "*": "tourn.sngEntrantsNonRegister"
+              },
+              "style": "@label-medium"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "visibility": {
+        "_KEY_": "{tourn.isPhasedTournament}",
+        "true": [
+          "{tourn.isMTT}",
+          "{tourn.isAnnounced}",
+          "{tourn.isPhaseFlightFinal!}"
+        ],
+        "*": [
+          "{tourn.isMTT}",
+          "{tourn.isAnnounced}"
+        ]
+      },
+      "uuid": "common-push-widget",
+      "title": "{i18n.TXTCLI_Registration_opens}",
+      "style": "pkr-common-push-widget-style",
+      "detail": {
+        "countdown": "tourn.regStarts",
+        "rightLbl": {
+          "title": "{0}",
+          "args": [
+            {
+              "value": "tourn.regStarts",
+              "style": "@pkr-label-description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "visibility": "{tourn.isMTT}",
+      "uuid": "common-push-widget",
+      "title": "{i18n.TXTCLI_Start_Time}",
+      "style": "pkr-common-push-widget-style",
+      "detail": {
+        "rightLbl": {
+          "title": "{0}",
+          "args": [
+            {
+              "value": "tourn.absoluteStartTime",
+              "style": "@pkr-label-description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "uuid": "common-push-widget",
+      "title": "{i18n.TXTCLI_Late_Registration}",
+      "style": "pkr-common-push-widget-style",
+      "detail": {
+        "countdown": true,
+        "rightLbl": {
+          "title": "{0}",
+          "args": [
+            {
+              "value": "tourn.lateRegDelta",
+              "style": "@pkr-label-description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "visibility": "{tourn.isMultiDay}",
+      "uuid": "common-push-widget",
+      "title": "{i18n.TXTCLI_Multi_Day}",
+      "style": "pkr-common-push-widget-style",
+      "detail": {
+        "countdown": true,
+        "rightLbl": {
+          "title": "{0}",
+          "args": [
+            {
+              "value": "tourn.multiDayFullInfo",
+              "style": "@pkr-label-description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "visibility": "{tourn.hasGuaranteedPrizePool}",
+      "uuid": "common-push-widget",
+      "title": "{i18n.TXTCLI_Guarantees}",
+      "style": "pkr-common-push-widget-style",
+      "detail": {
+        "title": "{tourn.guaranteedPrizePool}"
+      }
+    },
+    {
+      "uuid": "common-push-widget",
+      "title": "{i18n.TXTCLI_Game}",
+      "style": "pkr-common-push-widget-style",
+      "detail": {
+        "title": "{tourn.gameTypeName}"
+      }
+    },
+    {
+      "uuid": "common-push-widget",
+      "title": "{i18n.TXTCLI_Speed}",
+      "style": "pkr-common-push-widget-style",
+      "detail": {
+        "title": "{tourn.speed}"
+      }
+    },
+    {
+      "visibility": "{tourn.hasRebuys}",
+      "uuid": "common-push-widget",
+      "title": "{i18n.TXTCLI_Rebuy}",
+      "style": "pkr-common-push-widget-style",
+      "action": {
+        "uuid": "action-sn-show",
+        "d": "sn.tournament.rebuy",
+        "mode": "pushed"
+      },
+      "detail": {
+        "title": "{tourn.numRebuysStr}"
+      }
+    },
+    {
+      "visibility": "{tourn.hasAddons}",
+      "uuid": "common-push-widget",
+      "title": "{i18n.TXTCLI_Add_on}",
+      "style": "pkr-common-push-widget-style",
+      "action": {
+        "uuid": "action-sn-show",
+        "d": "sn.tournament.add-on",
+        "mode": "pushed"
+      },
+      "detail": {
+        "title": "{tourn.numAddonsStr}"
+      }
+    },
+    {
+      "visibility": "{tourn.numRebuys}",
+      "uuid": "common-push-widget",
+      "title": "{i18n.TXTCLI_Rebuy}",
+      "style": "pkr-common-push-widget-style",
+      "action": {
+        "uuid": "action-sn-show",
+        "d": "sn.tournament.rebuy",
+        "mode": "pushed"
+      },
+      "detail": {
+        "title": "{tourn.numRebuysStr}"
+      }
+    },
+    {
+      "visibility": "{tourn.numAddons}",
+      "uuid": "common-push-widget",
+      "title": "{i18n.TXTCLI_Add_on}",
+      "style": "pkr-common-push-widget-style",
+      "action": {
+        "uuid": "action-sn-show",
+        "d": "sn.tournament.add-on",
+        "mode": "pushed"
+      },
+      "detail": {
+        "title": "{tourn.numAddonsStr}"
+      }
+    },
+    {
+      "visibility": "{tourn.isReentryPastLateReg}",
+      "uuid": "common-push-widget",
+      "title": "{i18n.TXTCLI_Re_Entry}",
+      "style": "pkr-common-push-widget-small-detail-style",
+      "detail": {
+        "rightLbl": {
+          "title": {
+            "_KEY_": "{tourn.reEntryAllowed}",
+            "1": "{i18n.TXTCLI_One_re_entry_available_during__ELL_3*}",
+            "*": "{i18n.TXTCLI_Up_to_N0_re_entries_available__ELL_3*}"
+          },
+          "args": [
+            {
+              "value": {
+                "_KEY_": "{tourn.reEntryAllowed}",
+                "1": "tourn.lateReentryDelta",
+                "*": "tourn.reEntryAllowedStr"
+              },
+              "style": "@pkr-label-description"
+            },
+            {
+              "value": "tourn.lateReentryDelta",
+              "style": "@pkr-label-description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "visibility": "{tourn.isReentryPastLateReg}",
+      "uuid": "common-divider-widget",
+      "style": "pkr-common-divider-widget-style"
+    },
+    {
+      "visibility": [
+        "{tourn.reEntryAllowed}",
+        "{tourn.isReentryPastLateReg!}"
+      ],
+      "uuid": "common-push-widget",
+      "title": "{i18n.TXTMOB_Re_Entries_Allowed}",
+      "style": "pkr-common-push-widget-style",
+      "detail": {
+        "title": "{tourn.reEntryAllowedStr}"
+      }
+    },
+    {
+      "visibility": [
+        "{tourn.reEntryAllowed}",
+        "{tourn.isReentryPastLateReg!}"
+      ],
+      "uuid": "common-divider-widget",
+      "style": "pkr-common-divider-widget-style"
+    },
+    {
+      "visibility": "{tourn.hasBreakType}",
+      "uuid": "common-push-widget",
+      "title": "{i18n.TXTCLI_Breaks}",
+      "style": "pkr-common-push-widget-small-detail-style",
+      "detail": {
+        "title": {
+          "1": "{i18n.TXTCLI_There_is_a_5_minute_break_ever_ELL}",
+          "2": "{i18n.TXTCLI_There_is_a_5_minute_break_at_5_ELL}",
+          "3": "{i18n.TXTCLI_There_is_a_5_minute_break_at_5_ELL_1}",
+          "_KEY_": "{tourn.breakTypeValue}"
+        }
+      }
+    },
+    {
+      "uuid": "common-push-widget",
+      "title": "{i18n.TXTCLI_Players_Per_Table}",
+      "style": "pkr-common-push-widget-style",
+      "detail": {
+        "title": "{tourn.maxPerTable}"
+      }
+    },
+    {
+      "visibility": [
+        "{tourn.isFreeroll!}",
+        "{tourn.rakeAmount!}"
+      ],
+      "uuid": "common-push-widget",
+      "title": "{i18n.TXTMOB_Buy_in_info}",
+      "style": "pkr-common-push-widget-style",
+      "detail": {
+        "rightLbl": {
+          "title": "{i18n.TXTCLI_The_entire_buy_in_is_added_to__ELL}"
+        }
+      }
+    },
+    {
+      "visibility": [
+        "{tourn.isFreeroll!}",
+        "{tourn.rakeAmount}"
+      ],
+      "uuid": "common-push-widget",
+      "title": "{i18n.TXTMOB_Buy_in_info}",
+      "style": "pkr-common-push-widget-style",
+      "detail": {
+        "rightLbl": {
+          "title": {
+            "0": {
+              "_KEY_": "{tourn.bountyAmount}",
+              "0": "{i18n.TXTMOB_N0_to_prize_pool_X_N1_fee*}",
+              "*": "{i18n.TXTMOB_N0_Prize_Pool_X_N1_Bounty_X_N2_ELL*}"
+            },
+            "_KEY_": "{tourn.isFreeroll}",
+            "*": "{0}"
+          },
+          "args": [
+            {
+              "value": {
+                "_KEY_": "{tourn.isPhasedTournament}",
+                "0": "tourn.buyIn",
+                "*": "tourn.buyInPhased"
+              },
+              "style": "@label-medium"
+            },
+            {
+              "value": {
+                "_KEY_": "{tourn.bountyAmount}",
+                "0": "tourn.rake",
+                "*": "tourn.bounty"
+              },
+              "style": "@label-medium"
+            },
+            {
+              "value": "tourn.rake",
+              "style": "@label-medium"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "visibility": "{tourn.tournamentIdAvailable}",
+      "uuid": "common-divider-widget",
+      "style": "pkr-common-divider-widget-style"
+    },
+    {
+      "visibility": "{tourn.tournamentIdAvailable}",
+      "uuid": "common-push-widget",
+      "title": "{i18n.TXTCLI_ID}",
+      "style": "pkr-common-push-widget-style",
+      "detail": {
+        "title": "{tourn.tournamentId}"
+      }
+    },
+    {
+      "uuid": "common-divider-widget",
+      "style": "pkr-gap-divider-widget-style"
+    }
+  ],
+  "pkr-tournament-prizes": [
+    {
+      "uuid": "common-divider-widget",
+      "style": "pkr-gap-divider-widget-style"
+    },
+    {
+      "uuid": "common-divider-widget",
+      "style": "pkr-full-divider-widget-style"
+    },
+    {
+      "visibility": "{tourn.withoutPrizes}",
+      "uuid": "poker-attributed-label-widget",
+      "custom": {
+        "title": "{tourn.prizes}"
+      },
+      "style": "pkr-tournament-centered-label-widget-style"
+    },
+    {
+      "visibility": "{tourn.isKO}",
+      "uuid": "tournament-koprizes-widget",
+      "style": "pkr-tournament-ko-style"
+    },
+    {
+      "visibility": "{tourn.withPrize}",
+      "uuid": "common-push-widget",
+      "style": "pkr-gray-title-tournament-push-widget-style-prizes",
+      "detail": {
+        "leftLbl": {
+          "title": "{0} of {1} {2}",
+          "args": [
+            {
+              "value": "tourn.placesPaid",
+              "style": "@pkr-label-value-prizes"
+            },
+            {
+              "value": {
+                "_KEY_": "{tourn.isMTT}",
+                "0": "tourn.minPlayers",
+                "*": "tourn.entrants"
+              },
+              "style": "@pkr-label-value-prizes"
+            },
+            {
+              "value": "i18n.TXTCLI_N0_places_paidX",
+              "style": "@pkr-label-value-prizes"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "visibility": [
+        "{tourn.showAwards}",
+        "{tourn.isKO!}"
+      ],
+      "uuid": "common-divider-widget",
+      "style": "pkr-gap-divider-widget-style"
+    },
+    {
+      "visibility": [
+        "{tourn.showAwards}",
+        "{tourn.isKO!}"
+      ],
+      "uuid": "tournament-prizes-widget",
+      "style": "pkr-tournament-prizes-style",
+      "data": "pkr-tournament-prize-horizontal-style"
+    },
+    {
+      "visibility": "{tourn.withPrize!}",
+      "uuid": "common-push-widget",
+      "title": {
+        "_KEY_": "{tourn.isReentryOpen}",
+        "*": "{i18n.TXTCLI_Final_prizes_will_be_announced_ELL_1}",
+        "1": "{i18n.TXTMOB_Prizes_shown_below_are_based_o_ELL}"
+      },
+      "style": "pkr-gray-title-tournament-push-widget-style"
+    },
+    {
+      "visibility": "{tourn.showPrizePool}",
+      "uuid": "prize-line-widget",
+      "style": "prize-line-style"
+    },
+    {
+      "visibility": "{tourn.showPrizePool}",
+      "uuid": "tournament-prizepool-widget",
+      "style": "pkr-prizepool-widget-style"
+    },
+    {
+      "uuid": "common-divider-widget",
+      "style": "pkr-gap-divider-widget-style"
+    }
+  ],
+  "pkr-tournament-prizes-land": [
+    {
+      "uuid": "common-divider-widget",
+      "style": "pkr-gap-divider-widget-style"
+    },
+    {
+      "uuid": "common-divider-widget",
+      "style": "pkr-full-divider-widget-style"
+    },
+    {
+      "visibility": "{tourn.withoutPrizes}",
+      "uuid": "poker-attributed-label-widget",
+      "custom": {
+        "title": "{tourn.prizes}"
+      },
+      "style": "pkr-tournament-centered-label-widget-style"
+    },
+    {
+      "visibility": "{tourn.isKO}",
+      "uuid": "tournament-koprizes-widget",
+      "style": "pkr-tournament-ko-style"
+    },
+    {
+      "visibility": "{tourn.withPrize}",
+      "uuid": "common-push-widget",
+      "style": "pkr-gray-title-tournament-push-widget-style-prizes",
+      "detail": {
+        "leftLbl": {
+          "title": "{0} of {1} {2}",
+          "args": [
+            {
+              "value": "tourn.placesPaid",
+              "style": "@pkr-label-value-prizes"
+            },
+            {
+              "value": {
+                "_KEY_": "{tourn.isMTT}",
+                "0": "tourn.minPlayers",
+                "*": "tourn.entrants"
+              },
+              "style": "@pkr-label-value-prizes"
+            },
+            {
+              "value": "i18n.TXTCLI_N0_places_paidX",
+              "style": "@pkr-label-value-prizes"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "visibility": [
+        "{tourn.showAwards}",
+        "{tourn.isKO!}"
+      ],
+      "uuid": "common-divider-widget",
+      "style": "pkr-gap-divider-widget-style"
+    },
+    {
+      "visibility": [
+        "{tourn.showAwards}",
+        "{tourn.isKO!}"
+      ],
+      "uuid": "tournament-prizes-widget",
+      "style": "pkr-tournament-prizes-style-land",
+      "data": "pkr-tournament-prize-horizontal-style"
+    },
+    {
+      "visibility": "{tourn.withPrize!}",
+      "uuid": "common-push-widget",
+      "title": {
+        "_KEY_": "{tourn.isReentryOpen}",
+        "*": "{i18n.TXTCLI_Final_prizes_will_be_announced_ELL_1}",
+        "1": "{i18n.TXTMOB_Prizes_shown_below_are_based_o_ELL}"
+      },
+      "style": "pkr-gray-title-tournament-push-widget-style"
+    },
+    {
+      "visibility": "{tourn.showPrizePool}",
+      "uuid": "prize-line-widget",
+      "style": "prize-line-style-land"
+    },
+    {
+      "visibility": "{tourn.showPrizePool}",
+      "uuid": "tournament-prizepool-widget",
+      "style": "pkr-prizepool-widget-style"
+    },
+    {
+      "uuid": "common-divider-widget",
+      "style": "pkr-gap-divider-widget-style"
+    }
+  ],
+  "pkr-tournament-add-on": [
+    {
+      "uuid": "common-divider-widget",
+      "style": "pkr-gap-divider-widget-style"
+    },
+    {
+      "uuid": "poker-attributed-label-widget",
+      "custom": {
+        "title": "{tourn.addonsExplained}"
+      },
+      "style": "@pkr-tournament-centered-label-widget-style"
+    }
+  ],
+  "pkr-tournament-rebuy": [
+    {
+      "uuid": "common-divider-widget",
+      "style": "pkr-gap-divider-widget-style"
+    },
+    {
+      "uuid": "poker-attributed-label-widget",
+      "custom": {
+        "title": "{tourn.rebuysExplained}"
+      },
+      "style": "@pkr-tournament-centered-label-widget-style"
+    }
+  ],
+  "pkr-tournament-time-bank": [
+    {
+      "uuid": "widget-section-header",
+      "style": "pkr-tournament-top-header-style",
+      "items": [
+        {
+          "uuid": "poker-attributed-label-widget",
+          "custom": {
+            "title": "45 seconds of time bank are available for players to use when normal time to act has expired.\n\nAn additional 8 seconds will be added every 5 level and players who reach the final table will receive 45 additional seconds."
+          },
+          "style": "pkr-tournament-label-widget-style"
+        }
+      ]
+    }
+  ],
+  "pkr-tournament-blinds": [
+    {
+      "visibility": "{tourn.withBlindsInfoText}",
+      "uuid": "poker-attributed-label-widget",
+      "custom": {
+        "title": "{tourn.blindsInfoText}"
+      },
+      "style": "pkr-tournament-centered-label-widget-style"
+    },
+    {
+      "uuid": "common-divider-widget",
+      "style": "pkr-full-divider-widget-style"
+    },
+    {
+      "uuid": "blind-line-widget",
+      "style": "blind-title-line-style"
+    },
+    {
+      "uuid": "common-divider-widget",
+      "style": "pkr-full-divider-widget-style"
+    },
+    {
+      "uuid": "tournament-blinds-structure-widget",
+      "style": "pkr-blinds-structure-widget-style"
+    }
+  ],
+  "pkr-tournament-tickets": [
+    {
+      "visibility": false,
+      "uuid": "widget-section-header",
+      "style": "pkr-tournament-top-header-style",
+      "items": [
+        {
+          "uuid": "widget-cell-text",
+          "title": "{i18n.TXTMOB_Use_your_tickets_to_enter_tour_ELL}",
+          "style": "pkr-tournament-description-long-centered-wgt-style",
+          "topCell": true
+        }
+      ]
+    },
+    {
+      "uuid": "widget-section-header",
+      "style": "pkr-tournament-top-header-style",
+      "items": [
+        {
+          "uuid": "tournament-ticket-widget",
+          "style": "pkr-tournament-ticket-widget-style"
+        }
+      ]
+    }
+  ],
+  "pkr-wizard": [
+    {
+      "uuid": "widget-section-header",
+      "style": "account-no-header-style",
+      "items": [
+        {
+          "uuid": "pkr-wizard-label-widget",
+          "style": "pkr-wizard-label-widget-style",
+          "title": "{i18n.TXTMOB_What_type_of_gameX}"
+        },
+        {
+          "uuid": "wizard-widget",
+          "style": "pkr-wizard-widget-style",
+          "title": "{i18n.TXTCLI_Cash_Games}",
+          "visible": "{dyn.brandMigrationActivated!}",
+          "action": {
+            "uuid": "action-show-wizard-page",
+            "d": "sn.wizard-cash-games",
+            "wizardData": {
+              "key": "d5df44e5df8c44c28500dd9303069048.wizard-cash",
+              "wizardType": 1,
+              "wizardFilterTypeToCount": 1
+            }
+          },
+          "custom": {
+            "secondaryTitle": "{i18n.TXTMOB_Play_for_your_money_in_any_sta_ELL}",
+            "iconLeft": {
+              "uri": "&pkr_ic_wizard_cash_games"
+            },
+            "iconRight": {
+              "uri": "&ic_chevron"
+            }
+          }
+        },
+        {
+          "uuid": "wizard-widget",
+          "style": "pkr-wizard-widget-style",
+          "visible": "{dyn.brandMigrationActivated!}",
+          "title": "{i18n.TXTCLI_Sit_X_Go}",
+          "action": {
+            "uuid": "action-show-wizard-page",
+            "d": "sn.wizard-sit-n-go",
+            "wizardData": {
+              "key": "d5df44e5df8c44c28500dd9303069048.wizard-sng",
+              "wizardType": 3,
+              "wizardFilterTypeToCount": 1
+            }
+          },
+          "custom": {
+            "secondaryTitle": "{i18n.TXTMOB_Play_in_a_short_Poker_tourname_ELL}",
+            "iconLeft": {
+              "uri": "&pkr_ic_wizard_sit_go"
+            },
+            "iconRight": {
+              "uri": "&ic_chevron"
+            }
+          }
+        },
+        {
+          "uuid": "wizard-widget",
+          "style": "pkr-wizard-widget-style",
+          "title": "{i18n.TXTCLI_Tournaments}",
+          "visible": "{dyn.brandMigrationActivated!}",
+          "action": {
+            "uuid": "action-show-wizard-page",
+            "d": "sn.wizard-tournaments",
+            "wizardData": {
+              "key": "d5df44e5df8c44c28500dd9303069048.wizard-mtt",
+              "wizardType": 2,
+              "wizardFilterTypeToCount": 1
+            }
+          },
+          "custom": {
+            "secondaryTitle": "{i18n.TXTMOB_Play_against_many_players_for__ELL}",
+            "iconLeft": {
+              "uri": "&pkr_ic_wizard_tournaments"
+            },
+            "iconRight": {
+              "uri": "&ic_chevron"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "pkr-wizard-cash-games": [
+    {
+      "uuid": "widget-section-header",
+      "style": "account-no-header-style",
+      "items": [
+        {
+          "uuid": "pkr-wizard-label-widget",
+          "style": "pkr-wizard-label-widget-style",
+          "title": "{i18n.TXTMOB_What_do_you_want_to_playX}"
+        },
+        {
+          "uuid": "wizard-widget",
+          "style": "pkr-wizard-widget-style",
+          "title": "No Limit Hold'em",
+          "action": {
+            "uuid": "action-show-wizard-page",
+            "d": "sn.wizard-cash-games-players",
+            "wizardData": {
+              "key": "d5df44e5df8c44c28500dd9303069048.wizard-cash-nl-holdem",
+              "wizardType": 1,
+              "wizardFilterTypeToCount": 1,
+              "wizardValues": [
+                "nlholdem",
+                "6plusholdemnl",
+                "deepwaternlhe",
+                "tempestnlhe",
+                "swapnlhe"
+              ]
+            }
+          },
+          "custom": {
+            "tag": "{i18n.TXTCLI_Popular}",
+            "secondaryTitle": "{i18n.TXTMOB_2_cardsX_FlopX_Turn_X_RiverX}",
+            "iconLeft": {
+              "uri": "&pkr_ic_wizard_cash_games"
+            },
+            "iconRight": {
+              "uri": "&ic_chevron"
+            }
+          }
+        },
+        {
+          "uuid": "wizard-widget",
+          "style": "pkr-wizard-widget-style",
+          "title": "{i18n.TXTMOB_Pot_Limit_Omaha}",
+          "action": {
+            "uuid": "action-show-wizard-page",
+            "d": "sn.wizard-cash-games-players",
+            "wizardData": {
+              "key": "d5df44e5df8c44c28500dd9303069048.wizard-cash-pl-omaha",
+              "wizardType": 1,
+              "wizardFilterTypeToCount": 1,
+              "wizardValues": [
+                "plomaha"
+              ]
+            }
+          },
+          "custom": {
+            "secondaryTitle": "{i18n.TXTMOB_Start_with_4_cards_in_handX}",
+            "iconLeft": {
+              "uri": "&pkr_ic_wizard_pl_omaha"
+            },
+            "iconRight": {
+              "uri": "&ic_chevron"
+            }
+          }
+        },
+        {
+          "uuid": "wizard-widget",
+          "style": "pkr-wizard-widget-style",
+          "title": "{i18n.TXTCLI_Other__games}",
+          "action": {
+            "uuid": "action-show-wizard-page",
+            "d": "sn.wizard-cash-games-other",
+            "wizardData": {
+              "key": "d5df44e5df8c44c28500dd9303069048.wizard-cash-other",
+              "wizardType": 1,
+              "wizardFilterTypeToCount": 1,
+              "wizardValues": [
+                "eightgame",
+                "horse",
+                "hose",
+                "nlholdemplomaha",
+                "plholdemplomaha",
+                "mixedholdem",
+                "mixedomahahl",
+                "mixedomaha",
+                "tripplestud",
+                "limitholdem",
+                "plholdem",
+                "nlomaha",
+                "limitomaha",
+                "nlomahahl",
+                "plomahahl",
+                "limitomahahl",
+                "pl5omaha",
+                "nl5omaha",
+                "nl5omahahl",
+                "pl5omahahl",
+                "limit5omahahl",
+                "nlcourchevel",
+                "plcourchevel",
+                "nlcourchevelhl",
+                "plcourchevelhl",
+                "limitcourchevelhl",
+                "limit7stud",
+                "limit7studhl",
+                "razz",
+                "pl6omaha"
+              ]
+            }
+          },
+          "custom": {
+            "secondaryTitle": "{i18n.TXTMOB_Limit_gamesX_7_Card_StudX_Razz_ELL}",
+            "iconLeft": {
+              "uri": "&pkr_ic_wizard_other"
+            },
+            "iconRight": {
+              "uri": "&ic_chevron"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "pkr-wizard-cash-games-players": [
+    {
+      "uuid": "widget-section-header",
+      "style": "account-no-header-style",
+      "items": [
+        {
+          "uuid": "pkr-wizard-label-widget",
+          "style": "pkr-wizard-label-widget-style",
+          "title": "{i18n.TXTMOB_How_many_players_on_the_tableX}"
+        },
+        {
+          "uuid": "wizard-widget",
+          "style": "pkr-wizard-widget-style",
+          "title": "{i18n.TXTMOB_7___10_Players_XFull_RingX}",
+          "action": {
+            "uuid": "action-show-wizard-query-results",
+            "wizardData": {
+              "key": "d5df44e5df8c44c28500dd9303069048.wizard-cash-9players",
+              "wizardType": 1,
+              "wizardFilterTypeToCount": 2,
+              "wizardValues": [
+                7,
+                8,
+                9,
+                10
+              ]
+            }
+          },
+          "custom": {
+            "secondaryTitle": "{i18n.TXTMOB_Full_tableX_usually_a_slower_p_ELL}",
+            "iconLeft": {
+              "uri": "&pkr_ic_wizard_9_players"
+            },
+            "iconRight": {
+              "uri": "&ic_chevron"
+            }
+          }
+        },
+        {
+          "uuid": "wizard-widget",
+          "style": "pkr-wizard-widget-style",
+          "title": "{i18n.TXTMOB_3___6_Players_XShort_RingX}",
+          "action": {
+            "uuid": "action-show-wizard-query-results",
+            "wizardData": {
+              "key": "d5df44e5df8c44c28500dd9303069048.wizard-cash-6players",
+              "wizardType": 1,
+              "wizardFilterTypeToCount": 2,
+              "wizardValues": [
+                3,
+                4,
+                5,
+                6
+              ]
+            }
+          },
+          "custom": {
+            "tag": "{i18n.TXTCLI_Popular}",
+            "secondaryTitle": "{i18n.TXTMOB_Fewer_playersX_more_actionX}",
+            "iconLeft": {
+              "uri": "&pkr_ic_wizard_6_players"
+            },
+            "iconRight": {
+              "uri": "&ic_chevron"
+            }
+          }
+        },
+        {
+          "uuid": "wizard-widget",
+          "style": "pkr-wizard-widget-style",
+          "title": "{i18n.TXTMOB_2_Players_XHeads_UpX}",
+          "action": {
+            "uuid": "action-show-wizard-query-results",
+            "wizardData": {
+              "key": "d5df44e5df8c44c28500dd9303069048.wizard-cash-2players",
+              "wizardType": 1,
+              "wizardFilterTypeToCount": 2,
+              "wizardValues": [
+                2
+              ]
+            }
+          },
+          "custom": {
+            "secondaryTitle": "{i18n.TXTMOB_You_against_1_other_playerX}",
+            "iconLeft": {
+              "uri": "&pkr_ic_wizard_2_players"
+            },
+            "iconRight": {
+              "uri": "&ic_chevron"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "pkr-wizard-cash-games-other": [
+    {
+      "uuid": "widget-section-header",
+      "style": "account-no-header-style",
+      "items": [
+        {
+          "uuid": "pkr-wizard-label-widget",
+          "style": "pkr-wizard-label-widget-style",
+          "title": "{i18n.TXTMOB_Choose_a_game}"
+        },
+        {
+          "uuid": "wizard-widget",
+          "style": "pkr-wizard-widget-style",
+          "title": "Limit Hold'em",
+          "action": {
+            "uuid": "action-show-wizard-query-results",
+            "wizardData": {
+              "key": "d5df44e5df8c44c28500dd9303069048.wizard-cash-limit-holdem",
+              "wizardType": 1,
+              "wizardFilterTypeToCount": 1,
+              "wizardValues": [
+                "limitholdem"
+              ]
+            }
+          },
+          "custom": {
+            "secondaryTitle": "{i18n.TXTMOB_Fixed_amounts_on_every_betting_ELL}",
+            "iconLeft": {
+              "uri": "&pkr_ic_wizard_cash_games"
+            },
+            "iconRight": {
+              "uri": "&ic_chevron"
+            }
+          }
+        },
+        {
+          "uuid": "wizard-widget",
+          "style": "pkr-wizard-widget-style",
+          "title": "{i18n.TXTMOB_Other_Omaha_Games}",
+          "action": {
+            "uuid": "action-show-wizard-query-results",
+            "wizardData": {
+              "key": "d5df44e5df8c44c28500dd9303069048.wizard-cash-other-omaha",
+              "wizardType": 1,
+              "wizardFilterTypeToCount": 1,
+              "wizardValues": [
+                "limitomaha",
+                "nlomaha",
+                "plomahahl",
+                "nlomahahl",
+                "limitomahahl",
+                "pl5omaha",
+                "nl5omaha",
+                "pl5omahahl",
+                "nl5omahahl",
+                "limit5omahahl",
+                "nlcourchevel",
+                "plcourchevel",
+                "nlcourchevelhl",
+                "plcourchevelhl",
+                "pl6omaha"
+              ]
+            }
+          },
+          "custom": {
+            "secondaryTitle": "{i18n.TXTMOB_Hi_LoX_5_Card_X_MoreX}",
+            "iconLeft": {
+              "uri": "&pkr_ic_wizard_pl_omaha"
+            },
+            "iconRight": {
+              "uri": "&ic_chevron"
+            }
+          }
+        },
+        {
+          "uuid": "wizard-widget",
+          "style": "pkr-wizard-widget-style",
+          "title": "{i18n.TXTCLI_Stud_Games}",
+          "action": {
+            "uuid": "action-show-wizard-query-results",
+            "wizardData": {
+              "key": "d5df44e5df8c44c28500dd9303069048.wizard-cash-stud-games",
+              "wizardType": 1,
+              "wizardFilterTypeToCount": 1,
+              "wizardValues": [
+                "limit7stud",
+                "limit7studhl",
+                "razz"
+              ]
+            }
+          },
+          "custom": {
+            "secondaryTitle": "{i18n.TXTMOB_7_Card_Stud_X_RazzX}",
+            "iconLeft": {
+              "uri": "&pkr_ic_wizard_stud_games"
+            },
+            "iconRight": {
+              "uri": "&ic_chevron"
+            }
+          }
+        },
+        {
+          "uuid": "wizard-widget",
+          "style": "pkr-wizard-widget-style",
+          "title": "{i18n.TXTCLI_Draw_Games}",
+          "action": {
+            "uuid": "action-show-wizard-query-results",
+            "wizardData": {
+              "key": "d5df44e5df8c44c28500dd9303069048.wizard-cash-draw-games",
+              "wizardType": 1,
+              "wizardFilterTypeToCount": 1,
+              "wizardValues": [
+                "limit5carddraw",
+                "nl5carddraw",
+                "pl5carddraw",
+                "limit27tripledraw",
+                "nl27tripledraw",
+                "pl27tripledraw",
+                "limitbadugi",
+                "nlbadugi",
+                "plbadugi",
+                "limit27singledraw",
+                "nl27singledraw",
+                "pl27singledraw"
+              ]
+            }
+          },
+          "custom": {
+            "secondaryTitle": "{i18n.TXTMOB_2_7_Triple_DrawX_Badugi_X_More_ELL}",
+            "iconLeft": {
+              "uri": "&pkr_ic_wizard_draw_games"
+            },
+            "iconRight": {
+              "uri": "&ic_chevron"
+            }
+          }
+        },
+        {
+          "uuid": "wizard-widget",
+          "visibility": "{player.isPlayMoneyMode!}",
+          "style": "pkr-wizard-widget-style",
+          "title": "{i18n.TXTCLI_Mixed_Games}",
+          "action": {
+            "uuid": "action-show-wizard-query-results",
+            "wizardData": {
+              "key": "d5df44e5df8c44c28500dd9303069048.wizard-cash-mixed-games",
+              "wizardType": 1,
+              "wizardFilterTypeToCount": 1,
+              "wizardValues": [
+                "horse",
+                "nlholdemplomaha"
+              ]
+            }
+          },
+          "custom": {
+            "secondaryTitle": "{i18n.TXTMOB_Rotation_of_different_Poker_Ga_ELL}",
+            "iconLeft": {
+              "uri": "&pkr_ic_wizard_mixed"
+            },
+            "iconRight": {
+              "uri": "&ic_chevron"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "pkr-wizard-sit-n-go": [
+    {
+      "uuid": "widget-section-header",
+      "style": "account-no-header-style",
+      "items": [
+        {
+          "uuid": "pkr-wizard-label-widget",
+          "style": "pkr-wizard-label-widget-style",
+          "title": "{i18n.TXTMOB_What_do_you_want_to_playX}"
+        },
+        {
+          "uuid": "wizard-widget",
+          "style": "pkr-wizard-widget-style",
+          "title": "No Limit Hold'em",
+          "action": {
+            "uuid": "action-show-wizard-page",
+            "d": "sn.wizard-sit-n-go-table-num-type-a",
+            "wizardData": {
+              "key": "d5df44e5df8c44c28500dd9303069048.wizard-sng-nl-holdem",
+              "wizardType": 3,
+              "wizardFilterTypeToCount": 1,
+              "wizardValues": [
+                "nlholdem",
+                "6plusholdemnl",
+                "deepwaternlhe",
+                "tempestnlhe",
+                "swapnlhe"
+              ]
+            }
+          },
+          "custom": {
+            "tag": "{i18n.TXTCLI_Popular}",
+            "secondaryTitle": "{i18n.TXTMOB_2_cardsX_FlopX_Turn_X_RiverX}",
+            "iconLeft": {
+              "uri": "&pkr_ic_wizard_cash_games"
+            },
+            "iconRight": {
+              "uri": "&ic_chevron"
+            }
+          }
+        },
+        {
+          "uuid": "wizard-widget",
+          "style": "pkr-wizard-widget-style",
+          "title": "{i18n.TXTMOB_Pot_Limit_Omaha}",
+          "action": {
+            "uuid": "action-show-wizard-page",
+            "d": "sn.wizard-sit-n-go-table-num-type-b",
+            "wizardData": {
+              "key": "d5df44e5df8c44c28500dd9303069048.wizard-sng-pl-omaha",
+              "wizardType": 3,
+              "wizardFilterTypeToCount": 1,
+              "wizardValues": [
+                "plomaha"
+              ]
+            }
+          },
+          "custom": {
+            "secondaryTitle": "{i18n.TXTMOB_Start_with_4_cards_in_handX}",
+            "iconLeft": {
+              "uri": "&pkr_ic_wizard_pl_omaha"
+            },
+            "iconRight": {
+              "uri": "&ic_chevron"
+            }
+          }
+        },
+        {
+          "uuid": "wizard-widget",
+          "style": "pkr-wizard-widget-style",
+          "title": "{i18n.TXTCLI_Other__games}",
+          "action": {
+            "uuid": "action-show-wizard-page",
+            "d": "sn.wizard-sit-n-go-table-num-type-b",
+            "wizardData": {
+              "key": "d5df44e5df8c44c28500dd9303069048.wizard-sng-other",
+              "wizardType": 3,
+              "wizardFilterTypeToCount": 1,
+              "wizardValues": [
+                "eightgame",
+                "horse",
+                "hose",
+                "nlholdemplomaha",
+                "plholdemplomaha",
+                "mixedholdem",
+                "mixedomahahl",
+                "mixedomaha",
+                "tripplestud",
+                "limitholdem",
+                "plholdem",
+                "nlomaha",
+                "limitomaha",
+                "nlomahahl",
+                "plomahahl",
+                "limitomahahl",
+                "pl5omaha",
+                "nl5omaha",
+                "nl5omahahl",
+                "pl5omahahl",
+                "limit5omahahl",
+                "nlcourchevel",
+                "plcourchevel",
+                "nlcourchevelhl",
+                "plcourchevelhl",
+                "limitcourchevelhl",
+                "limit7stud",
+                "limit7studhl",
+                "razz",
+                "pl6omaha"
+              ]
+            }
+          },
+          "custom": {
+            "secondaryTitle": "{i18n.TXTMOB_Limit_gamesX_7_Card_StudX_Razz_ELL}",
+            "iconLeft": {
+              "uri": "&pkr_ic_wizard_other"
+            },
+            "iconRight": {
+              "uri": "&ic_chevron"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "pkr-wizard-sit-n-go-table-num-type-a": [
+    {
+      "uuid": "widget-section-header",
+      "style": "account-no-header-style",
+      "items": [
+        {
+          "uuid": "pkr-wizard-label-widget",
+          "style": "pkr-wizard-label-widget-style",
+          "title": "{i18n.TXTMOB_What_kind_of_Sit_X_GoX}"
+        },
+        {
+          "uuid": "wizard-widget",
+          "style": "pkr-wizard-widget-style",
+          "title": "{i18n.TXTCLI_Heads_Up}",
+          "action": {
+            "uuid": {
+              "0": "action-show-wizard-page",
+              "_KEY_": "{player.isPlayMoneyMode}",
+              "*": "action-show-wizard-query-results"
+            },
+            "d": "sn.wizard-sit-n-go-speed",
+            "wizardData": {
+              "key": "d5df44e5df8c44c28500dd9303069048.wizard-sng-headsup",
+              "wizardType": 3,
+              "wizardFilterTypeToCount": 4,
+              "wizardValues": [
+                1
+              ]
+            }
+          },
+          "custom": {
+            "secondaryTitle": "{i18n.TXTMOB_Play_against_1_player_at_a_tim_ELL}",
+            "iconLeft": {
+              "uri": "&pkr_ic_wizard_cash_games"
+            },
+            "iconRight": {
+              "uri": "&ic_chevron"
+            }
+          }
+        },
+        {
+          "uuid": "wizard-widget",
+          "style": "pkr-wizard-widget-style",
+          "title": "{i18n.TXTCLI_Single_Table}",
+          "action": {
+            "uuid": {
+              "0": "action-show-wizard-page",
+              "_KEY_": "{player.isPlayMoneyMode}",
+              "*": "action-show-wizard-query-results"
+            },
+            "d": "sn.wizard-sit-n-go-speed",
+            "wizardData": {
+              "key": "d5df44e5df8c44c28500dd9303069048.wizard-sng-single-table",
+              "wizardType": 3,
+              "wizardFilterTypeToCount": 4,
+              "wizardValues": [
+                2
+              ]
+            }
+          },
+          "custom": {
+            "tag": "{i18n.TXTCLI_Popular}",
+            "secondaryTitle": "{i18n.TXTMOB_1_table_played_down_to_a_winne_ELL}",
+            "iconLeft": {
+              "uri": "&pkr_ic_wizard_pl_omaha"
+            },
+            "iconRight": {
+              "uri": "&ic_chevron"
+            }
+          }
+        },
+        {
+          "uuid": "wizard-widget",
+          "style": "pkr-wizard-widget-style",
+          "title": "{i18n.TXTMOB_Multi_Table}",
+          "action": {
+            "uuid": {
+              "0": "action-show-wizard-page",
+              "_KEY_": "{player.isPlayMoneyMode}",
+              "*": "action-show-wizard-query-results"
+            },
+            "d": "sn.wizard-sit-n-go-speed",
+            "wizardData": {
+              "key": "d5df44e5df8c44c28500dd9303069048.wizard-sng-multi-table",
+              "wizardType": 3,
+              "wizardFilterTypeToCount": 4,
+              "wizardValues": [
+                4
+              ]
+            }
+          },
+          "custom": {
+            "secondaryTitle": "{i18n.TXTMOB_More_playersX_bigger_prizesX}",
+            "iconLeft": {
+              "uri": "&pkr_ic_wizard_other"
+            },
+            "iconRight": {
+              "uri": "&ic_chevron"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "pkr-wizard-sit-n-go-table-num-type-b": [
+    {
+      "uuid": "widget-section-header",
+      "style": "account-no-header-style",
+      "items": [
+        {
+          "uuid": "pkr-wizard-label-widget",
+          "style": "pkr-wizard-label-widget-style",
+          "title": "{i18n.TXTMOB_What_kind_of_Sit_X_GoX}"
+        },
+        {
+          "uuid": "wizard-widget",
+          "style": "pkr-wizard-widget-style",
+          "title": "{i18n.TXTCLI_Heads_Up}",
+          "action": {
+            "uuid": "action-show-wizard-query-results",
+            "wizardData": {
+              "key": "d5df44e5df8c44c28500dd9303069048.wizard-sng-headsup",
+              "wizardType": 3,
+              "wizardFilterTypeToCount": 4,
+              "wizardValues": [
+                1
+              ]
+            }
+          },
+          "custom": {
+            "secondaryTitle": "{i18n.TXTMOB_Play_against_1_player_at_a_tim_ELL}",
+            "iconLeft": {
+              "uri": "&pkr_ic_wizard_cash_games"
+            },
+            "iconRight": {
+              "uri": "&ic_chevron"
+            }
+          }
+        },
+        {
+          "uuid": "wizard-widget",
+          "style": "pkr-wizard-widget-style",
+          "title": "{i18n.TXTMOB_Single_X_Multi_Table}",
+          "action": {
+            "uuid": "action-show-wizard-query-results",
+            "wizardData": {
+              "key": "d5df44e5df8c44c28500dd9303069048.wizard-sng-single-multi-table",
+              "wizardType": 3,
+              "wizardFilterTypeToCount": 4,
+              "wizardValues": [
+                2,
+                4
+              ]
+            }
+          },
+          "custom": {
+            "secondaryTitle": "{i18n.TXTMOB_3_or_more_players_played_down__ELL}",
+            "iconLeft": {
+              "uri": "&pkr_ic_wizard_pl_omaha"
+            },
+            "iconRight": {
+              "uri": "&ic_chevron"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "pkr-wizard-sit-n-go-speed": [
+    {
+      "uuid": "widget-section-header",
+      "style": "account-no-header-style",
+      "items": [
+        {
+          "uuid": "pkr-wizard-label-widget",
+          "style": "pkr-wizard-label-widget-style",
+          "title": "{i18n.TXTMOB_What_speed_of_game_would_you_l_ELL}"
+        },
+        {
+          "uuid": "wizard-widget",
+          "style": "pkr-wizard-widget-style",
+          "title": "{i18n.TXTMOB_Regular_X_Slow}",
+          "action": {
+            "uuid": "action-show-wizard-query-results",
+            "wizardData": {
+              "key": "d5df44e5df8c44c28500dd9303069048.wizard-sng-result-regular-and-slow",
+              "wizardType": 3,
+              "wizardFilterTypeToCount": 3,
+              "wizardValues": [
+                1,
+                8
+              ]
+            }
+          },
+          "custom": {
+            "secondaryTitle": "{i18n.TXTMOB_Time_is_on_your_sideX_Levels_g_ELL}",
+            "iconLeft": {
+              "uri": "&pkr_ic_wizard_regular_slow"
+            },
+            "iconRight": {
+              "uri": "&ic_chevron"
+            }
+          }
+        },
+        {
+          "uuid": "wizard-widget",
+          "style": "pkr-wizard-widget-style",
+          "title": "{i18n.TXTCLI_Turbo}",
+          "action": {
+            "uuid": "action-show-wizard-query-results",
+            "wizardData": {
+              "key": "d5df44e5df8c44c28500dd9303069048.wizard-sng-result-turbo",
+              "wizardType": 3,
+              "wizardFilterTypeToCount": 3,
+              "wizardValues": [
+                2
+              ]
+            }
+          },
+          "custom": {
+            "tag": "{i18n.TXTCLI_Popular}",
+            "secondaryTitle": "{i18n.TXTMOB_Faster_gamesX}",
+            "iconLeft": {
+              "uri": "&pkr_ic_wizard_turbo"
+            },
+            "iconRight": {
+              "uri": "&ic_chevron"
+            }
+          }
+        },
+        {
+          "uuid": "wizard-widget",
+          "style": "pkr-wizard-widget-style",
+          "title": "{i18n.TXTCLI_Hyper_Turbo}",
+          "action": {
+            "uuid": "action-show-wizard-query-results",
+            "wizardData": {
+              "key": "d5df44e5df8c44c28500dd9303069048.wizard-sng-result-hyper-turbo",
+              "wizardType": 3,
+              "wizardFilterTypeToCount": 3,
+              "wizardValues": [
+                4
+              ]
+            }
+          },
+          "custom": {
+            "secondaryTitle": "{i18n.TXTMOB_Rapid_paceX_intense_gameplayX}",
+            "iconLeft": {
+              "uri": "&pkr_ic_wizard_hyper_turbo"
+            },
+            "iconRight": {
+              "uri": "&ic_chevron"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "pkr-wizard-tournaments": [
+    {
+      "uuid": "widget-section-header",
+      "style": "account-no-header-style",
+      "items": [
+        {
+          "uuid": "pkr-wizard-label-widget",
+          "style": "pkr-wizard-label-widget-style",
+          "title": "{i18n.TXTMOB_What_do_you_want_to_playX}"
+        },
+        {
+          "uuid": "wizard-widget",
+          "style": "pkr-wizard-widget-style",
+          "title": "No Limit Hold'em",
+          "action": {
+            "uuid": "action-show-wizard-page",
+            "d": "sn.wizard-tournaments-speed",
+            "wizardData": {
+              "key": "d5df44e5df8c44c28500dd9303069048.wizard-mtt-nl-holdem",
+              "wizardType": 2,
+              "wizardFilterTypeToCount": 1,
+              "wizardValues": [
+                "nlholdem",
+                "6plusholdemnl",
+                "deepwaternlhe",
+                "tempestnlhe",
+                "swapnlhe"
+              ]
+            }
+          },
+          "custom": {
+            "tag": "{i18n.TXTCLI_Popular}",
+            "secondaryTitle": "{i18n.TXTMOB_2_cardsX_FlopX_Turn_X_RiverX}",
+            "iconLeft": {
+              "uri": "&pkr_ic_wizard_cash_games"
+            },
+            "iconRight": {
+              "uri": "&ic_chevron"
+            }
+          }
+        },
+        {
+          "uuid": "wizard-widget",
+          "style": "pkr-wizard-widget-style",
+          "title": "{i18n.TXTMOB_Pot_Limit_Omaha}",
+          "action": {
+            "uuid": "action-show-wizard-query-results",
+            "wizardData": {
+              "key": "d5df44e5df8c44c28500dd9303069048.wizard-mtt-pl-omaha",
+              "wizardType": 2,
+              "wizardFilterTypeToCount": 1,
+              "wizardValues": [
+                "plomaha"
+              ]
+            }
+          },
+          "custom": {
+            "secondaryTitle": "{i18n.TXTMOB_Start_with_4_cards_in_handX}",
+            "iconLeft": {
+              "uri": "&pkr_ic_wizard_pl_omaha"
+            },
+            "iconRight": {
+              "uri": "&ic_chevron"
+            }
+          }
+        },
+        {
+          "uuid": "wizard-widget",
+          "style": "pkr-wizard-widget-style",
+          "title": "{i18n.TXTCLI_Omaha_Hi_Lo}",
+          "action": {
+            "uuid": "action-show-wizard-query-results",
+            "wizardData": {
+              "key": "d5df44e5df8c44c28500dd9303069048.wizard-mtt-omaha-hl",
+              "wizardType": 2,
+              "wizardFilterTypeToCount": 1,
+              "wizardValues": [
+                "nlomahahl",
+                "plomahahl",
+                "limitomahahl",
+                "nl5omahahl",
+                "pl5omahahl",
+                "limit5omahahl"
+              ]
+            }
+          },
+          "custom": {
+            "secondaryTitle": "{i18n.TXTMOB_The_pot_is_divided_between_the_ELL}",
+            "iconLeft": {
+              "uri": "&pkr_ic_wizard_pl_omaha"
+            },
+            "iconRight": {
+              "uri": "&ic_chevron"
+            }
+          }
+        },
+        {
+          "uuid": "wizard-widget",
+          "style": "pkr-wizard-widget-style",
+          "title": "{i18n.TXTCLI_Other__games}",
+          "action": {
+            "uuid": "action-show-wizard-query-results",
+            "wizardData": {
+              "key": "d5df44e5df8c44c28500dd9303069048.wizard-mtt-other",
+              "wizardType": 2,
+              "wizardFilterTypeToCount": 1,
+              "wizardValues": [
+                "eightgame",
+                "horse",
+                "hose",
+                "nlholdemplomaha",
+                "plholdemplomaha",
+                "mixedholdem",
+                "mixedomahahl",
+                "mixedomaha",
+                "tripplestud",
+                "limitholdem",
+                "plholdem",
+                "nlomaha",
+                "limitomaha",
+                "pl5omaha",
+                "nl5omaha",
+                "nlcourchevel",
+                "plcourchevel",
+                "nlcourchevelhl",
+                "plcourchevelhl",
+                "limitcourchevelhl",
+                "limit7stud",
+                "limit7studhl",
+                "razz",
+                "pl6omaha"
+              ]
+            }
+          },
+          "custom": {
+            "secondaryTitle": "{i18n.TXTMOB_Limit_gamesX_7_Card_StudX_Razz_ELL}",
+            "iconLeft": {
+              "uri": "&pkr_ic_wizard_other"
+            },
+            "iconRight": {
+              "uri": "&ic_chevron"
+            }
+          }
+        },
+        {
+          "uuid": "wizard-widget",
+          "style": "pkr-wizard-widget-style",
+          "title": "{i18n.TXTCLI_Search}",
+          "action": {
+            "uuid": "action-show-search-tournaments",
+            "wizardData": {
+              "key": "2604669e5d1942d89e5acd65cd3c95e1.search-mtt",
+              "wizardType": 2,
+              "wizardFilterTypeToCount": 1
+            }
+          },
+          "custom": {
+            "secondaryTitle": "{i18n.TXTMOB_Search_for_a_tournament_by_nam_ELL}",
+            "iconLeft": {
+              "uri": "&pkr_ic_wizard_cash_games"
+            },
+            "iconRight": {
+              "uri": "&ic_chevron"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "pkr-wizard-tournaments-speed": [
+    {
+      "uuid": "widget-section-header",
+      "style": "account-no-header-style",
+      "items": [
+        {
+          "uuid": "pkr-wizard-label-widget",
+          "style": "pkr-wizard-label-widget-style",
+          "title": "{i18n.TXTMOB_What_speed_of_game_would_you_l_ELL}"
+        },
+        {
+          "uuid": "wizard-widget",
+          "style": "pkr-wizard-widget-style",
+          "title": "{i18n.TXTMOB_Regular_X_Slow}",
+          "action": {
+            "uuid": "action-show-wizard-query-results",
+            "wizardData": {
+              "key": "d5df44e5df8c44c28500dd9303069048.wizard-mtt-result-regular-and-slow",
+              "wizardType": 2,
+              "wizardFilterTypeToCount": 3,
+              "wizardValues": [
+                1,
+                8
+              ]
+            }
+          },
+          "custom": {
+            "secondaryTitle": "{i18n.TXTMOB_Time_is_on_your_sideX_Levels_g_ELL}",
+            "iconLeft": {
+              "uri": "&pkr_ic_wizard_regular_slow"
+            },
+            "iconRight": {
+              "uri": "&ic_chevron"
+            }
+          }
+        },
+        {
+          "uuid": "wizard-widget",
+          "style": "pkr-wizard-widget-style",
+          "title": "Hyper & Turbo",
+          "action": {
+            "uuid": "action-show-wizard-query-results",
+            "wizardData": {
+              "key": "d5df44e5df8c44c28500dd9303069048.wizard-mtt-result-hyper-and-turbo",
+              "wizardType": 2,
+              "wizardFilterTypeToCount": 3,
+              "wizardValues": [
+                2,
+                4
+              ]
+            }
+          },
+          "custom": {
+            "secondaryTitle": "{i18n.TXTMOB_Faster_games_with_a_rapid_pace_ELL}",
+            "iconLeft": {
+              "uri": "&pkr_ic_wizard_turbo"
+            },
+            "iconRight": {
+              "uri": "&ic_chevron"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "pkr-home-menu": [
+    {
+      "uuid": "widget-custom-menu",
+      "style": "widget-lobby-menu-style",
+      "items": [
+        {
+          "uuid": "widget-custom-menu-button",
+          "style": "poker-home-menu-tab-style",
+          "title": "{i18n.TXTCLI_Home}",
+          "detail": {
+            "pageId": "sn.poker",
+            "animation": true
+          }
+        }
+      ]
+    }
+  ],
+  "pkr-branded-lobby-category-filter": [
+    {
+      "uuid": "stack-buttons-widget-mini",
+      "filterMinOptions": 1,
+      "items": [
+        {
+          "style": "pkr-category-filter-option-btn-style-{app.device}",
+          "title": {
+            "_KEY_": "{app.tablet_device}",
+            "0": "",
+            "*": "{i18n.TXTCLI_Satellites}"
+          },
+          "action": {
+            "uuid": "action-toggle-filter",
+            "filterData": {
+              "filterType": 9,
+              "filterValues": [
+                "satellite",
+                "livesatellite"
+              ]
+            },
+            "gai": {
+              "category": "tournament-lobby",
+              "action": "tap",
+              "label": "satellite_toggle"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "pkr-branded-lobby-filter": [
+    {
+      "uuid": "stack-buttons-widget",
+      "title": "{i18n.TXTCLI_Game_Type}",
+      "style": "pkr-filter-buttons-widget-style",
+      "items": [
+        {
+          "style": "pkr-filter-option-btn-style",
+          "title": "NL Hold'em",
+          "action": {
+            "uuid": "action-toggle-filter",
+            "filterData": {
+              "filterType": 2,
+              "filterValues": [
+                "nlholdem"
+              ]
+            }
+          },
+          "custom": {
+            "icon": {
+              "uri": "&pkr_ic_wizard_cash_games"
+            }
+          }
+        },
+        {
+          "style": "pkr-filter-option-btn-style",
+          "title": "PL Omaha",
+          "action": {
+            "uuid": "action-toggle-filter",
+            "filterData": {
+              "filterType": 2,
+              "filterValues": [
+                "plomaha"
+              ]
+            }
+          },
+          "custom": {
+            "icon": {
+              "uri": "&pkr_ic_wizard_pl_omaha"
+            }
+          }
+        },
+        {
+          "style": "pkr-filter-option-btn-style",
+          "title": "{i18n.TXTCLI_Other__games}",
+          "action": {
+            "uuid": "action-toggle-filter",
+            "filterData": {
+              "filterType": 2,
+              "filterValues": [
+                "eightgame",
+                "horse",
+                "hose",
+                "nlholdemplomaha",
+                "plholdemplomaha",
+                "mixedholdem",
+                "mixedomahahl",
+                "mixedomaha",
+                "tripplestud",
+                "limitholdem",
+                "limitomaha",
+                "limitomahahl",
+                "plholdem",
+                "nlomaha",
+                "pl5omaha",
+                "nl5omaha",
+                "nl5omahahl",
+                "pl5omahahl",
+                "limit5omahahl",
+                "nlomahahl",
+                "plomahahl",
+                "nlcourchevel",
+                "plcourchevel",
+                "nlcourchevelhl",
+                "plcourchevelhl",
+                "limitcourchevelhl",
+                "limit7stud",
+                "limit7studhl",
+                "razz",
+                "pl6omaha",
+                "6plusholdemnl"
+              ]
+            }
+          },
+          "custom": {
+            "icon": {
+              "uri": "&pkr_ic_wizard_stud_games"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "uuid": "stack-buttons-widget",
+      "title": "{i18n.TXTCLI_Game_Speed}",
+      "style": "pkr-filter-buttons-widget-style",
+      "items": [
+        {
+          "style": "pkr-filter-option-btn-style",
+          "title": "{i18n.TXTCLI_Regular}",
+          "action": {
+            "uuid": "action-toggle-filter",
+            "filterData": {
+              "filterType": 4,
+              "filterValues": [
+                "regular",
+                "slow"
+              ]
+            }
+          },
+          "custom": {
+            "icon": {
+              "uri": "&pkr_ic_wizard_regular_slow"
+            }
+          }
+        },
+        {
+          "style": "pkr-filter-option-btn-style",
+          "title": "{i18n.TXTCLI_Turbo}",
+          "action": {
+            "uuid": "action-toggle-filter",
+            "filterData": {
+              "filterType": 4,
+              "filterValues": [
+                "turbo"
+              ]
+            }
+          },
+          "custom": {
+            "icon": {
+              "uri": "&pkr_ic_wizard_turbo"
+            }
+          }
+        },
+        {
+          "style": "pkr-filter-option-btn-style",
+          "title": "{i18n.TXTCLI_Hyper}",
+          "action": {
+            "uuid": "action-toggle-filter",
+            "filterData": {
+              "filterType": 4,
+              "filterValues": [
+                "hyper"
+              ]
+            }
+          },
+          "custom": {
+            "icon": {
+              "uri": "&pkr_ic_wizard_hyper_turbo"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "uuid": "stack-buttons-widget",
+      "title": "{i18n.TXTMOB_Table_Size}",
+      "style": "pkr-filter-buttons-widget-style",
+      "items": [
+        {
+          "style": "pkr-filter-option-btn-style",
+          "title": "{i18n.TXTCLI_Heads_Up}",
+          "action": {
+            "uuid": "action-toggle-filter",
+            "filterData": {
+              "filterType": 3,
+              "filterValues": [
+                "2max"
+              ]
+            }
+          },
+          "custom": {
+            "icon": {
+              "uri": "&pkr_ic_wizard_2_players"
+            }
+          }
+        },
+        {
+          "style": "pkr-filter-option-btn-style",
+          "title": "{i18n.TXTMOB_3_6_Max}",
+          "action": {
+            "uuid": "action-toggle-filter",
+            "filterData": {
+              "filterType": 3,
+              "filterValues": [
+                "3max",
+                "4max",
+                "5max",
+                "6max"
+              ]
+            }
+          },
+          "custom": {
+            "icon": {
+              "uri": "&pkr_ic_wizard_6_players"
+            }
+          }
+        },
+        {
+          "style": "pkr-filter-option-btn-style",
+          "title": "{i18n.TXTMOB_7_10_Max}",
+          "action": {
+            "uuid": "action-toggle-filter",
+            "filterData": {
+              "filterType": 3,
+              "filterValues": [
+                "7max",
+                "8max",
+                "9max",
+                "10max"
+              ]
+            }
+          },
+          "custom": {
+            "icon": {
+              "uri": "&pkr_ic_wizard_9_players"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "uuid": "stack-buttons-widget",
+      "title": "{i18n.TXTCLI_Format}",
+      "style": "pkr-filter-buttons-widget-style",
+      "items": [
+        {
+          "style": "pkr-filter-option-btn-style",
+          "title": "{i18n.TXTCLI_Regular}",
+          "action": {
+            "uuid": "action-toggle-filter",
+            "filterData": {
+              "filterType": 6,
+              "filterValues": [
+                "regular",
+                "shootout",
+                "phase",
+                "time",
+                "winthebutton",
+                "nstack",
+                "highroller"
+              ],
+              "filterValuesExcluded": [
+                "reentry",
+                "knockout",
+                "rebuy",
+                "zoom"
+              ]
+            }
+          }
+        },
+        {
+          "style": "pkr-filter-option-btn-style",
+          "title": "{i18n.TXTCLI_Re_Entry}",
+          "action": {
+            "uuid": "action-toggle-filter",
+            "filterData": {
+              "filterType": 6,
+              "filterValues": [
+                "reentry"
+              ]
+            }
+          }
+        },
+        {
+          "style": "pkr-filter-option-btn-style",
+          "title": "{i18n.TXTCLI_Knockout}",
+          "action": {
+            "uuid": "action-toggle-filter",
+            "filterData": {
+              "filterType": 6,
+              "filterValues": [
+                "knockout"
+              ]
+            }
+          }
+        },
+        {
+          "style": "pkr-filter-option-btn-style",
+          "title": "{i18n.TXTCLI_Rebuy}",
+          "action": {
+            "uuid": "action-toggle-filter",
+            "filterData": {
+              "filterType": 6,
+              "filterValues": [
+                "rebuy"
+              ]
+            }
+          }
+        },
+        {
+          "style": "pkr-filter-option-btn-style",
+          "title": "{i18n.TXTCLI_Zoom}",
+          "action": {
+            "uuid": "action-toggle-filter",
+            "filterData": {
+              "filterType": 6,
+              "filterValues": [
+                "zoom"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "uuid": "stack-buttons-widget",
+      "filterMinOptions": 2,
+      "title": "{i18n.TXTCLI_Format}",
+      "style": "pkr-filter-buttons-widget-style",
+      "items": [
+        {
+          "style": "pkr-filter-option-btn-style",
+          "title": "{i18n.TXTCLI_Regular}",
+          "action": {
+            "uuid": "action-toggle-filter",
+            "filterData": {
+              "filterType": 10,
+              "filterValues": [
+                "NGTableHasCap_No",
+                "NGTableHasAnte_No",
+                "NGTableVariant_Regular",
+                "PKRGC_Cash",
+                "PKRGC_Table",
+                "PKRGC_SFN"
+              ]
+            }
+          }
+        },
+        {
+          "style": "pkr-filter-option-btn-style",
+          "title": "Cap",
+          "action": {
+            "uuid": "action-toggle-filter",
+            "filterData": {
+              "filterType": 1,
+              "filterValues": [
+                "NGTableHasCap_Yes"
+              ]
+            }
+          }
+        },
+        {
+          "style": "pkr-filter-option-btn-style",
+          "title": "Ante",
+          "action": {
+            "uuid": "action-toggle-filter",
+            "filterData": {
+              "filterType": 1,
+              "filterValues": [
+                "NGTableHasAnte_Yes"
+              ]
+            }
+          }
+        },
+        {
+          "style": "pkr-filter-option-btn-style",
+          "title": "Stealth",
+          "action": {
+            "uuid": "action-toggle-filter",
+            "filterData": {
+              "filterType": 1,
+              "filterValues": [
+                "NGTableVariant_Stealth"
+              ]
+            }
+          }
+        },
+        {
+          "style": "pkr-filter-option-btn-style",
+          "title": "{i18n.TXTCLI_Zoom}",
+          "action": {
+            "uuid": "action-toggle-filter",
+            "filterData": {
+              "filterType": 1,
+              "filterValues": [
+                "PKRGC_Zoom"
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "pkr-branded-lobby-menu": [
+    {
+      "style": "pkr-branded-lobby-menu-style",
+      "items": [
+        {
+          "style": "pkr-branded-menu-item-style",
+          "title": "{i18n.TXTCLI_All_Games}",
+          "detail": {
+            "pageId": "starting-soon"
+          },
+          "action": {
+            "uuid": "action-sn-show",
+            "d": "sn.lobby"
+          }
+        }
+      ]
+    }
+  ],
+  "pkr-branded-lobby-home-games-menu": [
+    {
+      "style": "widget-lobby-menu-style",
+      "items": [
+        {
+          "style": "poker-home-menu-tab-style",
+          "title": "{i18n.TXTCLI_Cash_Games}",
+          "detail": {
+            "pageId": "sn.home-games-cash",
+            "catId": "poker-homegames_cash",
+            "animation": true
+          }
+        },
+        {
+          "style": "poker-home-menu-tab-style",
+          "title": "{i18n.TXTCLI_Tournaments}",
+          "detail": {
+            "pageId": "sn.home-games-mtt",
+            "catId": "poker-homegames_mtt",
+            "animation": true
+          }
+        },
+        {
+          "style": "poker-home-menu-tab-style",
+          "title": "{i18n.TXTMOB_My_Clubs}",
+          "detail": {
+            "pageId": "sn.home-games-clubs",
+            "animation": true
+          }
+        }
+      ]
+    }
+  ],
+  "pkr-branded-lobby-menu-mtt": [
+    {
+      "style": "pkr-branded-lobby-menu-style",
+      "items": [
+        {
+          "style": "pkr-branded-menu-item-style",
+          "title": "{i18n.TXTCLI_All_Games}",
+          "detail": {
+            "pageId": "starting-soon"
+          },
+          "action": {
+            "uuid": "action-sn-show",
+            "d": "sn.lobby"
+          }
+        }
+      ]
+    }
+  ]
+}

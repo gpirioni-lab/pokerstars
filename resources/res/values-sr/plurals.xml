@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="exo_controls_fastforward_by_amount_description">
+        <item quantity="one">Премотајте %d секунду унапред</item>
+        <item quantity="few">Премотајте %d секунде унапред</item>
+        <item quantity="other">Премотајте %d секунди унапред</item>
+    </plurals>
+    <plurals name="exo_controls_rewind_by_amount_description">
+        <item quantity="one">Премотајте %d секунду уназад</item>
+        <item quantity="few">Премотајте %d секунде уназад</item>
+        <item quantity="other">Премотајте %d секунди уназад</item>
+    </plurals>
+    <plurals name="lp_accessibility_links">
+        <item quantity="one">%1$s link</item>
+        <item quantity="other">Linkova: %1$s</item>
+    </plurals>
+    <plurals name="lp_ttr_message_days">
+        <item quantity="one">%1$s dan</item>
+        <item quantity="other">%1$s dan(a)</item>
+    </plurals>
+    <plurals name="lp_ttr_message_hours">
+        <item quantity="one">%1$s h</item>
+        <item quantity="other">%1$s h</item>
+    </plurals>
+    <plurals name="lp_ttr_message_minutes">
+        <item quantity="one">%1$s min</item>
+        <item quantity="other">%1$s min</item>
+    </plurals>
+    <plurals name="lp_unread_message">
+        <item quantity="one">%1$d NEPROČITANA PORUKA</item>
+        <item quantity="other">NEPROČITANIH PORUKA: %1$d</item>
+    </plurals>
+    <plurals name="lpmessaging_ui_quick_replies_count">
+        <item quantity="one">Ukupno %1$d stavka</item>
+        <item quantity="other">Ukupno stavki: %1$d</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d ново обавештење</item>
+        <item quantity="few">%d нова обавештења</item>
+        <item quantity="other">%d нових обавештења</item>
+    </plurals>
+    <plurals name="ua_selected_count">
+        <item quantity="one">Изабрано је %1$d</item>
+        <item quantity="few">Изабрано је %1$d</item>
+        <item quantity="other">Изабрано је %1$d</item>
+    </plurals>
+</resources>

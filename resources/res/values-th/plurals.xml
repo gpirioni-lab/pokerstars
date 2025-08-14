@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="exo_controls_fastforward_by_amount_description">
+        <item quantity="one">กรอไปข้างหน้า %d วินาที</item>
+        <item quantity="other">กรอไปข้างหน้า %d วินาที</item>
+    </plurals>
+    <plurals name="exo_controls_rewind_by_amount_description">
+        <item quantity="one">กรอกลับ %d วินาที</item>
+        <item quantity="other">กรอกลับ %d วินาที</item>
+    </plurals>
+    <plurals name="lp_accessibility_links">
+        <item quantity="one">%1$s ลิงก์</item>
+        <item quantity="other">%1$s ลิงก์</item>
+    </plurals>
+    <plurals name="lp_ttr_message_days">
+        <item quantity="one"> %1$s วัน</item>
+        <item quantity="other"> %1$s วัน</item>
+    </plurals>
+    <plurals name="lp_ttr_message_hours">
+        <item quantity="one"> %1$s ชั่วโมง</item>
+        <item quantity="other"> %1$s ชั่วโมง</item>
+    </plurals>
+    <plurals name="lp_ttr_message_minutes">
+        <item quantity="one"> %1$s นาที</item>
+        <item quantity="other"> %1$s นาที</item>
+    </plurals>
+    <plurals name="lp_unread_message">
+        <item quantity="one">%1$d ข้อความที่ยังไม่ได้อ่าน</item>
+        <item quantity="other">%1$d ข้อความที่ยังไม่ได้อ่าน</item>
+    </plurals>
+    <plurals name="lpmessaging_ui_quick_replies_count">
+        <item quantity="one">ทั้งหมด %1$d รายการ</item>
+        <item quantity="other">ทั้งหมด %1$d รายการ</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">การแจ้งเตือนใหม่ %d รายการ</item>
+        <item quantity="other">การแจ้งเตือนใหม่ %d รายการ</item>
+    </plurals>
+    <plurals name="ua_selected_count">
+        <item quantity="other">เลือกแล้ว %1$d</item>
+    </plurals>
+</resources>

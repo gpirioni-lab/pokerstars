@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="exo_controls_playback_speeds">
+        <item>0,25×</item>
+        <item>0,5×</item>
+        <item>0,75×</item>
+        <item>Normální</item>
+        <item>1,25×</item>
+        <item>1,5×</item>
+        <item>2×</item>
+    </array>
+    <array name="lp_feedback_array">
+        <item>@string/lp_feedback_1</item>
+        <item>@string/lp_feedback_2</item>
+        <item>@string/lp_feedback_3</item>
+        <item>@string/lp_feedback_4</item>
+        <item>@string/lp_feedback_5</item>
+    </array>
+    <array name="lp_message_status_accessibility_text">
+        <item>Odesláno</item>
+        <item>Doručeno</item>
+        <item>Přečteno</item>
+        <item>Nedoručeno</item>
+        <item>Odesílání</item>
+    </array>
+    <array name="message_receive_text">
+        <item>Odesláno</item>
+        <item>Doručeno</item>
+        <item>Přečteno</item>
+        <item>Nedoručeno</item>
+        <item>Odesílání</item>
+    </array>
+</resources>

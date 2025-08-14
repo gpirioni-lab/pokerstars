@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:tint="@color/menu_icons_selector" android:height="24dp" android:width="23dp" android:tintMode="multiply" android:viewportWidth="115" android:viewportHeight="119">
+    <group android:translateX="7" android:translateY="18">
+        <group android:translateX="0.9434">
+            <path android:fillColor="#ffffff" android:pathData="M96.6132075 7C98.5462042 7 100.113208 8.56700338 100.113208 10.5C100.113208 12.3685634 98.6489299 13.8951264 96.8052428 13.9948211L96.6132075 14L3.5 14C1.56700338 14 0.0000000000004334311 12.4329966 0.0000000000004334311 10.5C0.0000000000004334311 8.6314366 1.4642776 7.10487355 3.3079648 7.00517886L3.5 7L96.6132075 7Z"/>
+            <path android:fillColor="#ffffff" android:pathData="M90.0566 10A10 10 0 0 1 70.0566 10A10 10 0 0 1 90.0566 10Z"/>
+            <path android:fillColor="#ffffff" android:pathData="M96.6132075 38.5C98.5462042 38.5 100.113208 40.0670034 100.113208 42C100.113208 43.8685634 98.6489299 45.3951264 96.8052428 45.4948211L96.6132075 45.5L3.5 45.5C1.56700338 45.5 0.0000000000004334311 43.9329966 0.0000000000004334311 42C0.0000000000004334311 40.1314366 1.4642776 38.6048736 3.3079648 38.5051789L3.5 38.5L96.6132075 38.5Z"/>
+            <path android:fillColor="#ffffff" android:pathData="M96.6132075 70.5C98.5462042 70.5 100.113208 72.0670034 100.113208 74C100.113208 75.8685634 98.6489299 77.3951264 96.8052428 77.4948211L96.6132075 77.5L3.5 77.5C1.56700338 77.5 0.0000000000004334311 75.9329966 0.0000000000004334311 74C0.0000000000004334311 72.1314366 1.4642776 70.6048736 3.3079648 70.5051789L3.5 70.5L96.6132075 70.5Z"/>
+            <path android:fillColor="#ffffff" android:pathData="M38.0566 42A10 10 0 0 1 18.0566 42A10 10 0 0 1 38.0566 42Z"/>
+            <path android:fillColor="#ffffff" android:pathData="M70.0566 73A10 10 0 0 1 50.0566 73A10 10 0 0 1 70.0566 73Z"/>
+        </group>
+    </group>
+</vector>

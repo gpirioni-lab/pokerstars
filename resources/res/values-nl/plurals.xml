@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="exo_controls_fastforward_by_amount_description">
+        <item quantity="one">%d seconde vooruitspoelen</item>
+        <item quantity="other">%d seconden vooruitspoelen</item>
+    </plurals>
+    <plurals name="exo_controls_rewind_by_amount_description">
+        <item quantity="one">%d seconde terugspoelen</item>
+        <item quantity="other">%d seconden terugspoelen</item>
+    </plurals>
+    <plurals name="lp_accessibility_links">
+        <item quantity="one">%1$s koppeling </item>
+        <item quantity="other">%1$s koppelingen </item>
+    </plurals>
+    <plurals name="lp_ttr_message_days">
+        <item quantity="one"> %1$s dag</item>
+        <item quantity="other"> %1$s dagen</item>
+    </plurals>
+    <plurals name="lp_ttr_message_hours">
+        <item quantity="one"> %1$s uur</item>
+        <item quantity="other"> %1$s uur</item>
+    </plurals>
+    <plurals name="lp_ttr_message_minutes">
+        <item quantity="one"> %1$s minuut</item>
+        <item quantity="other"> %1$s minuten</item>
+    </plurals>
+    <plurals name="lp_unread_message">
+        <item quantity="one">%1$d ONGELEZEN BERICHT</item>
+        <item quantity="other">%1$d ONGELEZEN BERICHTEN</item>
+    </plurals>
+    <plurals name="lpmessaging_ui_quick_replies_count">
+        <item quantity="one">%1$d item in totaal</item>
+        <item quantity="other">%1$d items in totaal</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d nieuwe melding</item>
+        <item quantity="other">%d nieuwe meldingen</item>
+    </plurals>
+    <plurals name="ua_selected_count">
+        <item quantity="one">%1$d geselecteerd</item>
+        <item quantity="other">%1$d geselecteerd</item>
+    </plurals>
+</resources>

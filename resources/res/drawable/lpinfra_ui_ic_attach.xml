@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:height="24dp" android:width="24dp" android:viewportWidth="21.87" android:viewportHeight="21.87">
+    <path android:fillColor="#00000000" android:pathData="M2.46,12.9 L12.94,2.42a4.94,4.94 0,0 1,7 0h0a4.94,4.94 0,0 1,0 7h0L8.28,21" android:strokeColor="@color/lp_file_attach_icon_clip_color" android:strokeWidth="1"/>
+    <path android:fillColor="#00000000" android:pathData="M14.68,11.15 L6.82,19a3.7,3.7 0,0 1,-5.23 0h0a3.7,3.7 0,0 1,0 -5.23h0L9.44,5.91" android:strokeColor="@color/lp_file_attach_icon_clip_color" android:strokeWidth="1"/>
+    <path android:fillColor="#00000000" android:pathData="M4.5,14.34 L13.81,5A2.47,2.47 0,0 1,17.3 5h0a2.47,2.47 0,0 1,0 3.49L8,17.83" android:strokeColor="@color/lp_file_attach_icon_clip_color" android:strokeWidth="1"/>
+    <path android:fillColor="#00000000" android:pathData="M12.95,9.39 L5.38,17a1.23,1.23 0,0 1,-1.74 0h0a1.23,1.23 0,0 1,0 -1.74h0L10,8.81" android:strokeColor="@color/lp_file_attach_icon_clip_color" android:strokeWidth="1"/>
+</vector>

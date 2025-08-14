@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:id="@+id/sns_content" android:layout_width="match_parent" android:layout_height="match_parent">
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <include layout="@layout/sns_camera_view"/>
+        <com.sumsub.sns.core.widget.SNSCameraBackgroundView android:layout_width="0dp" android:layout_height="0dp" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toBottomOf="@+id/sns_camera_preview"/>
+        <com.sumsub.sns.core.widget.SNSProgressView android:id="@+id/sns_progress" android:layout_width="match_parent" android:layout_height="match_parent"/>
+        <com.sumsub.sns.core.widget.SNSToolbarViewInverse android:id="@+id/sns_toolbar" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintTop_toTopOf="0"/>
+        <ImageView android:id="@+id/sns_primary_button" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintLeft_toLeftOf="0" app:layout_constraintRight_toRightOf="0" app:layout_constraintTop_toTopOf="0" app:layout_constraintVertical_bias="0.7"/>
+        <ImageView android:layout_gravity="bottom|center_vertical|center_horizontal|center" android:id="@+id/sns_gallery" android:layout_width="@dimen/sns_min_button_size" android:layout_height="@dimen/sns_min_button_size" android:adjustViewBounds="true" app:layout_constraintBottom_toBottomOf="@+id/sns_primary_button" app:layout_constraintLeft_toRightOf="@+id/sns_primary_button" app:layout_constraintRight_toRightOf="0" app:layout_constraintTop_toTopOf="@+id/sns_primary_button" app:srcCompat="@drawable/sns_ic_gallery" app:tint="?android:attr/textColorSecondaryInverse"/>
+        <View android:id="@+id/sns_dark_overlay" android:background="@android:color/black" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent"/>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <include android:id="@+id/sns_helper" android:layout_width="match_parent" android:layout_height="wrap_content" app:behavior_hideable="false" app:behavior_peekHeight="@dimen/sns_collapsed_intro_height" app:layout_behavior="@string/bottom_sheet_behavior" layout="@layout/sns_layout_document_picker_helper"/>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

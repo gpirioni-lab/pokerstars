@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="airshipUrlAllowList">
+        <item>https://prestotest.qa.devops.csr.pstars/*</item>
+        <item>https://www.levelupwithlex.com/*</item>
+        <item>https://www.pokerstars.com/*</item>
+        <item>https://www.pokerstars.eu/*</item>
+        <item>https://www.pokerstars.be/*</item>
+        <item>https://www.pokerstars.bg/*</item>
+        <item>https://www.on.pokerstars.ca/*</item>
+        <item>https://www.pokerstars.ch/*</item>
+        <item>https://www.pokerstars.cz/*</item>
+        <item>https://www.pokerstars.dk/*</item>
+        <item>https://www.pokerstars.ee/*</item>
+        <item>https://www.pokerstars.es/*</item>
+        <item>https://www.pokerstars.eu/*</item>
+        <item>https://www.pokerstars.de/*</item>
+        <item>https://www.pokerstars.fr/*</item>
+        <item>https://www.pokerstars.gr/*</item>
+        <item>https://www.pokerstars.in/*</item>
+        <item>https://www.pokerstars.it/*</item>
+        <item>https://www.pokerstars.pt/*</item>
+        <item>https://www.pokerstars.ro/*</item>
+        <item>https://www.pokerstars.se/*</item>
+        <item>https://www.pokerstars.uk/*</item>
+        <item>https://www.pokerstars.pt/*</item>
+        <item>https://www.pokerstars.bet/*</item>
+        <item>https://www.pokerstarssochi.net/*</item>
+        <item>https://onlinecasino.pokerstars.bg/*</item>
+        <item>https://onlinecasino.pokerstars.cz/*</item>
+        <item>https://www.pokerstarscasino.com/*</item>
+        <item>https://www.on.pokerstarscasino.ca/*</item>
+        <item>https://www.pokerstarscasino.dk/*</item>
+        <item>https://www.pokerstarscasino.ro/*</item>
+        <item>https://www.pokerstarscasino.es/*</item>
+        <item>https://www.pokerstarscasino.eu/*</item>
+        <item>https://www.pokerstarscasino.gr/*</item>
+        <item>https://www.pokerstarscasino.it/*</item>
+        <item>https://www.pokerstarscasino.uk/*</item>
+        <item>https://www.pokerstarsvegas.de/*</item>
+        <item>https://www.pokerstarsnj.com/*</item>
+        <item>https://www.pokerstarsmi.com/*</item>
+        <item>https://www.starscasino.com/*</item>
+        <item>https://starsweb.pokerstarscasino.se/*</item>
+        <item>https://casino.starsmtairycasino.com/*</item>
+        <item>https://casino.pokerstarscasinonj.com/*</item>
+        <item>https://casino.pokerstarscasinomi.com/*</item>
+        <item>https://www.pokerstarsmtairycasino.com/*</item>
+        <item>https://www.pokerstarssports.com/*</item>
+        <item>https://www.on.pokerstarssports.ca/*</item>
+        <item>https://www.twitch.tv/*</item>
+        <item>https://twitter.com/*</item>
+        <item>https://www.facebook.com/*</item>
+        <item>https://www.instagram.com/*</item>
+    </array>
+    <array name="assume_strong_biometrics_models">
+        <item>Pixel 4</item>
+        <item>Pixel 4 XL</item>
+    </array>
+    <array name="com.google.firebase.crashlytics.build_ids_arch">
+        <item>aarch64</item>
+        <item>aarch64</item>
+        <item>aarch64</item>
+        <item>aarch64</item>
+        <item>aarch64</item>
+        <item>aarch64</item>
+        <item>aarch64</item>
+        <item>arm</item>
+        <item>arm</item>
+        <item>arm</item>
+        <item>arm</item>
+        <item>arm</item>
+        <item>arm</item>
+        <item>arm</item>
+    </array>
+    <array name="com.google.firebase.crashlytics.build_ids_build_id">
+        <item>ba41b3d554f2f4c5311c7ef4788ae42d394303af</item>
+        <item>a390a79be8c4c7b1506d3109c26b97ab7815e676</item>
+        <item>cd70ab06a43ad7cf8947258c14c3e5df96054485</item>
+        <item>352a60263f861a4d29e1b33dcf58c8fcbbb8b654</item>
+        <item>13d6822e4edcf7e1667ac7c899288abff8a8d8b3</item>
+        <item>91d1f91103b29465d02947324c27ffbb273d4345</item>
+        <item>779e5920fc41f71aa681f5ac608d9b9e2c7b62ba</item>
+        <item>4478bc58265f59db795ef2d32bff47380b416a24</item>
+        <item>67ae89644ef4cdd6c940d2cf99eae440138672c6</item>
+        <item>e2d6f18aaa4bd21b77f2a518d3c14bff3c6fba03</item>
+        <item>6659b5f98c9ad7b4ae8441cea9e40a64dc399a9f</item>
+        <item>0da8ab20e06d7dbe277ccca7736c232b94ef86f7</item>
+        <item>c07379a421ccd65896317f0a0e3a9020b140907e</item>
+        <item>7f6a35433e95126b95d08997eef433f69dbb8adb</item>
+    </array>
+    <array name="com.google.firebase.crashlytics.build_ids_lib">
+        <item>libagora-core.so</item>
+        <item>libagora-fdkaac.so</item>
+        <item>libagora-ffmpeg.so</item>
+        <item>libagora-mpg123.so</item>
+        <item>libagora-rtc-sdk.so</item>
+        <item>libagora-soundtouch.so</item>
+        <item>libplatform.so</item>
+        <item>libagora-core.so</item>
+        <item>libagora-fdkaac.so</item>
+        <item>libagora-ffmpeg.so</item>
+        <item>libagora-mpg123.so</item>
+        <item>libagora-rtc-sdk.so</item>
+        <item>libagora-soundtouch.so</item>
+        <item>libplatform.so</item>
+    </array>
+    <array name="com_google_android_gms_fonts_certs">
+        <item>@array/com_google_android_gms_fonts_certs_dev</item>
+        <item>@array/com_google_android_gms_fonts_certs_prod</item>
+    </array>
+    <array name="com_google_android_gms_fonts_certs_dev">
+        <item>MIIEqDCCA5CgAwIBAgIJANWFuGx90071MA0GCSqGSIb3DQEBBAUAMIGUMQswCQYDVQQGEwJVUzETMBEGA1UECBMKQ2FsaWZvcm5pYTEWMBQGA1UEBxMNTW91bnRhaW4gVmlldzEQMA4GA1UEChMHQW5kcm9pZDEQMA4GA1UECxMHQW5kcm9pZDEQMA4GA1UEAxMHQW5kcm9pZDEiMCAGCSqGSIb3DQEJARYTYW5kcm9pZEBhbmRyb2lkLmNvbTAeFw0wODA0MTUyMzM2NTZaFw0zNTA5MDEyMzM2NTZaMIGUMQswCQYDVQQGEwJVUzETMBEGA1UECBMKQ2FsaWZvcm5pYTEWMBQGA1UEBxMNTW91bnRhaW4gVmlldzEQMA4GA1UEChMHQW5kcm9pZDEQMA4GA1UECxMHQW5kcm9pZDEQMA4GA1UEAxMHQW5kcm9pZDEiMCAGCSqGSIb3DQEJARYTYW5kcm9pZEBhbmRyb2lkLmNvbTCCASAwDQYJKoZIhvcNAQEBBQADggENADCCAQgCggEBANbOLggKv+IxTdGNs8/TGFy0PTP6DHThvbbR24kT9ixcOd9W+EaBPWW+wPPKQmsHxajtWjmQwWfna8mZuSeJS48LIgAZlKkpFeVyxW0qMBujb8X8ETrWy550NaFtI6t9+u7hZeTfHwqNvacKhp1RbE6dBRGWynwMVX8XW8N1+UjFaq6GCJukT4qmpN2afb8sCjUigq0GuMwYXrFVee74bQgLHWGJwPmvmLHC69EH6kWr22ijx4OKXlSIx2xT1AsSHee70w5iDBiK4aph27yH3TxkXy9V89TDdexAcKk/cVHYNnDBapcavl7y0RiQ4biu8ymM8Ga/nmzhRKya6G0cGw8CAQOjgfwwgfkwHQYDVR0OBBYEFI0cxb6VTEM8YYY6FbBMvAPyT+CyMIHJBgNVHSMEgcEwgb6AFI0cxb6VTEM8YYY6FbBMvAPyT+CyoYGapIGXMIGUMQswCQYDVQQGEwJVUzETMBEGA1UECBMKQ2FsaWZvcm5pYTEWMBQGA1UEBxMNTW91bnRhaW4gVmlldzEQMA4GA1UEChMHQW5kcm9pZDEQMA4GA1UECxMHQW5kcm9pZDEQMA4GA1UEAxMHQW5kcm9pZDEiMCAGCSqGSIb3DQEJARYTYW5kcm9pZEBhbmRyb2lkLmNvbYIJANWFuGx90071MAwGA1UdEwQFMAMBAf8wDQYJKoZIhvcNAQEEBQADggEBABnTDPEF+3iSP0wNfdIjIz1AlnrPzgAIHVvXxunW7SBrDhEglQZBbKJEk5kT0mtKoOD1JMrSu1xuTKEBahWRbqHsXclaXjoBADb0kkjVEJu/Lh5hgYZnOjvlba8Ld7HCKePCVePoTJBdI4fvugnL8TsgK05aIskyY0hKI9L8KfqfGTl1lzOv2KoWD0KWwtAWPoGChZxmQ+nBli+gwYMzM1vAkP+aayLe0a1EQimlOalO762r0GXO0ks+UeXde2Z4e+8S/pf7pITEI/tP+MxJTALw9QUWEv9lKTk+jkbqxbsh8nfBUapfKqYn0eidpwq2AzVp3juYl7//fKnaPhJD9gs=</item>
+    </array>
+    <array name="com_google_android_gms_fonts_certs_prod">
+        <item>MIIEQzCCAyugAwIBAgIJAMLgh0ZkSjCNMA0GCSqGSIb3DQEBBAUAMHQxCzAJBgNVBAYTAlVTMRMwEQYDVQQIEwpDYWxpZm9ybmlhMRYwFAYDVQQHEw1Nb3VudGFpbiBWaWV3MRQwEgYDVQQKEwtHb29nbGUgSW5jLjEQMA4GA1UECxMHQW5kcm9pZDEQMA4GA1UEAxMHQW5kcm9pZDAeFw0wODA4MjEyMzEzMzRaFw0zNjAxMDcyMzEzMzRaMHQxCzAJBgNVBAYTAlVTMRMwEQYDVQQIEwpDYWxpZm9ybmlhMRYwFAYDVQQHEw1Nb3VudGFpbiBWaWV3MRQwEgYDVQQKEwtHb29nbGUgSW5jLjEQMA4GA1UECxMHQW5kcm9pZDEQMA4GA1UEAxMHQW5kcm9pZDCCASAwDQYJKoZIhvcNAQEBBQADggENADCCAQgCggEBAKtWLgDYO6IIrgqWbxJOKdoR8qtW0I9Y4sypEwPpt1TTcvZApxsdyxMJZ2JORland2qSGT2y5b+3JKkedxiLDmpHpDsz2WCbdxgxRczfey5YZnTJ4VZbH0xqWVW/8lGmPav5xVwnIiJS6HXk+BVKZF+JcWjAsb/GEuq/eFdpuzSqeYTcfi6idkyugwfYwXFU1+5fZKUaRKYCwkkFQVfcAs1fXA5V+++FGfvjJ/CxURaSxaBvGdGDhfXE28LWuT9ozCl5xw4Yq5OGazvV24mZVSoOO0yZ31j7kYvtwYK6NeADwbSxDdJEqO4k//0zOHKrUiGYXtqw/A0LFFtqoZKFjnkCAQOjgdkwgdYwHQYDVR0OBBYEFMd9jMIhF1Ylmn/Tgt9r45jk14alMIGmBgNVHSMEgZ4wgZuAFMd9jMIhF1Ylmn/Tgt9r45jk14aloXikdjB0MQswCQYDVQQGEwJVUzETMBEGA1UECBMKQ2FsaWZvcm5pYTEWMBQGA1UEBxMNTW91bnRhaW4gVmlldzEUMBIGA1UEChMLR29vZ2xlIEluYy4xEDAOBgNVBAsTB0FuZHJvaWQxEDAOBgNVBAMTB0FuZHJvaWSCCQDC4IdGZEowjTAMBgNVHRMEBTADAQH/MA0GCSqGSIb3DQEBBAUAA4IBAQBt0lLO74UwLDYKqs6Tm8/yzKkEu116FmH4rkaymUIE0P9KaMftGlMexFlaYjzmB2OxZyl6euNXEsQH8gjwyxCUKRJNexBiGcCEyj6z+a1fuHHvkiaai+KL8W1EyNmgjmyy8AW7P+LLlkR+ho5zEHatRbM/YAnqGcFh5iZBqpknHf1SKMXFh4dd239FJ1jWYfbMDMy3NS5CTMQ2XFI1MvcyUTdZPErjQfTbQe3aDQsQcafEQPD+nqActifKZ0Np0IS9L9kR/wbNvyz6ENwPiTrjV2KRkEjH78ZMcUQXg0L3BYHJ3lc69Vs5Ddf9uUGGMYldX3WfMBEmh/9iFBDAaTCK</item>
+    </array>
+    <array name="crypto_fingerprint_fallback_prefixes">
+    </array>
+    <array name="crypto_fingerprint_fallback_vendors">
+        <item>samsung</item>
+    </array>
+    <array name="delay_showing_prompt_models">
+        <item>Pixel 4</item>
+        <item>Pixel 4 XL</item>
+    </array>
+    <array name="exo_controls_playback_speeds">
+        <item>0.25x</item>
+        <item>0.5x</item>
+        <item>0.75x</item>
+        <item>Normal</item>
+        <item>1.25x</item>
+        <item>1.5x</item>
+        <item>2x</item>
+    </array>
+    <array name="hide_fingerprint_instantly_prefixes">
+        <item>SM-A50</item>
+        <item>SM-G973</item>
+        <item>SM-G975</item>
+        <item>SM-G977</item>
+        <item>SM-G770</item>
+        <item>SM-N970</item>
+        <item>SM-N971</item>
+        <item>SM-N975</item>
+        <item>SM-N976</item>
+        <item>SM-N770</item>
+        <item>SC-03L</item>
+        <item>SC-04L</item>
+        <item>SC-05L</item>
+        <item>SC-01M</item>
+        <item>SCV41</item>
+        <item>SCV42</item>
+        <item>SCV45</item>
+    </array>
+    <array name="lp_feedback_array">
+        <item>@string/lp_feedback_1</item>
+        <item>@string/lp_feedback_2</item>
+        <item>@string/lp_feedback_3</item>
+        <item>@string/lp_feedback_4</item>
+        <item>@string/lp_feedback_5</item>
+    </array>
+    <array name="lp_message_status_accessibility_text">
+        <item>Sent</item>
+        <item>Delivered</item>
+        <item>Read</item>
+        <item>Not delivered</item>
+        <item>Sending</item>
+    </array>
+    <array name="message_receive_text">
+        <item>Sent</item>
+        <item>Delivered</item>
+        <item>Read</item>
+        <item>Not delivered</item>
+        <item>Sending</item>
+    </array>
+    <array name="preloaded_fonts">
+        <item>@font/plaid_inconsolata</item>
+    </array>
+    <array name="update_urls">
+        <item>https://updatead.onlinecasino.pokerstars.uk/</item>
+        <item>https://updatead2.onlinecasino.pokerstars.uk/</item>
+        <item>https://77.87.181.137/UK/</item>
+    </array>
+</resources>

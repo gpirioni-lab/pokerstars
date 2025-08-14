@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TableRow xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:gravity="center" android:layout_width="match_parent" android:layout_height="match_parent">
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_gravity="center" android:layout_weight="1">
+        <ImageView android:id="@+id/ivLeaderBoardCup" android:visibility="gone" android:layout_width="32dp" android:layout_height="32dp" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toStartOf="@+id/tvValueRank" app:layout_constraintHorizontal_chainStyle="2" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0"/>
+        <TextView android:layout_gravity="center" android:id="@+id/tvValueRank" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toEndOf="@+id/ivLeaderBoardCup" app:layout_constraintTop_toTopOf="0"/>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <TextView android:gravity="center" android:id="@+id/tvValuePlayer" android:layout_height="match_parent" android:layout_weight="1"/>
+    <TextView android:layout_gravity="center" android:id="@+id/tvValueScore" android:layout_weight="1"/>
+    <androidx.constraintlayout.widget.ConstraintLayout android:gravity="center" android:id="@+id/clWreath" android:layout_height="match_parent" android:layout_weight="1">
+        <ImageView android:id="@+id/ivWreathLeft" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="24dp" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toStartOf="@+id/tvValuePrize" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0"/>
+        <TextView android:id="@+id/tvValuePrize" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toStartOf="@+id/ivWreathRight" app:layout_constraintStart_toEndOf="@+id/ivWreathLeft" app:layout_constraintTop_toTopOf="0"/>
+        <ImageView android:id="@+id/ivWreathRight" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="24dp" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toEndOf="@+id/tvValuePrize" app:layout_constraintTop_toTopOf="0"/>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</TableRow>

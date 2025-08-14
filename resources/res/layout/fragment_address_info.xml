@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:id="@+id/mainLayout" android:layout_width="match_parent" android:layout_height="match_parent">
+    <ImageView android:id="@+id/ivBanner" android:layout_width="match_parent" android:layout_height="200dp" android:src="@drawable/ic_confirm_address_img_phone" android:scaleType="centerCrop" app:layout_constraintTop_toTopOf="0"/>
+    <LinearLayout android:orientation="vertical" android:id="@+id/contentLayout" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintLeft_toLeftOf="0" app:layout_constraintRight_toRightOf="0" app:layout_constraintTop_toBottomOf="@+id/ivBanner">
+        <TextView android:layout_gravity="center_horizontal" android:id="@+id/tvTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Address Information"/>
+        <TextView android:id="@+id/tvTopText" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <com.google.android.material.card.MaterialCardView android:theme="@style/Theme.MaterialComponents.DayNight" android:id="@+id/countryPickerLayout" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <com.pokerstars.casinog.views.MfCountryPickerView android:id="@+id/cpvCountryPickerView" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        </com.google.android.material.card.MaterialCardView>
+        <TextView android:id="@+id/tvBottomText" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    </LinearLayout>
+    <Button android:layout_gravity="center" android:id="@+id/btnOk" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="0"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

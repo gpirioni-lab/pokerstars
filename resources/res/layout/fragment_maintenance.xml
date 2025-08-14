@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:layout_gravity="center" android:id="@+id/underMaintenanceLayer" android:background="#e0000000" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent">
+    <RelativeLayout android:gravity="center" android:id="@+id/maintenance_group" android:layout_width="match_parent" android:layout_height="match_parent">
+        <androidx.appcompat.widget.AppCompatImageView android:id="@+id/maintenance_image" android:layout_width="100dp" android:layout_height="wrap_content" android:scaleType="fitCenter" android:layout_centerInParent="true" app:srcCompat="@drawable/ic_maintenance"/>
+        <TextView android:textAppearance="?android:attr/textAppearanceMedium" android:textColor="@android:color/white" android:id="@+id/maintenance_msg" android:paddingLeft="20dp" android:paddingTop="10dp" android:paddingRight="20dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@+id/maintenance_image" android:layout_centerHorizontal="true" android:textAlignment="center"/>
+    </RelativeLayout>
+</FrameLayout>

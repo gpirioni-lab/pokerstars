@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:id="@+id/tooltip_content_view" android:fitsSystemWindows="false" android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@+id/content_holder" android:background="#fff" android:layout_width="300dp" android:layout_height="350dp">
+        <ImageView android:id="@+id/popup_image" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="0dp" android:layout_weight="1"/>
+        <ScrollView android:scrollbarAlwaysDrawVerticalTrack="true" android:scrollbars="vertical" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="20" android:scrollbarFadeDuration="0" android:fadeScrollbars="false">
+            <androidx.constraintlayout.widget.ConstraintLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <Button android:id="@+id/popup_close_button" android:background="@drawable/ic_close_button" android:layout_width="18dp" android:layout_height="18dp" android:layout_margin="12dp" android:layout_weight="1" app:layout_constraintEnd_toEndOf="0" app:layout_constraintTop_toTopOf="0"/>
+                <TextView android:gravity="start" android:id="@+id/popup_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Promotions &amp; Rewards" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0"/>
+                <TextView android:gravity="start" android:id="@+id/popup_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Check out your latest promotions and rewards here" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toBottomOf="@+id/popup_title"/>
+                <TextView android:gravity="center_horizontal" android:id="@+id/popup_footer" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0"/>
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </ScrollView>
+    </LinearLayout>
+</RelativeLayout>

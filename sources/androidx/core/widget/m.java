@@ -1,0 +1,27 @@
+package androidx.core.widget;
+
+import android.widget.ListView;
+import androidx.annotation.NonNull;
+import androidx.annotation.RequiresApi;
+
+public final class m {
+
+    @RequiresApi
+    static class a {
+        static boolean a(ListView listView, int i10) {
+            return listView.canScrollList(i10);
+        }
+
+        static void b(ListView listView, int i10) {
+            listView.scrollListBy(i10);
+        }
+    }
+
+    public static boolean a(@NonNull ListView listView, int i10) {
+        return a.a(listView, i10);
+    }
+
+    public static void b(@NonNull ListView listView, int i10) {
+        a.b(listView, i10);
+    }
+}

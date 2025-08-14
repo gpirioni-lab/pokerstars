@@ -1,0 +1,2239 @@
+{
+  "settings": [
+    {
+      "uuid": "widget-section-header",
+      "style": "account-default-header-style",
+      "items": [
+        {
+          "uuid": "widget-cell-switch",
+          "title": "{i18n.TXTCLI_Sound}",
+          "style": "settings-switch-wgt-style",
+          "action": {
+            "uuid": "prefs-action-toggle",
+            "d": "mfprefs_sounds_on"
+          },
+          "icon": {
+            "uri": "&ic_pkr_global_sound"
+          }
+        },
+        {
+          "uuid": "widget-cell-switch",
+          "visibility": "{static.isPROD!}",
+          "title": "GeoComply Emulator",
+          "style": "settings-switch-wgt-style",
+          "action": {
+            "uuid": "prefs-action-toggle",
+            "d": "mfprefs_geo_comply_emulator"
+          },
+          "icon": {
+            "uri": "&ic_pkr_settings"
+          }
+        },
+        {
+          "uuid": "widget-cell-divider-line",
+          "style": "visible-line-divider-widget-style"
+        },
+        {
+          "visibility": "{static.license:IT|ES|PT|USNJ|USPA|USMI|CAON|IN!}",
+          "uuid": "widget-cell-push",
+          "title": "{i18n.TXTMOB_Auto_Convert_Currencies}",
+          "style": "menu-secondary-cell-style",
+          "action": {
+            "uuid": "action-sn-show",
+            "d": "sn.change.mcp"
+          },
+          "icon": {
+            "uri": "&ic_pkr_auto_convert_currencies"
+          }
+        },
+        {
+          "visibility": "{static.license:IT|ES|PT|USNJ|USPA|USMI!}",
+          "uuid": "widget-cell-divider-line",
+          "style": "account-indent-line-divider-widget-style"
+        },
+        {
+          "visibility": "{static.withPoker}",
+          "uuid": "widget-cell-push",
+          "title": "{i18n.TXTCLI_Poker}",
+          "style": "menu-secondary-cell-style",
+          "action": {
+            "uuid": "action-sn-show",
+            "d": "sn.settings-poker"
+          },
+          "icon": {
+            "uri": "&ic_pkr_poker"
+          }
+        },
+        {
+          "visibility": "{static.withPoker}",
+          "uuid": "widget-cell-divider-line",
+          "style": "account-indent-line-divider-widget-style"
+        },
+        {
+          "visibility": "{player.sportsVisible}",
+          "uuid": "widget-cell-push",
+          "title": "{i18n.TXTCLI_Sports}",
+          "style": "menu-secondary-cell-style",
+          "action": {
+            "uuid": "action-sn-show",
+            "d": "sn.odds"
+          },
+          "icon": {
+            "uri": "&ic_pkr_sports"
+          }
+        },
+        {
+          "visibility": "{player.sportsVisible}",
+          "uuid": "widget-cell-divider-line",
+          "style": "account-indent-line-divider-widget-style"
+        },
+        {
+          "visibility": "{static.withPoker}",
+          "uuid": "widget-cell-push",
+          "title": "{i18n.TXTCLI_Privacy}",
+          "style": "menu-secondary-cell-style",
+          "action": {
+            "uuid": "action-sn-show",
+            "d": "sn.settings-privacy"
+          },
+          "icon": {
+            "uri": "&ic_pkr_privacy"
+          }
+        },
+        {
+          "visibility": "{static.withPoker}",
+          "uuid": "widget-cell-divider-line",
+          "style": "account-indent-line-divider-widget-style"
+        },
+        {
+          "visibility": [
+            "{static.withPoker!}",
+            "{app.withOneTrust}"
+          ],
+          "uuid": "widget-cell-push",
+          "title": "{i18n.TXTCLI_Privacy}",
+          "style": "menu-secondary-cell-style",
+          "action": {
+            "uuid": "action-sn-show",
+            "d": "sn.settings-privacy"
+          },
+          "icon": {
+            "uri": "&ic_pkr_privacy"
+          }
+        },
+        {
+          "visibility": [
+            "{static.withPoker!}",
+            "{app.withOneTrust}"
+          ],
+          "uuid": "widget-cell-divider-line",
+          "style": "account-indent-line-divider-widget-style"
+        },
+        {
+          "uuid": "widget-cell-push",
+          "visibility": "{static.license:USNJ!}",
+          "title": "{i18n.TXTCLI_Communication_Preferences}",
+          "style": "menu-secondary-cell-style",
+          "action": {
+            "uuid": "action-sn-show",
+            "d": "sn.change.coms.prefs"
+          },
+          "icon": {
+            "uri": "&ic_pkr_communication_preferences"
+          }
+        },
+        {
+          "uuid": "widget-cell-divider-line",
+          "style": "account-indent-line-divider-widget-style"
+        },
+        {
+          "uuid": "widget-cell-push",
+          "title": "{i18n.TXTCLI_Email___Live_Support_Language}",
+          "style": "menu-secondary-cell-style",
+          "action": {
+            "uuid": "action-sn-show",
+            "d": "sn.change.language"
+          },
+          "icon": {
+            "uri": "&ic_pkr_support_language"
+          }
+        },
+        {
+          "uuid": "widget-cell-divider-line",
+          "style": "account-indent-line-divider-widget-style"
+        },
+        {
+          "uuid": "widget-cell-push",
+          "title": "{i18n.TXTCLI_Information}",
+          "style": "menu-secondary-cell-style",
+          "action": {
+            "uuid": "action-sn-show",
+            "d": "sn.settings-app-information"
+          },
+          "icon": {
+            "uri": "&ic_pkr_information"
+          }
+        },
+        {
+          "uuid": "widget-cell-divider-line",
+          "style": "account-indent-line-divider-widget-style"
+        }
+      ]
+    }
+  ],
+  "mainBurger": [
+    {
+      "uuid": "widget-section-header",
+      "style": "burger-no-header-style",
+      "auto_divider_start": 1,
+      "items": [
+        {
+          "uuid": "widget-image",
+          "style": "burger-web-title-casino-widget-style",
+          "hasVersion": true
+        },
+        {
+          "visibility": [
+            "{spec.mid}",
+            "{dyn.count:featured_games}"
+          ],
+          "uuid": "widget-cell-push",
+          "title": "{l10n.featured_games}",
+          "style": "burger-detail-cell-style",
+          "action": {
+            "uuid": "action-lobby-show_all",
+            "d": "featured_games",
+            "lobby": {
+              "_KEY_": "{cfg.lobbyBar}",
+              "true": "casino-lobby-bar",
+              "*": "casino"
+            }
+          },
+          "icon": {
+            "uri": "&ic_bm_featured_games"
+          }
+        },
+        {
+          "visibility": "{dyn.count:live_dealer}",
+          "uuid": "widget-cell-push",
+          "title": "{i18n.TXTCLI_Live_Casino}",
+          "style": "burger-detail-cell-style",
+          "action": {
+            "uuid": "action-lobby-show_all",
+            "d": "live_dealer",
+            "lobby": {
+              "_KEY_": "{cfg.lobbyBar}",
+              "true": "casino-lobby-bar",
+              "*": "casino"
+            }
+          },
+          "icon": {
+            "uri": "&ic_bm_live_casino"
+          }
+        },
+        {
+          "visibility": "{dyn.count:slots}",
+          "uuid": "widget-cell-push",
+          "title": "{l10n.slots}",
+          "style": "burger-detail-cell-style",
+          "action": {
+            "uuid": "action-lobby-show_all",
+            "d": "slots",
+            "lobby": {
+              "_KEY_": "{cfg.lobbyBar}",
+              "true": "casino-lobby-bar",
+              "*": "casino"
+            }
+          },
+          "icon": {
+            "uri": "&ic_bm_casino_slots"
+          }
+        },
+        {
+          "visibility": [
+            "{spec.mid}",
+            "{dyn.count:new_slots}"
+          ],
+          "uuid": "widget-cell-push",
+          "title": "{l10n.new_slots}",
+          "style": "burger-detail-cell-style",
+          "action": {
+            "uuid": "action-lobby-show_all",
+            "d": "new_slots",
+            "lobby": {
+              "_KEY_": "{cfg.lobbyBar}",
+              "true": "casino-lobby-bar",
+              "*": "casino"
+            }
+          },
+          "icon": {
+            "uri": "&ic_bm_casino_new_slots"
+          }
+        },
+        {
+          "visibility": [
+            "{spec.mid}",
+            "{dyn.count:table_games}"
+          ],
+          "uuid": "widget-cell-push",
+          "title": "{i18n.TXTMOB_Card_X_Table}",
+          "style": "burger-detail-cell-style",
+          "action": {
+            "uuid": "action-lobby-show_all",
+            "d": "table_games",
+            "lobby": {
+              "_KEY_": "{cfg.lobbyBar}",
+              "true": "casino-lobby-bar",
+              "*": "casino"
+            }
+          },
+          "icon": {
+            "uri": "&ic_bm_card_table"
+          }
+        },
+        {
+          "visibility": [
+            "{spec.mid}",
+            "{dyn.count:instawin}"
+          ],
+          "uuid": "widget-cell-push",
+          "title": "{i18n.TXTWCL_Instant_Win}",
+          "style": "burger-detail-cell-style",
+          "action": {
+            "uuid": "action-lobby-show_all",
+            "d": "instawin",
+            "lobby": {
+              "_KEY_": "{cfg.lobbyBar}",
+              "true": "casino-lobby-bar",
+              "*": "casino"
+            }
+          },
+          "icon": {
+            "uri": "&ic_bm_scratch"
+          }
+        }
+      ]
+    }
+  ],
+  "account": [
+    {
+      "visibility": "{static.license:USNJ|USPA}",
+      "uuid": "widget-section-header",
+      "style": "account-big-header-style",
+      "items": [
+        {
+          "uuid": "widget-cell-push-timer",
+          "title": "{player.lastLoginAndSessionTime}",
+          "style": "timer-style"
+        }
+      ]
+    },
+    {
+      "uuid": "widget-section-header",
+      "style": "account-big-header-style",
+      "items": [
+        {
+          "visibility": "{player.isLoggedIn}",
+          "uuid": "widget-account-balances-cell-top",
+          "title": "{player.starsId}",
+          "style": "account-balances-top-cell-style",
+          "topCell": false,
+          "hasBack": false,
+          "extras": {
+            "info": {
+              "data": [
+                {
+                  "title": "{0}",
+                  "style": "pkr-gray-title-left-push-widget-style",
+                  "args": [
+                    {
+                      "value": "player.starsId",
+                      "style": "account-top-cell-username-title-style"
+                    }
+                  ]
+                },
+                {
+                  "title": "{0}",
+                  "style": "pkr-gray-title-left-push-widget-style",
+                  "args": [
+                    {
+                      "value": "player.currentBalanceFormattedStr",
+                      "style": "auxburger-balance-lbl-style"
+                    }
+                  ]
+                },
+                {
+                  "title": "{i18n.TXTMOB_Balances}",
+                  "style": "pkr-account-card-widget-balance-style",
+                  "action": {
+                    "uuid": "action-sn-show",
+                    "d": "sn.balances"
+                  }
+                }
+              ]
+            },
+            "buttons": {
+              "visibility": "{app.tablet_device}",
+              "data": [
+                {
+                  "visibility": "{player.isPlayMoneyMode!}",
+                  "type": "button",
+                  "title": "{i18n.TXTCLI_Deposit}",
+                  "style": "account-deposit-extra-item-style",
+                  "action": {
+                    "uuid": "action-sn-show",
+                    "d": "sn.deposit"
+                  }
+                },
+                {
+                  "visibility": "{player.isPlayMoneyMode!}",
+                  "type": "button",
+                  "title": "{l10n.cashout}",
+                  "style": "account-withdraw-extra-item-style",
+                  "action": {
+                    "uuid": "action-sn-show",
+                    "d": "sn.cashout"
+                  }
+                },
+                {
+                  "visibility": "{player.isAMLVerifyAccountCTAVisible}",
+                  "type": "button",
+                  "title": "{i18n.TXTCLI_Verify_My_Account}",
+                  "style": "account-withdraw-extra-item-style",
+                  "action": {
+                    "uuid": "action-sn-show",
+                    "d": "sn.verify-account"
+                  }
+                },
+                {
+                  "visibility": "{player.isVerifyAccountCTAVisible}",
+                  "type": "button",
+                  "title": "{i18n.TXTCLI_Verify_My_Account}",
+                  "style": "account-withdraw-extra-item-style",
+                  "action": {
+                    "uuid": "action-sn-show",
+                    "d": "sn.verify-account-idscan"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "visibility": "{app.phone_device}",
+          "uuid": "widget-cell-grid",
+          "style": "double-column-grid-cell-style",
+          "extras": {
+            "items": [
+              {
+                "type": "button",
+                "title": "{i18n.TXTCLI_Deposit}",
+                "style": "account-deposit-grid-item-style",
+                "action": {
+                  "uuid": "action-sn-show",
+                  "d": "sn.deposit",
+                  "mode": "adapt"
+                }
+              },
+              {
+                "type": "button",
+                "title": "{l10n.cashout}",
+                "style": "account-withdraw-grid-item-style",
+                "action": {
+                  "uuid": "action-sn-show",
+                  "d": "sn.cashout",
+                  "mode": "adapt"
+                }
+              },
+              {
+                "visibility": "{player.isAMLVerifyAccountCTAVisible}",
+                "type": "button",
+                "title": "{i18n.TXTCLI_Verify_My_Account}",
+                "style": "account-withdraw-grid-item-style",
+                "action": {
+                  "uuid": "action-sn-show",
+                  "d": "sn.verify-account"
+                }
+              },
+              {
+                "visibility": "{player.isVerifyAccountCTAVisible}",
+                "type": "button",
+                "title": "{i18n.TXTCLI_Verify_My_Account}",
+                "style": "account-withdraw-grid-item-style",
+                "action": {
+                  "uuid": "action-sn-show",
+                  "d": "sn.verify-account-idscan"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "visibility": [
+            "{app.tablet_device}",
+            "{player.isLoggedIn!}"
+          ],
+          "uuid": "widget-cell-grid",
+          "style": "double-column-grid-cell-style",
+          "extras": {
+            "items": [
+              {
+                "type": "button",
+                "title": "{i18n.TXTCLI_Deposit}",
+                "style": "account-deposit-grid-item-style",
+                "action": {
+                  "uuid": "action-sn-show",
+                  "d": "sn.deposit",
+                  "autoCloseParent": "{app.tablet_device}",
+                  "mode": "adapt"
+                }
+              },
+              {
+                "type": "button",
+                "title": "{l10n.cashout}",
+                "style": "account-withdraw-grid-item-style",
+                "action": {
+                  "uuid": "action-sn-show",
+                  "d": "sn.cashout",
+                  "autoCloseParent": "{app.tablet_device}",
+                  "mode": "adapt"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "uuid": "widget-cell-divider-line",
+          "style": "visible-line-divider-widget-style"
+        },
+        {
+          "uuid": "widget-cell-push",
+          "title": "{i18n.TXTCLI_Responsible_Gaming}",
+          "style": {
+            "_KEY_": "{app.shortlicense}",
+            "usnj": "account-cell-style-no-tint",
+            "uspa": "account-cell-style-no-tint",
+            "usmi": "account-cell-style-no-tint",
+            "*": "account-cell-style"
+          },
+          "icon": {
+            "uri": {
+              "_KEY_": "{app.shortlicense}",
+              "usnj": "&nj_rg_logo_selector",
+              "uspa": "&uspa_rg_badge",
+              "usmi": "&nj_rg_logo_selector",
+              "*": "&ic_pkr_responsible_gaming_{player.ageConsent}"
+            }
+          },
+          "action": {
+            "uuid": "action-sn-show",
+            "d": "sn.responsiblegaming"
+          }
+        },
+        {
+          "uuid": "widget-cell-divider-line",
+          "style": "visible-line-divider-widget-style"
+        },
+        {
+          "uuid": "widget-cell-push",
+          "style": "account-cell-style",
+          "title": "{i18n.TXTCLI_Cashier}",
+          "action": {
+            "uuid": "action-sn-show",
+            "d": "sn.cashier",
+            "autoCloseParent": "{app.tablet_device}"
+          },
+          "icon": {
+            "uri": "&ic_pkr_cashier"
+          }
+        },
+        {
+          "uuid": "widget-cell-divider-line",
+          "style": "account-primary-indent-line-divider-widget-style"
+        },
+        {
+          "visibility": "{player.isLoggedIn}",
+          "uuid": "widget-cell-push",
+          "style": "account-cell-style",
+          "title": "{i18n.TXTCLI_History}",
+          "action": {
+            "uuid": "action-sn-show",
+            "d": "sn.menu-history"
+          },
+          "icon": {
+            "uri": "&ic_pkr_history"
+          }
+        },
+        {
+          "visibility": "{player.isLoggedIn}",
+          "uuid": "widget-cell-divider-line",
+          "style": "account-primary-indent-line-divider-widget-style"
+        },
+        {
+          "visibility": [
+            "{player.isMyStarsVisible}",
+            "{app.phone_device}",
+            "{app.withUSDynamicTabbar}"
+          ],
+          "uuid": "widget-cell-push",
+          "style": "account-cell-style",
+          "title": "{i18n.TXTCLI_My_Stars}",
+          "action": {
+            "uuid": "action-sn-show",
+            "d": "sn.mystars"
+          },
+          "icon": {
+            "uri": "&ic_pkr_my_stars"
+          }
+        },
+        {
+          "visibility": [
+            "{player.isMyStarsVisible}",
+            "{app.phone_device}",
+            "{app.withUSDynamicTabbar}"
+          ],
+          "uuid": "widget-cell-divider-line",
+          "style": "account-primary-indent-line-divider-widget-style"
+        },
+        {
+          "uuid": "widget-cell-push",
+          "style": "account-cell-style",
+          "title": "{i18n.TXTMOB_Responsible_Gaming_Settings}",
+          "action": {
+            "uuid": "action-sn-show",
+            "d": "sn.menu-responsible-gaming"
+          },
+          "icon": {
+            "uri": "&ic_pkr_responsible_gaming"
+          }
+        },
+        {
+          "uuid": "widget-cell-divider-line",
+          "style": "visible-line-divider-widget-style"
+        },
+        {
+          "visibility": "{player.isLoggedIn}",
+          "uuid": "widget-cell-push",
+          "style": "account-cell-style-no-tint",
+          "title": "{i18n.TXTWCL_Personal_Details}",
+          "action": {
+            "uuid": "action-sn-show",
+            "d": "sn.menu-personal-details"
+          },
+          "icon": {
+            "uri": {
+              "_KEY_": "{player.AMLNudgeStatus}",
+              "hidden": "&ic_pkr_personal_details",
+              "vtr": "&ic_pkr_personal_details_tr",
+              "vs": "&ic_pkr_personal_details_suspended"
+            }
+          }
+        },
+        {
+          "visibility": "{player.isLoggedIn}",
+          "uuid": "widget-cell-divider-line",
+          "style": "account-primary-indent-line-divider-widget-style"
+        },
+        {
+          "visibility": "{player.isLoggedIn}",
+          "uuid": "widget-cell-push",
+          "style": "account-cell-style",
+          "title": "{i18n.TXTMOB_Login_X_Security}",
+          "action": {
+            "uuid": "action-sn-show",
+            "d": "sn.menu-login-security"
+          },
+          "icon": {
+            "uri": "&ic_pkr_login_security"
+          }
+        },
+        {
+          "visibility": "{player.isLoggedIn}",
+          "uuid": "widget-cell-divider-line",
+          "style": "visible-line-divider-widget-style"
+        },
+        {
+          "uuid": "widget-cell-push",
+          "style": "account-cell-style",
+          "title": "{i18n.TXTCLI_Settings}",
+          "action": {
+            "uuid": "action-sn-show",
+            "d": "sn.settings"
+          },
+          "icon": {
+            "uri": "&ic_pkr_settings"
+          }
+        },
+        {
+          "uuid": "widget-cell-divider-line",
+          "style": "account-primary-indent-line-divider-widget-style"
+        },
+        {
+          "uuid": "widget-cell-push",
+          "style": "account-cell-style",
+          "title": "{i18n.TXTCLI_Help}",
+          "action": {
+            "uuid": "action-sn-show",
+            "d": "sn.menu-help"
+          },
+          "icon": {
+            "uri": "&ic_pkr_help"
+          }
+        },
+        {
+          "visibility": [
+            "{app.isFromPlayStore}"
+          ],
+          "uuid": "widget-cell-divider-line",
+          "style": "account-primary-indent-line-divider-widget-style"
+        },
+        {
+          "visibility": [
+            "{app.isFromPlayStore}"
+          ],
+          "uuid": "widget-cell-push",
+          "style": "account-cell-style",
+          "title": "{i18n.TXTMOB_Recommend_the_app}",
+          "action": {
+            "uuid": "action-sn-show",
+            "d": "sn.share-app"
+          },
+          "icon": {
+            "uri": "&ic_share_app"
+          }
+        },
+        {
+          "visibility": "{player.isLoggedIn}",
+          "uuid": "widget-cell-divider-line",
+          "style": "visible-line-divider-widget-style"
+        },
+        {
+          "visibility": "{player.isEnvSwitchSupported}",
+          "uuid": "widget-cell-divider-line",
+          "style": "account-indent-line-divider-widget-style"
+        },
+        {
+          "visibility": "{player.isEnvSwitchSupported}",
+          "uuid": "widget-cell-push",
+          "style": "account-cell-style",
+          "title": "Setup",
+          "action": {
+            "uuid": "action-sn-show",
+            "d": "sn.env-switch"
+          },
+          "icon": {
+            "uri": "&ic_pkr_settings"
+          }
+        },
+        {
+          "visibility": "{player.isEnvSwitchSupported}",
+          "uuid": "widget-cell-divider-line",
+          "style": "account-indent-line-divider-widget-style"
+        },
+        {
+          "visibility": "{player.isEnvSwitchSupported}",
+          "uuid": "widget-cell-push",
+          "style": "account-cell-style",
+          "title": "Test Crash Reporting",
+          "action": {
+            "uuid": "action-sn-show",
+            "d": "sn.test-crash-reporting"
+          },
+          "icon": {
+            "uri": "&ic_pkr_settings"
+          }
+        },
+        {
+          "visibility": "{player.isEnvSwitchSupported}",
+          "uuid": "widget-cell-divider-line",
+          "style": "account-indent-line-divider-widget-style"
+        },
+        {
+          "visibility": "{player.isEnvSwitchSupported}",
+          "uuid": "widget-cell-push",
+          "style": "account-cell-style",
+          "title": "Business Events",
+          "action": {
+            "uuid": "action-sn-show",
+            "d": "sn.settings-business-events"
+          },
+          "icon": {
+            "uri": "&ic_pkr_settings"
+          }
+        },
+        {
+          "visibility": "{player.isEnvSwitchSupported}",
+          "uuid": "widget-cell-divider-line",
+          "style": "account-indent-line-divider-widget-style"
+        },
+        {
+          "visibility": "{player.isEnvSwitchSupported}",
+          "uuid": "widget-cell-switch",
+          "title": "Beta features",
+          "style": "settings-switch-wgt-style",
+          "action": {
+            "uuid": "prefs-action-toggle",
+            "d": "mfprefs_beta_features"
+          },
+          "icon": {
+            "uri": "&ic_pkr_settings"
+          }
+        },
+        {
+          "visibility": [
+            "{player.isEnvSwitchSupported}",
+            "{player.casinoVisible}"
+          ],
+          "uuid": "widget-cell-divider-line",
+          "style": "account-indent-line-divider-widget-style"
+        },
+        {
+          "visibility": [
+            "{player.isEnvSwitchSupported}",
+            "{player.casinoVisible}"
+          ],
+          "uuid": "widget-cell-push",
+          "style": "account-cell-style",
+          "title": "Casino Auto Testing",
+          "action": {
+            "uuid": "action-sn-show",
+            "d": "sn.games-automation"
+          },
+          "icon": {
+            "uri": "&ic_pkr_settings"
+          }
+        },
+        {
+          "visibility": "{player.isLoggedIn}",
+          "uuid": "widget-cell-divider-line",
+          "style": "account-primary-indent-line-divider-widget-style"
+        },
+        {
+          "visibility": "{player.isLoggedIn}",
+          "uuid": "widget-cell-push",
+          "style": "account-cell-style",
+          "title": "{i18n.TXTCLI_Logout}",
+          "action": {
+            "uuid": "action-logout"
+          },
+          "icon": {
+            "uri": "&ic_pkr_logout"
+          }
+        },
+        {
+          "visibility": "{player.isLoggedIn}",
+          "uuid": "widget-cell-divider-line",
+          "style": "visible-line-divider-widget-style"
+        },
+        {
+          "visibility": "{static.license:USPA}",
+          "uuid": "widget-cell-partner",
+          "style": "burger-partner-logo-wgt-style",
+          "title": "{i18n.TXTMOB_In_partnership_with}",
+          "icon": {
+            "uri": "&logo_mountairy_dark"
+          }
+        },
+        {
+          "visibility": "{static.license:USMI}",
+          "uuid": "widget-cell-partner",
+          "style": "burger-partner-logo-wgt-style",
+          "title": "{i18n.TXTMOB_In_partnership_with}",
+          "icon": {
+            "uri": "&logo_odawa_dark"
+          }
+        }
+      ]
+    }
+  ],
+  "menu-help": [
+    {
+      "uuid": "widget-section-header",
+      "style": "account-header-no-title-style",
+      "items": [
+        {
+          "uuid": "widget-cell-push",
+          "title": "{i18n.TXTCLI_Help_Center}",
+          "style": "menu-secondary-cell-style",
+          "action": {
+            "uuid": "action-sn-show",
+            "d": {
+              "_KEY_": "{dyn.hsp:StarsWebHelp}",
+              "0": "sn.faq",
+              "*": "sn.help-center"
+            }
+          },
+          "icon": {
+            "uri": "&ic_pkr_help"
+          }
+        },
+        {
+          "uuid": "widget-cell-divider-line",
+          "style": "account-indent-line-divider-widget-style"
+        },
+        {
+          "visibility": "{static.license:CH}",
+          "uuid": "widget-cell-push",
+          "title": "{i18n.TXTCLI_Contact_Support}",
+          "style": "menu-secondary-cell-style",
+          "action": {
+            "uuid": "action-sn-show",
+            "d": "sn.contact.support"
+          },
+          "icon": {
+            "uri": "&ic_pkr_contact_support"
+          }
+        },
+        {
+          "visibility": "{static.license:IN|CH|USPA|USNJ|USMI}",
+          "uuid": "widget-cell-divider-line",
+          "style": "account-indent-line-divider-widget-style"
+        },
+        {
+          "visibility": [
+            "{player.isLoggedIn}",
+            "{cfg.withCloseAccount}"
+          ],
+          "uuid": "widget-cell-push",
+          "title": "{i18n.TXTMOB_Close_Account}",
+          "style": "menu-secondary-cell-style",
+          "action": {
+            "uuid": "action-sn-show",
+            "d": "sn.close_account"
+          },
+          "icon": {
+            "uri": "&ic_pkr_close_account"
+          }
+        },
+        {
+          "visibility": [
+            "{player.isLoggedIn}",
+            "{cfg.withCloseAccount}"
+          ],
+          "uuid": "widget-cell-divider-line",
+          "style": "account-indent-line-divider-widget-style"
+        },
+        {
+          "visibility": [
+            "{player.isLoggedIn}",
+            "{cfg.withCloseAccount!}",
+            "{static.license:USNJ}"
+          ],
+          "uuid": "widget-cell-push",
+          "title": "{i18n.TXTMOB_Close_Account}",
+          "style": "menu-secondary-cell-style",
+          "action": {
+            "uuid": "action-sn-show",
+            "d": "sn.contact.support",
+            "toast": "{i18n.TXTMOB_If_you_would_like_to_close_you_ELL}"
+          },
+          "icon": {
+            "uri": "&ic_pkr_close_account"
+          }
+        },
+        {
+          "visibility": [
+            "{player.isLoggedIn}",
+            "{cfg.withCloseAccount!}",
+            "{static.license:USNJ}"
+          ],
+          "uuid": "widget-cell-divider-line",
+          "style": "account-indent-line-divider-widget-style"
+        },
+        {
+          "visibility": "{dyn.hsp:submit-documents}",
+          "uuid": "widget-cell-push",
+          "title": "{i18n.TXTCLI_Submit_Documents}",
+          "style": "menu-secondary-cell-style",
+          "action": {
+            "uuid": "action-sn-show",
+            "d": "sn.contact.support"
+          },
+          "icon": {
+            "uri": "&ic_pkr_submit_documents"
+          }
+        },
+        {
+          "visibility": "{dyn.hsp:submit-documents}",
+          "uuid": "widget-cell-divider-line",
+          "style": "account-indent-line-divider-widget-style"
+        },
+        {
+          "uuid": "widget-cell-push",
+          "title": "{i18n.TXTCLI_Send_Log_Files_to_Support}",
+          "style": "menu-secondary-cell-style",
+          "action": {
+            "uuid": "action-sn-show",
+            "d": "sn.sendlogs"
+          },
+          "icon": {
+            "uri": "&ic_pkr_logfile"
+          }
+        },
+        {
+          "uuid": "widget-cell-divider-line",
+          "style": "account-indent-line-divider-widget-style"
+        }
+      ]
+    }
+  ],
+  "menu-history": [
+    {
+      "uuid": "widget-section-header",
+      "style": "account-header-no-title-style",
+      "items": [
+        {
+          "visibility": "{static.withPoker}",
+          "uuid": "widget-cell-push",
+          "style": "menu-secondary-cell-style",
+          "title": "{i18n.TXTCLI_Hand_History}",
+          "action": {
+            "uuid": "action-sn-show",
+            "d": "sn.hand-playing-history"
+          },
+          "icon": {
+            "uri": "&ic_pkr_hand"
+          }
+        },
+        {
+          "visibility": "{static.withPoker}",
+          "uuid": "widget-cell-divider-line",
+          "style": "account-indent-line-divider-widget-style"
+        },
+        {
+          "visibility": "{static.withPoker}",
+          "uuid": "widget-cell-push",
+          "style": "menu-secondary-cell-style",
+          "title": "{i18n.TXTCLI_Tournament_History}",
+          "action": {
+            "uuid": "action-sn-show",
+            "d": "sn.tourn-playing-history"
+          },
+          "icon": {
+            "uri": "&ic_pkr_tournament"
+          }
+        },
+        {
+          "visibility": "{static.withPoker}",
+          "uuid": "widget-cell-divider-line",
+          "style": "account-indent-line-divider-widget-style"
+        },
+        {
+          "uuid": "widget-cell-push",
+          "style": "menu-secondary-cell-style",
+          "title": "{i18n.TXTCLI_Playing_History}",
+          "action": {
+            "uuid": "action-sn-show",
+            "d": "sn.playing.history"
+          },
+          "icon": {
+            "uri": "&ic_pkr_history"
+          }
+        },
+        {
+          "uuid": "widget-cell-divider-line",
+          "style": "account-indent-line-divider-widget-style"
+        },
+        {
+          "visibility": "{player.casinoVisible}",
+          "uuid": "widget-cell-push",
+          "style": "menu-secondary-cell-style",
+          "title": "{i18n.TXTCLI_Casino_Game_History}",
+          "action": {
+            "uuid": "action-sn-show",
+            "d": "sn.casino.history"
+          },
+          "icon": {
+            "uri": "&ic_pkr_casino"
+          }
+        },
+        {
+          "visibility": "{player.casinoVisible}",
+          "uuid": "widget-cell-divider-line",
+          "style": "account-indent-line-divider-widget-style"
+        },
+        {
+          "visibility": "{player.sportsVisible}",
+          "uuid": "widget-cell-push",
+          "style": "menu-secondary-cell-style",
+          "title": "{i18n.TXTCLI_Betting_History}",
+          "action": {
+            "uuid": "sb-action-bet-slip",
+            "d": {
+              "_KEY_": "{player.isIspActive}",
+              "0": "BetHistory",
+              "*": "sportsisp/my-bets/"
+            }
+          },
+          "icon": {
+            "uri": "&ic_pkr_sports"
+          }
+        },
+        {
+          "visibility": "{player.sportsVisible}",
+          "uuid": "widget-cell-divider-line",
+          "style": "account-indent-line-divider-widget-style"
+        },
+        {
+          "visibility": "{player.exchangeSettingsVisible}",
+          "uuid": "widget-cell-push",
+          "style": "menu-secondary-cell-style",
+          "title": "{i18n.TXTMOB_My_Exchange_Bets}",
+          "action": {
+            "uuid": "exchange-action-bets",
+            "d": "exchange/customer/account/mybets/unmatched/1"
+          },
+          "icon": {
+            "uri": "&ic_pkr_exchange_bets"
+          }
+        },
+        {
+          "visibility": "{player.exchangeSettingsVisible}",
+          "uuid": "widget-cell-divider-line",
+          "style": "account-indent-line-divider-widget-style"
+        },
+        {
+          "visibility": "{player.accountHistoryStatementVisible}",
+          "uuid": "widget-cell-push",
+          "style": "menu-secondary-cell-style",
+          "title": "{i18n.TXTCLI_Account_History_Statement}",
+          "action": {
+            "uuid": "action-sn-show",
+            "d": "sn.account.history.statement"
+          },
+          "icon": {
+            "uri": "&ic_pkr_transaction"
+          }
+        },
+        {
+          "visibility": "{player.accountHistoryStatementVisible}",
+          "uuid": "widget-cell-divider-line",
+          "style": "account-indent-line-divider-widget-style"
+        },
+        {
+          "visibility": "{_.history_audit}",
+          "uuid": "widget-cell-push",
+          "style": "menu-secondary-cell-style",
+          "title": "{_.title_history_audit}",
+          "action": {
+            "uuid": "action-sn-show",
+            "d": "{_.sn_history_audit}"
+          },
+          "icon": {
+            "uri": "&ic_pkr_responsible_gaming_history_audit"
+          }
+        },
+        {
+          "visibility": "{_.history_audit}",
+          "uuid": "widget-cell-divider-line",
+          "style": "account-indent-line-divider-widget-style"
+        },
+        {
+          "visibility": "{static.license:USPA|USNJ|USMI}",
+          "uuid": "widget-cell-push",
+          "style": "menu-secondary-cell-style",
+          "title": "{i18n.TXTCLI_My_Tax_Events}",
+          "action": {
+            "uuid": "action-sn-show",
+            "d": "sn.tax-events"
+          },
+          "icon": {
+            "uri": "&ic_pkr_my_tax_events"
+          }
+        },
+        {
+          "visibility": "{static.license:USPA|USNJ|USMI}",
+          "uuid": "widget-cell-divider-line",
+          "style": "account-indent-line-divider-widget-style"
+        },
+        {
+          "visibility": "{static.license:IT}",
+          "uuid": "widget-cell-push",
+          "style": "menu-secondary-cell-style",
+          "title": "{i18n.TXTCLI_AAMS_History}",
+          "action": {
+            "uuid": "action-sn-show",
+            "d": "sn.aams"
+          },
+          "icon": {
+            "uri": "&ic_pkr_aams"
+          }
+        },
+        {
+          "visibility": "{static.license:IT}",
+          "uuid": "widget-cell-divider-line",
+          "style": "account-indent-line-divider-widget-style"
+        },
+        {
+          "visibility": "{static.license:BG}",
+          "uuid": "widget-cell-push",
+          "title": "{i18n.TXTCLI_Login_History}",
+          "style": "menu-secondary-cell-style",
+          "action": {
+            "uuid": "action-sn-show",
+            "d": "sn.login-history"
+          },
+          "icon": {
+            "uri": "&ic_pkr_history"
+          }
+        },
+        {
+          "visibility": "{static.license:BG}",
+          "uuid": "widget-cell-divider-line",
+          "style": "account-indent-line-divider-widget-style"
+        },
+        {
+          "visibility": "{static.license:NL|CAON}",
+          "uuid": "widget-cell-push",
+          "title": "{i18n.TXTCLI_Transaction_History}",
+          "style": "menu-secondary-cell-icon-padding-style",
+          "action": {
+            "uuid": "action-sn-show",
+            "d": "sn.transaction-history"
+          },
+          "icon": {
+            "uri": "&ic_pkr_transaction_history"
+          }
+        },
+        {
+          "visibility": "{static.license:NL}",
+          "uuid": "widget-cell-divider-line",
+          "style": "account-indent-line-divider-widget-style"
+        }
+      ]
+    }
+  ],
+  "menu-login-security": [
+    {
+      "uuid": "widget-section-header",
+      "style": "account-header-no-title-style",
+      "items": [
+        {
+          "visibility": "{player.isLoggedIn}",
+          "uuid": "widget-cell-push",
+          "title": "{i18n.TXTCLI_Change_Password}",
+          "style": "menu-secondary-cell-style",
+          "action": {
+            "uuid": "action-sn-show",
+            "d": "sn.change.pass"
+          },
+          "icon": {
+            "uri": "&ic_pkr_change_password"
+          }
+        },
+        {
+          "visibility": "{player.isLoggedIn}",
+          "uuid": "widget-cell-divider-line",
+          "style": "account-indent-line-divider-widget-style"
+        },
+        {
+          "visibility": [
+            "{player.isLoggedIn}",
+            "{dyn.hsp:hideStarsPinMenu!}",
+            "{player.pinStatus:EnabledTempPin!}"
+          ],
+          "uuid": "widget-cell-push",
+          "title": "{i18n.TXTCLI_PokerStars_PIN}",
+          "style": "menu-secondary-cell-style",
+          "action": {
+            "uuid": "action-sn-show",
+            "d": "sn.change.starspin"
+          },
+          "icon": {
+            "uri": "&ic_pkr_stars_pin"
+          }
+        },
+        {
+          "visibility": "{player.isLoggedIn}",
+          "uuid": "widget-cell-divider-line",
+          "style": "account-indent-line-divider-widget-style"
+        },
+        {
+          "visibility": [
+            "{player.isLoggedIn}",
+            "{dyn.hsp:hideRsaTokenMenu!}"
+          ],
+          "uuid": "widget-cell-push",
+          "title": "{i18n.TXTCLI_RSA_Security_Token}",
+          "style": "menu-secondary-cell-style",
+          "action": {
+            "uuid": "action-sn-show",
+            "d": "sn.rsa-security-token"
+          },
+          "icon": {
+            "uri": "&ic_pkr_rsa_security_token"
+          }
+        },
+        {
+          "visibility": "{player.isLoggedIn}",
+          "uuid": "widget-cell-divider-line",
+          "style": "account-indent-line-divider-widget-style"
+        },
+        {
+          "visibility": "{player.touchIdLoggedInCapable}",
+          "uuid": "widget-cell-switch",
+          "title": "{i18n.TXTMOB_Biometric_Login}",
+          "style": "menu-secondary-switch-cell-style",
+          "action": {
+            "uuid": "prefs-action-toggle",
+            "d": "mfprefs_touchid_on"
+          },
+          "icon": {
+            "uri": "&ic_pkr_touch_id"
+          }
+        },
+        {
+          "visibility": "{player.touchIdLoggedInCapable}",
+          "uuid": "widget-cell-divider-line",
+          "style": "account-indent-line-divider-widget-style"
+        },
+        {
+          "visibility": "{static.license:USNJ|USPA}",
+          "uuid": "widget-cell-push",
+          "title": "{i18n.TXTCLI_Login_Security_Settings}",
+          "style": "menu-secondary-cell-style",
+          "action": {
+            "uuid": "action-sn-show",
+            "d": "sn.login-security-settings"
+          },
+          "icon": {
+            "uri": "&ic_pkr_login_security_settings"
+          }
+        },
+        {
+          "visibility": "{static.license:USNJ|USPA|USMI}",
+          "uuid": "widget-cell-divider-line",
+          "style": "account-indent-line-divider-widget-style"
+        }
+      ]
+    }
+  ],
+  "gameBurger": [
+    {
+      "visibility": "{static.license:USMI!}",
+      "uuid": "widget-section-header",
+      "style": "account-no-header-style",
+      "items": [
+        {
+          "uuid": "widget-image",
+          "style": "burger-ingame-title-widget-style"
+        }
+      ]
+    },
+    {
+      "uuid": "widget-section-header",
+      "style": "account-no-header-style",
+      "items": [
+        {
+          "visibility": [
+            "{table.isTournGame}",
+            "{tourn.isRunning}"
+          ],
+          "uuid": "widget-cell-push",
+          "title": "{i18n.TXTCLI_In_Play}",
+          "style": "game-icon-detail-cell-style",
+          "action": {
+            "uuid": "action-sn-show",
+            "d": {
+              "_KEY_": "{app.tablet_device}",
+              "0": "sn.tournament.inplayhorizontal",
+              "*": "sn.tournament.inplayvertical"
+            },
+            "gai": {
+              "category": "burger-menu",
+              "action": "tap",
+              "label": "sn.tournament.inplay"
+            }
+          },
+          "icon": {
+            "uri": "&ic_pkr_play"
+          }
+        },
+        {
+          "visibility": {
+            "_KEY_": "{table.isPlayMoney}",
+            "1": "{dyn.withIAP}",
+            "*": true
+          },
+          "uuid": "widget-cell-push",
+          "title": {
+            "_KEY_": "{table.isPlayMoney}",
+            "0": "{i18n.TXTCLI_Deposit}",
+            "*": "{i18n.TXTCLI_Buy_Chips}"
+          },
+          "icon": {
+            "uri": {
+              "_KEY_": "{player.license}",
+              "in": "&ic_pkr_deposit_rupee",
+              "*": "&ic_pkr_deposit"
+            }
+          },
+          "style": "game-icon-detail-cell-style",
+          "action": {
+            "uuid": "action-sn-show",
+            "d": {
+              "_KEY_": "{table.isPlayMoney}",
+              "0": "sn.deposit",
+              "*": "sn.freemium"
+            },
+            "autoCloseBurger": "true",
+            "gai": {
+              "category": "burger-menu",
+              "action": "tap",
+              "label": "deposit"
+            }
+          }
+        },
+        {
+          "visibility": "{dyn.withGamesControlCenter}",
+          "uuid": "widget-cell-push",
+          "title": "{i18n.TXTMOB_Games_Control_Center}",
+          "style": "game-icon-detail-cell-style",
+          "icon": {
+            "uri": "&ic_pkr_control_center_burger"
+          },
+          "action": {
+            "uuid": "action-sn-show",
+            "d": "sn.games.control.center",
+            "autoCloseBurger": "true"
+          }
+        },
+        {
+          "visibility": "{table.isCashGame}",
+          "uuid": "widget-cell-push",
+          "title": "{i18n.TXTCLI_Buy_In}",
+          "style": "game-icon-detail-cell-style",
+          "icon": {
+            "uri": "&ic_pkr_cashier"
+          },
+          "action": {
+            "uuid": "action-game-generic",
+            "d": "buyin",
+            "autoCloseBurger": "true",
+            "gai": {
+              "category": "burger-menu",
+              "action": "tap",
+              "label": "buyin"
+            }
+          }
+        },
+        {
+          "uuid": "widget-cell-push",
+          "title": "{i18n.TXTCLI_Your_account_balance}",
+          "style": "game-icon-detail-cell-style",
+          "icon": {
+            "uri": "&ic_pkr_cashier"
+          },
+          "action": {
+            "uuid": "action-sn-show",
+            "d": "sn.balances",
+            "autoCloseBurger": "true",
+            "gai": {
+              "category": "burger-menu",
+              "action": "tap"
+            }
+          }
+        },
+        {
+          "uuid": "widget-cell-push",
+          "title": "{i18n.TXTCLI_Responsible_Gaming}",
+          "style": "game-icon-detail-cell-style",
+          "icon": {
+            "uri": "&ic_pkr_responsible_gaming_{player.ageConsent}"
+          },
+          "action": {
+            "uuid": "action-sn-show",
+            "d": "sn.responsiblegaming",
+            "autoCloseBurger": "true",
+            "gai": {
+              "category": "burger-menu",
+              "action": "tap"
+            }
+          }
+        },
+        {
+          "visibility": [
+            "{static.license:USPA}",
+            "{table.isCasinoGame}"
+          ],
+          "uuid": "widget-cell-push",
+          "title": "{l10n.game_help}",
+          "style": "game-icon-detail-cell-style",
+          "icon": {
+            "uri": "&ic_pkr_help"
+          },
+          "action": {
+            "uuid": "action-sn-show",
+            "d": "sn.game-help",
+            "autoCloseBurger": "true",
+            "gai": {
+              "category": "burger-menu",
+              "action": "tap"
+            }
+          }
+        },
+        {
+          "uuid": "widget-cell-push",
+          "title": "{i18n.TXTMOB_Leave_Game}",
+          "style": "game-icon-detail-cell-style",
+          "icon": {
+            "uri": "&ic_pkr_leave"
+          },
+          "action": {
+            "uuid": "action-game-generic",
+            "d": "leave",
+            "gai": {
+              "category": "burger-menu",
+              "action": "tap",
+              "label": "leave-game"
+            }
+          }
+        },
+        {
+          "visibility": "{table.withVideoChat}",
+          "uuid": "widget-cell-divider-line",
+          "style": "visible-line-divider-widget-style"
+        },
+        {
+          "visibility": "{table.withVideoChat}",
+          "uuid": "widget-cell-switch",
+          "title": "{i18n.TXTCLI_Enable_Video_Chat_1}",
+          "style": "game-icon-detail-cell-style",
+          "icon": {
+            "uri": "&ic_pkr_video_chat"
+          },
+          "action": {
+            "uuid": "prefs-poker-action-toggle",
+            "d": "videochatenabled"
+          }
+        }
+      ]
+    },
+    {
+      "uuid": "widget-section-header",
+      "style": "account-no-header-style",
+      "items": [
+        {
+          "visibility": "{table.showButtonsDividerInBurgerMenu}",
+          "uuid": "widget-cell-divider-line",
+          "style": "visible-line-divider-widget-style"
+        },
+        {
+          "visibility": "{table.showChallengesInBurgerMenu}",
+          "uuid": "widget-cell-push",
+          "title": "{i18n.TXTMOB_Challenges}",
+          "style": "game-icon-detail-cell-style",
+          "icon": {
+            "uri": "&ic_pkr_challenges"
+          },
+          "action": {
+            "uuid": "action-game-generic",
+            "d": "challenges",
+            "autoCloseBurger": "true",
+            "gai": {
+              "category": "burger-menu",
+              "action": "tap",
+              "label": "challenges"
+            }
+          }
+        },
+        {
+          "visibility": "{table.showPokerInBurgerMenu}",
+          "uuid": "widget-cell-push",
+          "title": "{i18n.TXTCLI_Poker}",
+          "style": "game-icon-detail-cell-style",
+          "icon": {
+            "uri": "&ic_pkr_poker"
+          },
+          "action": {
+            "uuid": "action-game-generic",
+            "d": "pokerLobby",
+            "autoCloseBurger": "true",
+            "gai": {
+              "category": "burger-menu",
+              "action": "tap",
+              "label": "poker-lobby"
+            }
+          }
+        },
+        {
+          "visibility": "{table.showSportsInBurgerMenu}",
+          "uuid": "widget-cell-push",
+          "title": "{i18n.TXTCLI_Sports}",
+          "style": "game-icon-detail-cell-style",
+          "icon": {
+            "uri": "&ic_pkr_sports"
+          },
+          "action": {
+            "uuid": "action-game-generic",
+            "d": "sportsLobby",
+            "autoCloseBurger": "true",
+            "gai": {
+              "category": "burger-menu",
+              "action": "tap",
+              "label": "sports-lobby"
+            }
+          }
+        },
+        {
+          "visibility": "{table.showCasinoInBurgerMenu}",
+          "uuid": "widget-cell-push",
+          "title": "{i18n.TXTCLI_Casino}",
+          "style": "game-icon-detail-cell-style",
+          "icon": {
+            "uri": "&ic_pkr_dice"
+          },
+          "action": {
+            "uuid": "action-game-generic",
+            "d": "casinoLobby",
+            "autoCloseBurger": "true",
+            "gai": {
+              "category": "burger-menu",
+              "action": "tap",
+              "label": "casino-lobby"
+            }
+          }
+        },
+        {
+          "visibility": "{table.showTheDealInBurgerMenu}",
+          "uuid": "widget-cell-push",
+          "title": "{i18n.TXTCLI_The_Deal}",
+          "style": "game-icon-detail-cell-style",
+          "icon": {
+            "uri": "&ic_pkr_the_deal"
+          },
+          "action": {
+            "uuid": "action-game-generic",
+            "d": "theDeal",
+            "autoCloseBurger": "true",
+            "gai": {
+              "category": "burger-menu",
+              "action": "tap",
+              "label": "the-deal"
+            }
+          }
+        },
+        {
+          "visibility": "{table.showRewardsInBurgerMenu}",
+          "uuid": "widget-cell-push",
+          "title": "{i18n.TXTCLI_Rewards}",
+          "style": "game-icon-detail-cell-style",
+          "icon": {
+            "uri": "&ic_pkr_rewards"
+          },
+          "action": {
+            "uuid": "action-game-generic",
+            "d": "rewards",
+            "autoCloseBurger": "true",
+            "gai": {
+              "category": "burger-menu",
+              "action": "tap",
+              "label": "rewards"
+            }
+          }
+        },
+        {
+          "visibility": "{table.showSessionSummaryInBurgerMenu}",
+          "uuid": "widget-cell-push",
+          "title": "{i18n.TXTMOB_Session_Summary}",
+          "style": "game-icon-detail-session-summary-cell-style",
+          "icon": {
+            "uri": "&ic_btn_table_info_normal"
+          },
+          "action": {
+            "uuid": "action-game-generic",
+            "d": "session_summary",
+            "autoCloseBurger": "true",
+            "gai": {
+              "category": "burger-menu",
+              "action": "tap",
+              "label": "session-summary"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "navigation-barV2": [
+    {
+      "items": [
+        {
+          "uuid": "widget-navbar-image-view",
+          "style": "navbar-btn-search-style",
+          "variant": "search"
+        },
+        {
+          "visibility": [
+            "{dyn.withGamesControlCenter}",
+            "{dyn.hasPendingGames}"
+          ],
+          "uuid": "widget-navbar-image-view",
+          "style": "navbar-btn-games-control-center-style",
+          "variant": "games_control_center"
+        },
+        {
+          "visibility": [
+            "{app.isLargeScreen}",
+            "{static.license:USPA|USMI}"
+          ],
+          "uuid": "widget-navbar-image-view",
+          "style": {
+            "_KEY_": "{app.shortlicense}",
+            "usmi": {
+              "_KEY_": "{dyn.currentTabSelected}",
+              "SPORTS_TAB": "navbar-sports-logo-style",
+              "POKER_TAB": "navbar-poker-logo-style",
+              "*": "navbar-logo-style"
+            },
+            "*": "navbar-logo-style"
+          }
+        }
+      ]
+    },
+    {
+      "items": [
+        {
+          "visibility": [
+            "{app.isLargeScreen}",
+            "{static.license:USPA|USMI!}"
+          ],
+          "uuid": "widget-navbar-image-view",
+          "style": "navbar-logo-style"
+        }
+      ]
+    },
+    {
+      "items": [
+        {
+          "visibility": [
+            "{static.license:EU|COM|DE}",
+            "{player.isWithPanicButton}"
+          ],
+          "uuid": "widget-navbar-textview-button",
+          "style": "panic-navbar-style",
+          "title": "{i18n.TXTCLI_24h_Lockout}",
+          "variant": "panic",
+          "extras": {
+            "reverse": "false",
+            "title": {
+              "style": "panic-navbar-textview-style"
+            },
+            "image": {
+              "style": "panic-navbar-btn-style"
+            }
+          }
+        },
+        {
+          "visibility": "{player.isLoggedIn!}",
+          "uuid": "widget-navbar-login-button",
+          "style": "navbar-btn-login-style",
+          "title": "{i18n.TXTCLI_Login}",
+          "variant": "login"
+        },
+        {
+          "visibility": "{player.isLoggedIn}",
+          "uuid": "widget-navbar-cashier-button",
+          "style": {
+            "_KEY_": "{cfg.with_new_cashier_look}",
+            "true": "navbar-btn-new-balance-style",
+            "*": "navbar-btn-balance-style"
+          },
+          "title": "{i18n.TXTCLI_Cashier}",
+          "variant": "cashier"
+        }
+      ]
+    }
+  ],
+  "navigation-bar-tabletV2": [
+    {
+      "items": [
+        {
+          "uuid": "widget-navbar-image-view",
+          "style": "navbar-btn-search-style",
+          "variant": "search"
+        },
+        {
+          "visibility": [
+            "{dyn.withGamesControlCenter}",
+            "{dyn.hasPendingGames}"
+          ],
+          "uuid": "widget-navbar-image-view",
+          "style": "navbar-btn-games-control-center-style",
+          "variant": "games_control_center"
+        },
+        {
+          "visibility": "{player.leaderboardsVisible}",
+          "uuid": "widget-navbar-image-view",
+          "style": "navbar-btn-leaderboards-style",
+          "variant": "leaderboards"
+        },
+        {
+          "uuid": "widget-navbar-challenges-button",
+          "style": "navbar-btn-challenges-style",
+          "variant": "ice"
+        },
+        {
+          "uuid": "widget-navbar-image-view",
+          "style": "navbar-btn-account-style",
+          "variant": "account"
+        }
+      ]
+    },
+    {
+      "items": [
+        {
+          "uuid": "widget-navbar-image-view",
+          "style": {
+            "_KEY_": "{app.shortlicense}",
+            "usmi": {
+              "_KEY_": "{dyn.currentTabSelected}",
+              "SPORTS_TAB": "navbar-sports-logo-style",
+              "POKER_TAB": "navbar-poker-logo-style",
+              "*": "navbar-logo-style"
+            },
+            "*": "navbar-logo-style"
+          }
+        }
+      ]
+    },
+    {
+      "items": [
+        {
+          "visibility": [
+            "{static.license:EU|COM|DE}",
+            "{player.isWithPanicButton}"
+          ],
+          "uuid": "widget-navbar-textview-button",
+          "style": "panic-navbar-style",
+          "title": "{i18n.TXTCLI_24h_Lockout}",
+          "variant": "panic",
+          "extras": {
+            "reverse": "false",
+            "title": {
+              "style": "panic-navbar-textview-style-tablet"
+            },
+            "image": {
+              "style": "panic-navbar-btn-style"
+            }
+          }
+        },
+        {
+          "visibility": "{player.isLoggedIn!}",
+          "uuid": "widget-navbar-login-button",
+          "style": "navbar-btn-login-style",
+          "title": "{i18n.TXTCLI_Login}",
+          "variant": "login"
+        },
+        {
+          "visibility": "{player.isLoggedIn}",
+          "uuid": "widget-navbar-cashier-button",
+          "style": {
+            "_KEY_": "{cfg.with_new_cashier_look}",
+            "true": "navbar-btn-new-balance-style",
+            "*": "navbar-btn-balance-style"
+          },
+          "title": "{i18n.TXTCLI_Cashier}",
+          "variant": "cashier"
+        }
+      ]
+    }
+  ],
+  "navigation-bar": [
+    {
+      "items": [
+        {
+          "uuid": "widget-navbar-image-view",
+          "style": "navbar-btn-search-style",
+          "variant": "search"
+        },
+        {
+          "visibility": [
+            "{dyn.withGamesControlCenter}",
+            "{dyn.hasPendingGames}"
+          ],
+          "uuid": "widget-navbar-image-view",
+          "style": "navbar-btn-games-control-center-style",
+          "variant": "games_control_center"
+        },
+        {
+          "visibility": [
+            "{app.isLargeScreen}",
+            "{static.license:USPA|USMI}"
+          ],
+          "uuid": "widget-navbar-image-view",
+          "style": "navbar-logo-style"
+        },
+        {
+          "visibility": "{cfg.responsibleGamingInfo.withTopBarIcon}",
+          "uuid": "widget-navbar-image-view",
+          "style": "navbar-btn-18-style",
+          "variant": "legal_18"
+        }
+      ]
+    },
+    {
+      "items": [
+        {
+          "visibility": [
+            "{app.isLargeScreen}",
+            "{static.license:USPA|USMI!}",
+            "{player.isWithPanicButton!}"
+          ],
+          "uuid": "widget-navbar-image-view",
+          "style": "navbar-logo-style"
+        },
+        {
+          "visibility": [
+            "{static.license:EU|COM|DE}",
+            "{player.isWithPanicButton}"
+          ],
+          "uuid": "widget-navbar-textview-button",
+          "style": "panic-navbar-style",
+          "title": "{i18n.TXTCLI_24h_Lockout}",
+          "variant": "panic",
+          "extras": {
+            "reverse": "false",
+            "title": {
+              "style": "panic-navbar-textview-style"
+            },
+            "image": {
+              "style": "panic-navbar-btn-style"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "items": [
+        {
+          "visibility": "{player.isLoggedIn!}",
+          "uuid": "widget-navbar-login-button",
+          "style": "navbar-btn-login-style",
+          "title": "{i18n.TXTCLI_Login}",
+          "variant": "login"
+        },
+        {
+          "visibility": "{player.isLoggedIn}",
+          "uuid": "widget-navbar-cashier-button",
+          "style": {
+            "_KEY_": "{cfg.with_new_cashier_look}",
+            "true": "navbar-btn-new-balance-style",
+            "*": "navbar-btn-balance-style"
+          },
+          "title": "{i18n.TXTCLI_Cashier}",
+          "variant": "cashier"
+        }
+      ]
+    }
+  ],
+  "navigation-bar-tablet": [
+    {
+      "items": [
+        {
+          "uuid": "widget-navbar-image-view",
+          "style": "navbar-btn-search-style",
+          "variant": "search"
+        },
+        {
+          "visibility": [
+            "{dyn.withGamesControlCenter}",
+            "{dyn.hasPendingGames}"
+          ],
+          "uuid": "widget-navbar-image-view",
+          "style": "navbar-btn-games-control-center-style",
+          "variant": "games_control_center"
+        },
+        {
+          "visibility": "{player.leaderboardsVisible}",
+          "uuid": "widget-navbar-image-view",
+          "style": "navbar-btn-leaderboards-style",
+          "variant": "leaderboards"
+        },
+        {
+          "uuid": "widget-navbar-challenges-button",
+          "style": "navbar-btn-challenges-style",
+          "variant": "ice"
+        },
+        {
+          "uuid": "widget-navbar-image-view",
+          "style": "navbar-btn-account-style",
+          "variant": "account"
+        },
+        {
+          "visibility": "{cfg.responsibleGamingInfo.withTopBarIcon}",
+          "uuid": "widget-navbar-image-view",
+          "style": "navbar-btn-18-style",
+          "variant": "legal_18"
+        }
+      ]
+    },
+    {
+      "items": [
+        {
+          "uuid": "widget-navbar-image-view",
+          "style": "navbar-logo-style"
+        }
+      ]
+    },
+    {
+      "items": [
+        {
+          "visibility": [
+            "{static.license:EU|COM|DE}",
+            "{player.isWithPanicButton}"
+          ],
+          "uuid": "widget-navbar-textview-button",
+          "style": "panic-navbar-style",
+          "title": "{i18n.TXTCLI_24h_Lockout}",
+          "variant": "panic",
+          "extras": {
+            "reverse": "false",
+            "title": {
+              "style": "panic-navbar-textview-style-tablet"
+            },
+            "image": {
+              "style": "panic-navbar-btn-style"
+            }
+          }
+        },
+        {
+          "visibility": "{player.isLoggedIn!}",
+          "uuid": "widget-navbar-login-button",
+          "style": "navbar-btn-login-style",
+          "title": "{i18n.TXTCLI_Login}",
+          "variant": "login"
+        },
+        {
+          "visibility": "{player.isLoggedIn}",
+          "uuid": "widget-navbar-cashier-button",
+          "style": {
+            "_KEY_": "{cfg.with_new_cashier_look}",
+            "true": "navbar-btn-new-balance-style",
+            "*": "navbar-btn-balance-style"
+          },
+          "title": "{i18n.TXTCLI_Cashier}",
+          "variant": "cashier"
+        }
+      ]
+    }
+  ],
+  "pkr-lobby-menu": [
+    {
+      "items": [
+        {
+          "visibility": "{cfg.lobbyBar!}",
+          "title": "{i18n.TXTCLI_Casino}",
+          "detail": {
+            "pageId": {
+              "_KEY_": "{static.license:NET}",
+              "true": "sn.social-casino",
+              "*": "sn.casino"
+            }
+          },
+          "icon": {
+            "uri": "&ic_tabbar_casino"
+          }
+        },
+        {
+          "visibility": "{cfg.lobbyBar}",
+          "title": "{i18n.TXTCLI_Casino}",
+          "detail": {
+            "pageId": "sn.casino.lobbybar"
+          },
+          "icon": {
+            "uri": "&ic_tabbar_casino"
+          }
+        },
+        {
+          "visibility": [
+            "{player.casinoRacesVisible}",
+            "{static.license:USMI|USPA|USNJ}"
+          ],
+          "title": "{i18n.casino_races}",
+          "detail": {
+            "pageId": "sn.casinoraces"
+          },
+          "icon": {
+            "uri": "&ic_tabbar_casino_races"
+          }
+        },
+        {
+          "visibility": [
+            "{player.casinoLiveGamesVisible}",
+            "{player.withVegasBrandingActive!}",
+            "{dyn.cached_count:live_dealer}",
+            "{static.license:PT|USMI|USPA|USNJ!}"
+          ],
+          "title": "{i18n.TXTCLI_Live_Casino}",
+          "detail": {
+            "pageId": "sn.livedealer"
+          },
+          "icon": {
+            "uri": "&ic_tabbar_livedealer"
+          }
+        },
+        {
+          "visibility": {
+            "_KEY_": "{app.withUSDynamicTabbar}",
+            "true": {
+              "_KEY_": "{app.tablet_device}",
+              "true": "{player.isMyStarsVisible}",
+              "*": {
+                "_KEY_": "{dyn.currentTabSelected}",
+                "SPORTS_TAB": {
+                  "_KEY_": "{static.license:USMI|USPA|USNJ!}",
+                  "false": "false",
+                  "true": "{player.isMyStarsVisible}"
+                },
+                "*": [
+                  "{player.isMyStarsVisible}"
+                ]
+              }
+            },
+            "*": [
+              "{player.isMyStarsVisible}"
+            ]
+          },
+          "title": {
+            "_KEY_": "{dyn.pnrActive}",
+            "true": "{i18n.TXTCLI_PXR}",
+            "*": "{i18n.TXTCLI_My_Stars}"
+          },
+          "detail": {
+            "pageId": {
+              "_KEY_": "{dyn.pnrActive}",
+              "true": "sn.promo.rewards",
+              "*": "sn.mystars"
+            }
+          },
+          "icon": {
+            "uri": {
+              "_KEY_": "{dyn.pnrActive}",
+              "true": "&ic_promo_rewards_normal",
+              "*": "&ic_tabbar_mystars"
+            }
+          }
+        },
+        {
+          "visibility": [
+            "{player.casinoRacesVisible}",
+            "{static.license:USMI|USPA|USNJ!}"
+          ],
+          "title": "{i18n.casino_races}",
+          "detail": {
+            "pageId": "sn.casinoraces"
+          },
+          "icon": {
+            "uri": "&ic_tabbar_casino_races"
+          }
+        },
+        {
+          "visibility": [
+            "{player.casinoLiveGamesVisible}",
+            "{player.withVegasBrandingActive!}",
+            "{dyn.cached_count:live_dealer}",
+            "{static.license:USMI|USPA|USNJ}"
+          ],
+          "title": "{i18n.TXTCLI_Live_Casino}",
+          "detail": {
+            "pageId": "sn.livedealer",
+            "hidden": {
+              "_KEY_": "{dyn.currentTabSelected}",
+              "SPORTS_TAB": true,
+              "*": false
+            }
+          },
+          "icon": {
+            "uri": "&ic_tabbar_livedealer"
+          }
+        },
+        {
+          "visibility": [
+            "{player.sportsVisible}"
+          ],
+          "title": "{i18n.TXTCLI_Sports}",
+          "detail": {
+            "pageId": "sn.sports",
+            "uri": "home"
+          },
+          "icon": {
+            "uri": {
+              "_KEY_": "{static.license:USMI|USNJ|USPA}",
+              "false": {
+                "_KEY_": [
+                  "{static.license:EU|IT}",
+                  "{static.country:DE|AT|IT}"
+                ],
+                "false": "&ic_tabbar_sports",
+                "true": "&ic_tabbar_skybet"
+              },
+              "true": "&ic_tabbar_sports_us"
+            }
+          }
+        },
+        {
+          "visibility": {
+            "_KEY_": "{app.withUSDynamicTabbar}",
+            "true": {
+              "_KEY_": "{app.tablet_device}",
+              "true": "{static.license:USPA|USNJ|USMI}",
+              "*": {
+                "_KEY_": "{dyn.currentTabSelected}",
+                "SPORTS_TAB": [
+                  "{static.license:USPA|USNJ|USMI}",
+                  "{player.sportsVisible}"
+                ],
+                "*": "false"
+              }
+            },
+            "*": "false"
+          },
+          "title": "A-Z",
+          "detail": {
+            "pageId": "sn.sports-a.z",
+            "uri": "a.z"
+          },
+          "icon": {
+            "uri": "&ic_tabbar_a_z"
+          }
+        },
+        {
+          "visibility": {
+            "_KEY_": "{app.withUSDynamicTabbar}",
+            "true": {
+              "_KEY_": "{app.tablet_device}",
+              "true": "{static.license:USPA|USNJ|USMI}",
+              "*": {
+                "_KEY_": "{dyn.currentTabSelected}",
+                "SPORTS_TAB": [
+                  "{static.license:USPA|USNJ|USMI}",
+                  "{player.sportsVisible}"
+                ],
+                "*": "false"
+              }
+            },
+            "*": "false"
+          },
+          "title": "{i18n.TXTMOB_Your_Bets}",
+          "detail": {
+            "pageId": "sn.sports-your.bets",
+            "uri": "your.bets"
+          },
+          "icon": {
+            "uri": "&ic_tabbar_your_bets"
+          }
+        },
+        {
+          "visibility": "{app.phone_device}",
+          "title": "{i18n.TXTCLI_Account}",
+          "detail": {
+            "pageId": "sn.account"
+          },
+          "icon": {
+            "uri": "&ic_tabbar_account"
+          }
+        }
+      ]
+    }
+  ]
+}

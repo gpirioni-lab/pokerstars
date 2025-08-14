@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:id="@+id/rlSwitchLayout" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@+id/rlSwitchContainer" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0">
+        <TextView android:id="@+id/tvLabel" android:background="@android:color/transparent" android:layout_width="0dp" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toStartOf="@+id/barrier" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0"/>
+        <androidx.appcompat.widget.SwitchCompat android:theme="@style/AccentTheme" android:id="@+id/scSwitch" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="35dp" android:scaleX="1.5" android:scaleY="1.5" app:layout_constraintBottom_toBottomOf="@+id/tvLabel" app:layout_constraintEnd_toEndOf="0" app:layout_constraintTop_toTopOf="@+id/tvLabel" style="@style/Widget.AppCompat.CompoundButton.Switch"/>
+        <androidx.constraintlayout.widget.Barrier android:id="@+id/barrier" android:layout_width="wrap_content" android:layout_height="wrap_content" app:barrierDirection="5" app:constraint_referenced_ids="scSwitch"/>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <View android:id="@+id/vDivider" android:layout_width="match_parent" android:layout_height="1dp" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintTop_toBottomOf="@+id/rlSwitchContainer"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

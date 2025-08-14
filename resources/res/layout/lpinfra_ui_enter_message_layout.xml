@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <include android:gravity="center_horizontal" android:id="@+id/lpui_drop_preview_view" android:visibility="gone" layout="@layout/lpinfra_ui_enter_message_preview_content_layout"/>
+    <View android:id="@+id/lpui_enter_message_divider" android:background="@color/enter_message_top_separator_color" android:visibility="visible" android:layout_width="match_parent" android:layout_height="1dp"/>
+    <include android:id="@+id/lpui_base_enter_message" layout="@layout/lpinfra_ui_enter_message_with_mic_layout"/>
+</LinearLayout>

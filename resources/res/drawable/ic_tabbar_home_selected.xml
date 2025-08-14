@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:height="24dp" android:width="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:fillColor="@color/starsRed" android:pathData="M0,0h24v24h-24z" android:strokeWidth="1" android:strokeAlpha="0" android:fillAlpha="0"/>
+    <path android:fillColor="@color/starsRed" android:pathData="M23.8486,11.1426L12.3486,0.1426C12.1486,-0.0474 11.8486,-0.0474 11.6486,0.1426L0.1486,11.1426C0.0076,11.2826 -0.0424,11.5026 0.0376,11.6926C0.1086,11.8826 0.2976,12.0026 0.4976,12.0026L2.9976,12.0026L2.9976,23.5026C2.9976,23.7826 3.2176,24.0026 3.4976,24.0026L9.9976,24.0026L9.9976,16.5026C9.9976,16.2226 10.2176,16.0026 10.4976,16.0026L13.4976,16.0026C13.7786,16.0026 13.9976,16.2226 13.9976,16.5026L13.9976,24.0026L20.4976,24.0026C20.7786,24.0026 20.9976,23.7826 20.9976,23.5026L20.9976,12.0026L23.4976,12.0026C23.6986,12.0026 23.8886,11.8826 23.9576,11.6926C24.0376,11.5026 23.9886,11.2826 23.8486,11.1426" android:strokeWidth="1"/>
+</vector>

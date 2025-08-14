@@ -1,0 +1,142 @@
+package com.google.android.exoplayer2.util;
+
+import android.os.Handler;
+import android.os.Looper;
+import android.os.Message;
+import androidx.annotation.Nullable;
+import com.google.android.exoplayer2.util.HandlerWrapper;
+import com.google.errorprone.annotations.CanIgnoreReturnValue;
+import java.util.ArrayList;
+import java.util.List;
+
+@Deprecated
+final class SystemHandlerWrapper implements HandlerWrapper {
+    private static final int MAX_POOL_SIZE = 50;
+    private static final List<SystemMessage> messagePool = new ArrayList(50);
+    private final Handler handler;
+
+    private static final class SystemMessage implements HandlerWrapper.Message {
+        @Nullable
+        private SystemHandlerWrapper handler;
+        @Nullable
+        private Message message;
+
+        private SystemMessage() {
+        }
+
+        private void recycle() {
+            this.message = null;
+            this.handler = null;
+            SystemHandlerWrapper.recycleMessage(this);
+        }
+
+        public HandlerWrapper getTarget() {
+            return (HandlerWrapper) Assertions.checkNotNull(this.handler);
+        }
+
+        public boolean sendAtFrontOfQueue(Handler handler2) {
+            boolean sendMessageAtFrontOfQueue = handler2.sendMessageAtFrontOfQueue((Message) Assertions.checkNotNull(this.message));
+            recycle();
+            return sendMessageAtFrontOfQueue;
+        }
+
+        public void sendToTarget() {
+            ((Message) Assertions.checkNotNull(this.message)).sendToTarget();
+            recycle();
+        }
+
+        @CanIgnoreReturnValue
+        public SystemMessage setMessage(Message message2, SystemHandlerWrapper systemHandlerWrapper) {
+            this.message = message2;
+            this.handler = systemHandlerWrapper;
+            return this;
+        }
+    }
+
+    public SystemHandlerWrapper(Handler handler2) {
+        this.handler = handler2;
+    }
+
+    private static SystemMessage obtainSystemMessage() {
+        SystemMessage systemMessage;
+        List<SystemMessage> list = messagePool;
+        synchronized (list) {
+            if (list.isEmpty()) {
+                systemMessage = new SystemMessage();
+            } else {
+                systemMessage = list.remove(list.size() - 1);
+            }
+        }
+        return systemMessage;
+    }
+
+    /* access modifiers changed from: private */
+    public static void recycleMessage(SystemMessage systemMessage) {
+        List<SystemMessage> list = messagePool;
+        synchronized (list) {
+            if (list.size() < 50) {
+                list.add(systemMessage);
+            }
+        }
+    }
+
+    public Looper getLooper() {
+        return this.handler.getLooper();
+    }
+
+    public boolean hasMessages(int i10) {
+        return this.handler.hasMessages(i10);
+    }
+
+    public HandlerWrapper.Message obtainMessage(int i10) {
+        return obtainSystemMessage().setMessage(this.handler.obtainMessage(i10), this);
+    }
+
+    public boolean post(Runnable runnable) {
+        return this.handler.post(runnable);
+    }
+
+    public boolean postAtFrontOfQueue(Runnable runnable) {
+        return this.handler.postAtFrontOfQueue(runnable);
+    }
+
+    public boolean postDelayed(Runnable runnable, long j10) {
+        return this.handler.postDelayed(runnable, j10);
+    }
+
+    public void removeCallbacksAndMessages(@Nullable Object obj) {
+        this.handler.removeCallbacksAndMessages(obj);
+    }
+
+    public void removeMessages(int i10) {
+        this.handler.removeMessages(i10);
+    }
+
+    public boolean sendEmptyMessage(int i10) {
+        return this.handler.sendEmptyMessage(i10);
+    }
+
+    public boolean sendEmptyMessageAtTime(int i10, long j10) {
+        return this.handler.sendEmptyMessageAtTime(i10, j10);
+    }
+
+    public boolean sendEmptyMessageDelayed(int i10, int i11) {
+        return this.handler.sendEmptyMessageDelayed(i10, (long) i11);
+    }
+
+    public boolean sendMessageAtFrontOfQueue(HandlerWrapper.Message message) {
+        return ((SystemMessage) message).sendAtFrontOfQueue(this.handler);
+    }
+
+    public HandlerWrapper.Message obtainMessage(int i10, @Nullable Object obj) {
+        return obtainSystemMessage().setMessage(this.handler.obtainMessage(i10, obj), this);
+    }
+
+    public HandlerWrapper.Message obtainMessage(int i10, int i11, int i12) {
+        return obtainSystemMessage().setMessage(this.handler.obtainMessage(i10, i11, i12), this);
+    }
+
+    public HandlerWrapper.Message obtainMessage(int i10, int i11, int i12, @Nullable Object obj) {
+        return obtainSystemMessage().setMessage(this.handler.obtainMessage(i10, i11, i12, obj), this);
+    }
+}

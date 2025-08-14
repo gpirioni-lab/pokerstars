@@ -1,0 +1,9 @@
+package com.google.android.gms.internal.ads;
+
+import androidx.annotation.Nullable;
+
+public final class zzhh extends zzgj {
+    public zzhh(@Nullable String str, @Nullable Throwable th2, int i10) {
+        super(str, th2, i10);
+    }
+}

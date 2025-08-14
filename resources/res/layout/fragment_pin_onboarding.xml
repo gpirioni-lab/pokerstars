@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.pokerstars.casinog.views.NoClickThroughFrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <androidx.appcompat.widget.AppCompatImageView android:background="@color/black" android:layout_width="match_parent" android:layout_height="145dp" android:src="@drawable/ic_security_lock" android:scaleType="fitCenter" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0"/>
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@+id/pin_onboarding_container" android:padding="10dp" android:descendantFocusability="beforeDescendants" android:layout_width="match_parent" android:layout_height="match_parent" android:animateLayoutChanges="true">
+            <ScrollView android:id="@+id/pin_onboarding_scroll_view" android:layout_width="match_parent" android:layout_height="0dp" app:layout_constraintBottom_toTopOf="@+id/pin_onboarding_first_button" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0" app:layout_constraintVertical_chainStyle="2">
+                <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:id="@+id/pin_onboarding_first_text" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                    <TextView android:id="@+id/pin_onboarding_second_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" app:flow_verticalBias="0.1" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toBottomOf="@+id/pin_onboarding_first_text"/>
+                </LinearLayout>
+            </ScrollView>
+            <Button android:id="@+id/pin_onboarding_first_button" android:layout_width="match_parent" android:layout_height="50dp" app:layout_constraintBottom_toTopOf="@+id/pin_onboarding_second_button" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toBottomOf="@+id/pin_onboarding_scroll_view" app:layout_constraintVertical_bias="1"/>
+            <Button android:id="@+id/pin_onboarding_second_button" android:layout_width="match_parent" android:layout_height="50dp" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toBottomOf="@+id/pin_onboarding_first_button" app:layout_constraintVertical_bias="1"/>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </LinearLayout>
+</com.pokerstars.casinog.views.NoClickThroughFrameLayout>

@@ -1,0 +1,171 @@
+package com.google.common.base;
+
+import com.google.common.annotations.GwtIncompatible;
+import com.google.common.annotations.VisibleForTesting;
+import java.io.Closeable;
+import java.io.FileNotFoundException;
+import java.io.IOException;
+import java.lang.ref.PhantomReference;
+import java.lang.ref.Reference;
+import java.lang.ref.ReferenceQueue;
+import java.lang.reflect.Method;
+import java.net.URL;
+import java.net.URLClassLoader;
+import java.util.logging.Level;
+import java.util.logging.Logger;
+
+@ElementTypesAreNonnullByDefault
+@GwtIncompatible
+public class FinalizableReferenceQueue implements Closeable {
+    private static final String FINALIZER_CLASS_NAME = "com.google.common.base.internal.Finalizer";
+    /* access modifiers changed from: private */
+    public static final Logger logger = Logger.getLogger(FinalizableReferenceQueue.class.getName());
+    private static final Method startFinalizer = getStartFinalizer(loadFinalizer(new SystemLoader(), new DecoupledLoader(), new DirectLoader()));
+    final PhantomReference<Object> frqRef;
+    final ReferenceQueue<Object> queue;
+    final boolean threadStarted;
+
+    static class DecoupledLoader implements FinalizerLoader {
+        private static final String LOADING_ERROR = "Could not load Finalizer in its own class loader. Loading Finalizer in the current class loader instead. As a result, you will not be able to garbage collect this class loader. To support reclaiming this class loader, either resolve the underlying issue, or move Guava to your system class path.";
+
+        DecoupledLoader() {
+        }
+
+        /* access modifiers changed from: package-private */
+        public URL getBaseUrl() throws IOException {
+            String str;
+            String concat = String.valueOf(FinalizableReferenceQueue.FINALIZER_CLASS_NAME.replace('.', '/')).concat(".class");
+            URL resource = getClass().getClassLoader().getResource(concat);
+            if (resource != null) {
+                String url = resource.toString();
+                if (url.endsWith(concat)) {
+                    return new URL(resource, url.substring(0, url.length() - concat.length()));
+                }
+                if (url.length() != 0) {
+                    str = "Unsupported path style: ".concat(url);
+                } else {
+                    str = new String("Unsupported path style: ");
+                }
+                throw new IOException(str);
+            }
+            throw new FileNotFoundException(concat);
+        }
+
+        public Class<?> loadFinalizer() {
+            try {
+                return newLoader(getBaseUrl()).loadClass(FinalizableReferenceQueue.FINALIZER_CLASS_NAME);
+            } catch (Exception e10) {
+                FinalizableReferenceQueue.logger.log(Level.WARNING, LOADING_ERROR, e10);
+                return null;
+            }
+        }
+
+        /* access modifiers changed from: package-private */
+        public URLClassLoader newLoader(URL url) {
+            return new URLClassLoader(new URL[]{url}, (ClassLoader) null);
+        }
+    }
+
+    static class DirectLoader implements FinalizerLoader {
+        DirectLoader() {
+        }
+
+        public Class<?> loadFinalizer() {
+            try {
+                return Class.forName(FinalizableReferenceQueue.FINALIZER_CLASS_NAME);
+            } catch (ClassNotFoundException e10) {
+                throw new AssertionError(e10);
+            }
+        }
+    }
+
+    interface FinalizerLoader {
+        Class<?> loadFinalizer();
+    }
+
+    static class SystemLoader implements FinalizerLoader {
+        @VisibleForTesting
+        static boolean disabled;
+
+        SystemLoader() {
+        }
+
+        public Class<?> loadFinalizer() {
+            if (disabled) {
+                return null;
+            }
+            try {
+                ClassLoader systemClassLoader = ClassLoader.getSystemClassLoader();
+                if (systemClassLoader != null) {
+                    try {
+                        return systemClassLoader.loadClass(FinalizableReferenceQueue.FINALIZER_CLASS_NAME);
+                    } catch (ClassNotFoundException unused) {
+                    }
+                }
+                return null;
+            } catch (SecurityException unused2) {
+                FinalizableReferenceQueue.logger.info("Not allowed to access system class loader.");
+                return null;
+            }
+        }
+    }
+
+    public FinalizableReferenceQueue() {
+        ReferenceQueue<Object> referenceQueue = new ReferenceQueue<>();
+        this.queue = referenceQueue;
+        PhantomReference<Object> phantomReference = new PhantomReference<>(this, referenceQueue);
+        this.frqRef = phantomReference;
+        boolean z10 = true;
+        try {
+            startFinalizer.invoke((Object) null, new Object[]{FinalizableReference.class, referenceQueue, phantomReference});
+        } catch (IllegalAccessException e10) {
+            throw new AssertionError(e10);
+        } catch (Throwable th2) {
+            logger.log(Level.INFO, "Failed to start reference finalizer thread. Reference cleanup will only occur when new references are created.", th2);
+            z10 = false;
+        }
+        this.threadStarted = z10;
+    }
+
+    static Method getStartFinalizer(Class<?> cls) {
+        try {
+            return cls.getMethod("startFinalizer", new Class[]{Class.class, ReferenceQueue.class, PhantomReference.class});
+        } catch (NoSuchMethodException e10) {
+            throw new AssertionError(e10);
+        }
+    }
+
+    private static Class<?> loadFinalizer(FinalizerLoader... finalizerLoaderArr) {
+        for (FinalizerLoader loadFinalizer : finalizerLoaderArr) {
+            Class<?> loadFinalizer2 = loadFinalizer.loadFinalizer();
+            if (loadFinalizer2 != null) {
+                return loadFinalizer2;
+            }
+        }
+        throw new AssertionError();
+    }
+
+    /* access modifiers changed from: package-private */
+    public void cleanUp() {
+        if (!this.threadStarted) {
+            while (true) {
+                Reference<? extends Object> poll = this.queue.poll();
+                if (poll != null) {
+                    poll.clear();
+                    try {
+                        ((FinalizableReference) poll).finalizeReferent();
+                    } catch (Throwable th2) {
+                        logger.log(Level.SEVERE, "Error cleaning up after reference.", th2);
+                    }
+                } else {
+                    return;
+                }
+            }
+        }
+    }
+
+    public void close() {
+        this.frqRef.enqueue();
+        cleanUp();
+    }
+}

@@ -1,0 +1,161 @@
+package com.plaid.internal.core.protos.link.workflow.primitives;
+
+import com.google.protobuf.ByteString;
+import com.google.protobuf.CodedInputStream;
+import com.google.protobuf.ExtensionRegistryLite;
+import com.google.protobuf.GeneratedMessageLite;
+import com.google.protobuf.MessageLiteOrBuilder;
+import com.google.protobuf.Parser;
+import com.plaid.internal.core.protos.link.workflow.primitives.Configuration$DeviceMetadata;
+import com.plaid.internal.z2;
+import java.io.InputStream;
+import java.nio.ByteBuffer;
+
+public final class Configuration$DeviceMetadataWrapper extends GeneratedMessageLite<Configuration$DeviceMetadataWrapper, a> implements MessageLiteOrBuilder {
+    /* access modifiers changed from: private */
+    public static final Configuration$DeviceMetadataWrapper DEFAULT_INSTANCE;
+    public static final int DEVICE_METADATA_FIELD_NUMBER = 1;
+    private static volatile Parser<Configuration$DeviceMetadataWrapper> PARSER;
+    private Configuration$DeviceMetadata deviceMetadata_;
+
+    public static final class a extends GeneratedMessageLite.Builder<Configuration$DeviceMetadataWrapper, a> implements MessageLiteOrBuilder {
+        public a() {
+            super(Configuration$DeviceMetadataWrapper.DEFAULT_INSTANCE);
+        }
+    }
+
+    static {
+        Configuration$DeviceMetadataWrapper configuration$DeviceMetadataWrapper = new Configuration$DeviceMetadataWrapper();
+        DEFAULT_INSTANCE = configuration$DeviceMetadataWrapper;
+        GeneratedMessageLite.registerDefaultInstance(Configuration$DeviceMetadataWrapper.class, configuration$DeviceMetadataWrapper);
+    }
+
+    private Configuration$DeviceMetadataWrapper() {
+    }
+
+    /* access modifiers changed from: private */
+    public void clearDeviceMetadata() {
+        this.deviceMetadata_ = null;
+    }
+
+    public static Configuration$DeviceMetadataWrapper getDefaultInstance() {
+        return DEFAULT_INSTANCE;
+    }
+
+    /* access modifiers changed from: private */
+    public void mergeDeviceMetadata(Configuration$DeviceMetadata configuration$DeviceMetadata) {
+        configuration$DeviceMetadata.getClass();
+        Configuration$DeviceMetadata configuration$DeviceMetadata2 = this.deviceMetadata_;
+        if (configuration$DeviceMetadata2 == null || configuration$DeviceMetadata2 == Configuration$DeviceMetadata.getDefaultInstance()) {
+            this.deviceMetadata_ = configuration$DeviceMetadata;
+        } else {
+            this.deviceMetadata_ = (Configuration$DeviceMetadata) ((Configuration$DeviceMetadata.a) Configuration$DeviceMetadata.newBuilder(this.deviceMetadata_).mergeFrom(configuration$DeviceMetadata)).buildPartial();
+        }
+    }
+
+    public static a newBuilder() {
+        return (a) DEFAULT_INSTANCE.createBuilder();
+    }
+
+    public static Configuration$DeviceMetadataWrapper parseDelimitedFrom(InputStream inputStream) {
+        return (Configuration$DeviceMetadataWrapper) GeneratedMessageLite.parseDelimitedFrom(DEFAULT_INSTANCE, inputStream);
+    }
+
+    public static Configuration$DeviceMetadataWrapper parseFrom(ByteBuffer byteBuffer) {
+        return (Configuration$DeviceMetadataWrapper) GeneratedMessageLite.parseFrom(DEFAULT_INSTANCE, byteBuffer);
+    }
+
+    public static Parser<Configuration$DeviceMetadataWrapper> parser() {
+        return DEFAULT_INSTANCE.getParserForType();
+    }
+
+    /* access modifiers changed from: private */
+    public void setDeviceMetadata(Configuration$DeviceMetadata configuration$DeviceMetadata) {
+        configuration$DeviceMetadata.getClass();
+        this.deviceMetadata_ = configuration$DeviceMetadata;
+    }
+
+    public final Object dynamicMethod(GeneratedMessageLite.MethodToInvoke methodToInvoke, Object obj, Object obj2) {
+        switch (z2.f23670a[methodToInvoke.ordinal()]) {
+            case 1:
+                return new Configuration$DeviceMetadataWrapper();
+            case 2:
+                return new a();
+            case 3:
+                return GeneratedMessageLite.newMessageInfo(DEFAULT_INSTANCE, "\u0000\u0001\u0000\u0000\u0001\u0001\u0001\u0000\u0000\u0000\u0001\t", new Object[]{"deviceMetadata_"});
+            case 4:
+                return DEFAULT_INSTANCE;
+            case 5:
+                Parser<Configuration$DeviceMetadataWrapper> parser = PARSER;
+                if (parser == null) {
+                    synchronized (Configuration$DeviceMetadataWrapper.class) {
+                        parser = PARSER;
+                        if (parser == null) {
+                            parser = new GeneratedMessageLite.DefaultInstanceBasedParser<>(DEFAULT_INSTANCE);
+                            PARSER = parser;
+                        }
+                    }
+                }
+                return parser;
+            case 6:
+                return (byte) 1;
+            case 7:
+                return null;
+            default:
+                throw new UnsupportedOperationException();
+        }
+    }
+
+    public Configuration$DeviceMetadata getDeviceMetadata() {
+        Configuration$DeviceMetadata configuration$DeviceMetadata = this.deviceMetadata_;
+        return configuration$DeviceMetadata == null ? Configuration$DeviceMetadata.getDefaultInstance() : configuration$DeviceMetadata;
+    }
+
+    public boolean hasDeviceMetadata() {
+        return this.deviceMetadata_ != null;
+    }
+
+    public static a newBuilder(Configuration$DeviceMetadataWrapper configuration$DeviceMetadataWrapper) {
+        return (a) DEFAULT_INSTANCE.createBuilder(configuration$DeviceMetadataWrapper);
+    }
+
+    public static Configuration$DeviceMetadataWrapper parseDelimitedFrom(InputStream inputStream, ExtensionRegistryLite extensionRegistryLite) {
+        return (Configuration$DeviceMetadataWrapper) GeneratedMessageLite.parseDelimitedFrom(DEFAULT_INSTANCE, inputStream, extensionRegistryLite);
+    }
+
+    public static Configuration$DeviceMetadataWrapper parseFrom(ByteBuffer byteBuffer, ExtensionRegistryLite extensionRegistryLite) {
+        return (Configuration$DeviceMetadataWrapper) GeneratedMessageLite.parseFrom(DEFAULT_INSTANCE, byteBuffer, extensionRegistryLite);
+    }
+
+    public static Configuration$DeviceMetadataWrapper parseFrom(ByteString byteString) {
+        return (Configuration$DeviceMetadataWrapper) GeneratedMessageLite.parseFrom(DEFAULT_INSTANCE, byteString);
+    }
+
+    public static Configuration$DeviceMetadataWrapper parseFrom(ByteString byteString, ExtensionRegistryLite extensionRegistryLite) {
+        return (Configuration$DeviceMetadataWrapper) GeneratedMessageLite.parseFrom(DEFAULT_INSTANCE, byteString, extensionRegistryLite);
+    }
+
+    public static Configuration$DeviceMetadataWrapper parseFrom(byte[] bArr) {
+        return (Configuration$DeviceMetadataWrapper) GeneratedMessageLite.parseFrom(DEFAULT_INSTANCE, bArr);
+    }
+
+    public static Configuration$DeviceMetadataWrapper parseFrom(byte[] bArr, ExtensionRegistryLite extensionRegistryLite) {
+        return (Configuration$DeviceMetadataWrapper) GeneratedMessageLite.parseFrom(DEFAULT_INSTANCE, bArr, extensionRegistryLite);
+    }
+
+    public static Configuration$DeviceMetadataWrapper parseFrom(InputStream inputStream) {
+        return (Configuration$DeviceMetadataWrapper) GeneratedMessageLite.parseFrom(DEFAULT_INSTANCE, inputStream);
+    }
+
+    public static Configuration$DeviceMetadataWrapper parseFrom(InputStream inputStream, ExtensionRegistryLite extensionRegistryLite) {
+        return (Configuration$DeviceMetadataWrapper) GeneratedMessageLite.parseFrom(DEFAULT_INSTANCE, inputStream, extensionRegistryLite);
+    }
+
+    public static Configuration$DeviceMetadataWrapper parseFrom(CodedInputStream codedInputStream) {
+        return (Configuration$DeviceMetadataWrapper) GeneratedMessageLite.parseFrom(DEFAULT_INSTANCE, codedInputStream);
+    }
+
+    public static Configuration$DeviceMetadataWrapper parseFrom(CodedInputStream codedInputStream, ExtensionRegistryLite extensionRegistryLite) {
+        return (Configuration$DeviceMetadataWrapper) GeneratedMessageLite.parseFrom(DEFAULT_INSTANCE, codedInputStream, extensionRegistryLite);
+    }
+}

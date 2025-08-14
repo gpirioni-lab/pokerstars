@@ -1,0 +1,404 @@
+package com.google.android.exoplayer2.source.hls;
+
+import android.net.Uri;
+import androidx.annotation.Nullable;
+import com.google.android.exoplayer2.C;
+import com.google.android.exoplayer2.Format;
+import com.google.android.exoplayer2.analytics.PlayerId;
+import com.google.android.exoplayer2.drm.DrmInitData;
+import com.google.android.exoplayer2.extractor.DefaultExtractorInput;
+import com.google.android.exoplayer2.extractor.ExtractorInput;
+import com.google.android.exoplayer2.metadata.Metadata;
+import com.google.android.exoplayer2.metadata.id3.Id3Decoder;
+import com.google.android.exoplayer2.metadata.id3.PrivFrame;
+import com.google.android.exoplayer2.source.chunk.MediaChunk;
+import com.google.android.exoplayer2.source.hls.HlsChunkSource;
+import com.google.android.exoplayer2.source.hls.playlist.HlsMediaPlaylist;
+import com.google.android.exoplayer2.upstream.CmcdHeadersFactory;
+import com.google.android.exoplayer2.upstream.DataSource;
+import com.google.android.exoplayer2.upstream.DataSourceUtil;
+import com.google.android.exoplayer2.upstream.DataSpec;
+import com.google.android.exoplayer2.util.Assertions;
+import com.google.android.exoplayer2.util.ParsableByteArray;
+import com.google.android.exoplayer2.util.TimestampAdjuster;
+import com.google.android.exoplayer2.util.UriUtil;
+import com.google.common.base.Ascii;
+import com.google.common.collect.ImmutableList;
+import com.google.common.collect.ImmutableMap;
+import java.io.EOFException;
+import java.io.IOException;
+import java.io.InterruptedIOException;
+import java.math.BigInteger;
+import java.util.List;
+import java.util.concurrent.TimeoutException;
+import java.util.concurrent.atomic.AtomicInteger;
+
+@Deprecated
+final class HlsMediaChunk extends MediaChunk {
+    public static final String PRIV_TIMESTAMP_FRAME_OWNER = "com.apple.streaming.transportStreamTimestamp";
+    private static final AtomicInteger uidSource = new AtomicInteger();
+    public final int discontinuitySequenceNumber;
+    @Nullable
+    private final DrmInitData drmInitData;
+    private HlsMediaChunkExtractor extractor;
+    private final HlsExtractorFactory extractorFactory;
+    private boolean extractorInvalidated;
+    private final boolean hasGapTag;
+    private final Id3Decoder id3Decoder;
+    private boolean initDataLoadRequired;
+    @Nullable
+    private final DataSource initDataSource;
+    @Nullable
+    private final DataSpec initDataSpec;
+    private final boolean initSegmentEncrypted;
+    private final boolean isPrimaryTimestampSource;
+    private boolean isPublished;
+    private volatile boolean loadCanceled;
+    private boolean loadCompleted;
+    private final boolean mediaSegmentEncrypted;
+    @Nullable
+    private final List<Format> muxedCaptionFormats;
+    private int nextLoadPosition;
+    private HlsSampleStreamWrapper output;
+    public final int partIndex;
+    private final PlayerId playerId;
+    public final Uri playlistUrl;
+    @Nullable
+    private final HlsMediaChunkExtractor previousExtractor;
+    private ImmutableList<Integer> sampleQueueFirstSampleIndices;
+    private final ParsableByteArray scratchId3Data;
+    public final boolean shouldSpliceIn;
+    private final TimestampAdjuster timestampAdjuster;
+    private final long timestampAdjusterInitializationTimeoutMs;
+    public final int uid;
+
+    /* JADX INFO: super call moved to the top of the method (can break code semantics) */
+    private HlsMediaChunk(HlsExtractorFactory hlsExtractorFactory, DataSource dataSource, DataSpec dataSpec, Format format, boolean z10, @Nullable DataSource dataSource2, @Nullable DataSpec dataSpec2, boolean z11, Uri uri, @Nullable List<Format> list, int i10, @Nullable Object obj, long j10, long j11, long j12, int i11, boolean z12, int i12, boolean z13, boolean z14, TimestampAdjuster timestampAdjuster2, long j13, @Nullable DrmInitData drmInitData2, @Nullable HlsMediaChunkExtractor hlsMediaChunkExtractor, Id3Decoder id3Decoder2, ParsableByteArray parsableByteArray, boolean z15, PlayerId playerId2) {
+        super(dataSource, dataSpec, format, i10, obj, j10, j11, j12);
+        DataSpec dataSpec3 = dataSpec2;
+        this.mediaSegmentEncrypted = z10;
+        this.partIndex = i11;
+        this.isPublished = z12;
+        this.discontinuitySequenceNumber = i12;
+        this.initDataSpec = dataSpec3;
+        this.initDataSource = dataSource2;
+        this.initDataLoadRequired = dataSpec3 != null;
+        this.initSegmentEncrypted = z11;
+        this.playlistUrl = uri;
+        this.isPrimaryTimestampSource = z14;
+        this.timestampAdjuster = timestampAdjuster2;
+        this.timestampAdjusterInitializationTimeoutMs = j13;
+        this.hasGapTag = z13;
+        this.extractorFactory = hlsExtractorFactory;
+        this.muxedCaptionFormats = list;
+        this.drmInitData = drmInitData2;
+        this.previousExtractor = hlsMediaChunkExtractor;
+        this.id3Decoder = id3Decoder2;
+        this.scratchId3Data = parsableByteArray;
+        this.shouldSpliceIn = z15;
+        this.playerId = playerId2;
+        this.sampleQueueFirstSampleIndices = ImmutableList.of();
+        this.uid = uidSource.getAndIncrement();
+    }
+
+    private static DataSource buildDataSource(DataSource dataSource, @Nullable byte[] bArr, @Nullable byte[] bArr2) {
+        if (bArr == null) {
+            return dataSource;
+        }
+        Assertions.checkNotNull(bArr2);
+        return new Aes128DataSource(dataSource, bArr, bArr2);
+    }
+
+    public static HlsMediaChunk createInstance(HlsExtractorFactory hlsExtractorFactory, DataSource dataSource, Format format, long j10, HlsMediaPlaylist hlsMediaPlaylist, HlsChunkSource.SegmentBaseHolder segmentBaseHolder, Uri uri, @Nullable List<Format> list, int i10, @Nullable Object obj, boolean z10, TimestampAdjusterProvider timestampAdjusterProvider, long j11, @Nullable HlsMediaChunk hlsMediaChunk, @Nullable byte[] bArr, @Nullable byte[] bArr2, boolean z11, PlayerId playerId2, @Nullable CmcdHeadersFactory cmcdHeadersFactory) {
+        ImmutableMap<String, String> immutableMap;
+        boolean z12;
+        DataSource dataSource2;
+        DataSpec dataSpec;
+        ParsableByteArray parsableByteArray;
+        Id3Decoder id3Decoder2;
+        HlsMediaChunkExtractor hlsMediaChunkExtractor;
+        ImmutableMap<String, String> immutableMap2;
+        DataSource dataSource3 = dataSource;
+        HlsMediaPlaylist hlsMediaPlaylist2 = hlsMediaPlaylist;
+        HlsChunkSource.SegmentBaseHolder segmentBaseHolder2 = segmentBaseHolder;
+        HlsMediaChunk hlsMediaChunk2 = hlsMediaChunk;
+        byte[] bArr3 = bArr;
+        byte[] bArr4 = bArr2;
+        CmcdHeadersFactory cmcdHeadersFactory2 = cmcdHeadersFactory;
+        HlsMediaPlaylist.SegmentBase segmentBase = segmentBaseHolder2.segmentBase;
+        if (cmcdHeadersFactory2 == null) {
+            immutableMap = ImmutableMap.of();
+        } else {
+            immutableMap = cmcdHeadersFactory2.setChunkDurationUs(segmentBase.durationUs).createHttpRequestHeaders();
+        }
+        DataSpec build = new DataSpec.Builder().setUri(UriUtil.resolveToUri(hlsMediaPlaylist2.baseUri, segmentBase.url)).setPosition(segmentBase.byteRangeOffset).setLength(segmentBase.byteRangeLength).setFlags(segmentBaseHolder2.isPreload ? 8 : 0).setHttpRequestHeaders(immutableMap).build();
+        boolean z13 = bArr3 != null;
+        DataSource buildDataSource = buildDataSource(dataSource3, bArr3, z13 ? getEncryptionIvArray((String) Assertions.checkNotNull(segmentBase.encryptionIV)) : null);
+        HlsMediaPlaylist.Segment segment = segmentBase.initializationSegment;
+        if (segment != null) {
+            boolean z14 = bArr4 != null;
+            byte[] encryptionIvArray = z14 ? getEncryptionIvArray((String) Assertions.checkNotNull(segment.encryptionIV)) : null;
+            Uri resolveToUri = UriUtil.resolveToUri(hlsMediaPlaylist2.baseUri, segment.url);
+            if (cmcdHeadersFactory2 == null) {
+                immutableMap2 = ImmutableMap.of();
+            } else {
+                immutableMap2 = cmcdHeadersFactory2.setObjectType(CmcdHeadersFactory.OBJECT_TYPE_INIT_SEGMENT).createHttpRequestHeaders();
+            }
+            dataSpec = new DataSpec.Builder().setUri(resolveToUri).setPosition(segment.byteRangeOffset).setLength(segment.byteRangeLength).setHttpRequestHeaders(immutableMap2).build();
+            dataSource2 = buildDataSource(dataSource3, bArr4, encryptionIvArray);
+            z12 = z14;
+        } else {
+            dataSpec = null;
+            dataSource2 = null;
+            z12 = false;
+        }
+        long j12 = j10 + segmentBase.relativeStartTimeUs;
+        long j13 = j12 + segmentBase.durationUs;
+        int i11 = hlsMediaPlaylist2.discontinuitySequence + segmentBase.relativeDiscontinuitySequence;
+        if (hlsMediaChunk2 != null) {
+            DataSpec dataSpec2 = hlsMediaChunk2.initDataSpec;
+            boolean z15 = dataSpec == dataSpec2 || (dataSpec != null && dataSpec2 != null && dataSpec.uri.equals(dataSpec2.uri) && dataSpec.position == hlsMediaChunk2.initDataSpec.position);
+            boolean z16 = uri.equals(hlsMediaChunk2.playlistUrl) && hlsMediaChunk2.loadCompleted;
+            Id3Decoder id3Decoder3 = hlsMediaChunk2.id3Decoder;
+            id3Decoder2 = id3Decoder3;
+            parsableByteArray = hlsMediaChunk2.scratchId3Data;
+            hlsMediaChunkExtractor = (!z15 || !z16 || hlsMediaChunk2.extractorInvalidated || hlsMediaChunk2.discontinuitySequenceNumber != i11) ? null : hlsMediaChunk2.extractor;
+        } else {
+            Uri uri2 = uri;
+            id3Decoder2 = new Id3Decoder();
+            parsableByteArray = new ParsableByteArray(10);
+            hlsMediaChunkExtractor = null;
+        }
+        return new HlsMediaChunk(hlsExtractorFactory, buildDataSource, build, format, z13, dataSource2, dataSpec, z12, uri, list, i10, obj, j12, j13, segmentBaseHolder2.mediaSequence, segmentBaseHolder2.partIndex, !segmentBaseHolder2.isPreload, i11, segmentBase.hasGapTag, z10, timestampAdjusterProvider.getAdjuster(i11), j11, segmentBase.drmInitData, hlsMediaChunkExtractor, id3Decoder2, parsableByteArray, z11, playerId2);
+    }
+
+    private void feedDataToExtractor(DataSource dataSource, DataSpec dataSpec, boolean z10, boolean z11) throws IOException {
+        DataSpec dataSpec2;
+        DefaultExtractorInput prepareExtraction;
+        long position;
+        long j10;
+        boolean z12 = false;
+        if (z10) {
+            if (this.nextLoadPosition != 0) {
+                z12 = true;
+            }
+            dataSpec2 = dataSpec;
+        } else {
+            dataSpec2 = dataSpec.subrange((long) this.nextLoadPosition);
+        }
+        try {
+            prepareExtraction = prepareExtraction(dataSource, dataSpec2, z11);
+            if (z12) {
+                prepareExtraction.skipFully(this.nextLoadPosition);
+            }
+            do {
+                if (this.loadCanceled || !this.extractor.read(prepareExtraction)) {
+                    break;
+                }
+                break;
+                break;
+            } while (!this.extractor.read(prepareExtraction));
+            break;
+            position = prepareExtraction.getPosition();
+            j10 = dataSpec.position;
+        } catch (EOFException e10) {
+            if ((this.trackFormat.roleFlags & 16384) != 0) {
+                this.extractor.onTruncatedSegmentParsed();
+                position = prepareExtraction.getPosition();
+                j10 = dataSpec.position;
+            } else {
+                throw e10;
+            }
+        } catch (Throwable th2) {
+            DataSourceUtil.closeQuietly(dataSource);
+            throw th2;
+        }
+        this.nextLoadPosition = (int) (position - j10);
+        DataSourceUtil.closeQuietly(dataSource);
+    }
+
+    private static byte[] getEncryptionIvArray(String str) {
+        int i10;
+        if (Ascii.toLowerCase(str).startsWith("0x")) {
+            str = str.substring(2);
+        }
+        byte[] byteArray = new BigInteger(str, 16).toByteArray();
+        byte[] bArr = new byte[16];
+        if (byteArray.length > 16) {
+            i10 = byteArray.length - 16;
+        } else {
+            i10 = 0;
+        }
+        System.arraycopy(byteArray, i10, bArr, (16 - byteArray.length) + i10, byteArray.length - i10);
+        return bArr;
+    }
+
+    private static boolean isIndependent(HlsChunkSource.SegmentBaseHolder segmentBaseHolder, HlsMediaPlaylist hlsMediaPlaylist) {
+        HlsMediaPlaylist.SegmentBase segmentBase = segmentBaseHolder.segmentBase;
+        if (!(segmentBase instanceof HlsMediaPlaylist.Part)) {
+            return hlsMediaPlaylist.hasIndependentSegments;
+        }
+        if (((HlsMediaPlaylist.Part) segmentBase).isIndependent || (segmentBaseHolder.partIndex == 0 && hlsMediaPlaylist.hasIndependentSegments)) {
+            return true;
+        }
+        return false;
+    }
+
+    private void loadMedia() throws IOException {
+        feedDataToExtractor(this.dataSource, this.dataSpec, this.mediaSegmentEncrypted, true);
+    }
+
+    private void maybeLoadInitData() throws IOException {
+        if (this.initDataLoadRequired) {
+            Assertions.checkNotNull(this.initDataSource);
+            Assertions.checkNotNull(this.initDataSpec);
+            feedDataToExtractor(this.initDataSource, this.initDataSpec, this.initSegmentEncrypted, false);
+            this.nextLoadPosition = 0;
+            this.initDataLoadRequired = false;
+        }
+    }
+
+    private long peekId3PrivTimestamp(ExtractorInput extractorInput) throws IOException {
+        extractorInput.resetPeekPosition();
+        try {
+            this.scratchId3Data.reset(10);
+            extractorInput.peekFully(this.scratchId3Data.getData(), 0, 10);
+            if (this.scratchId3Data.readUnsignedInt24() != 4801587) {
+                return C.TIME_UNSET;
+            }
+            this.scratchId3Data.skipBytes(3);
+            int readSynchSafeInt = this.scratchId3Data.readSynchSafeInt();
+            int i10 = readSynchSafeInt + 10;
+            if (i10 > this.scratchId3Data.capacity()) {
+                byte[] data = this.scratchId3Data.getData();
+                this.scratchId3Data.reset(i10);
+                System.arraycopy(data, 0, this.scratchId3Data.getData(), 0, 10);
+            }
+            extractorInput.peekFully(this.scratchId3Data.getData(), 10, readSynchSafeInt);
+            Metadata decode = this.id3Decoder.decode(this.scratchId3Data.getData(), readSynchSafeInt);
+            if (decode == null) {
+                return C.TIME_UNSET;
+            }
+            int length = decode.length();
+            for (int i11 = 0; i11 < length; i11++) {
+                Metadata.Entry entry = decode.get(i11);
+                if (entry instanceof PrivFrame) {
+                    PrivFrame privFrame = (PrivFrame) entry;
+                    if (PRIV_TIMESTAMP_FRAME_OWNER.equals(privFrame.owner)) {
+                        System.arraycopy(privFrame.privateData, 0, this.scratchId3Data.getData(), 0, 8);
+                        this.scratchId3Data.setPosition(0);
+                        this.scratchId3Data.setLimit(8);
+                        return this.scratchId3Data.readLong() & 8589934591L;
+                    }
+                }
+            }
+            return C.TIME_UNSET;
+        } catch (EOFException unused) {
+        }
+    }
+
+    private DefaultExtractorInput prepareExtraction(DataSource dataSource, DataSpec dataSpec, boolean z10) throws IOException {
+        HlsMediaChunkExtractor hlsMediaChunkExtractor;
+        long j10;
+        long open = dataSource.open(dataSpec);
+        if (z10) {
+            try {
+                this.timestampAdjuster.sharedInitializeOrWait(this.isPrimaryTimestampSource, this.startTimeUs, this.timestampAdjusterInitializationTimeoutMs);
+            } catch (InterruptedException unused) {
+                throw new InterruptedIOException();
+            } catch (TimeoutException e10) {
+                throw new IOException(e10);
+            }
+        }
+        DefaultExtractorInput defaultExtractorInput = new DefaultExtractorInput(dataSource, dataSpec.position, open);
+        if (this.extractor == null) {
+            long peekId3PrivTimestamp = peekId3PrivTimestamp(defaultExtractorInput);
+            defaultExtractorInput.resetPeekPosition();
+            HlsMediaChunkExtractor hlsMediaChunkExtractor2 = this.previousExtractor;
+            if (hlsMediaChunkExtractor2 != null) {
+                hlsMediaChunkExtractor = hlsMediaChunkExtractor2.recreate();
+            } else {
+                hlsMediaChunkExtractor = this.extractorFactory.createExtractor(dataSpec.uri, this.trackFormat, this.muxedCaptionFormats, this.timestampAdjuster, dataSource.getResponseHeaders(), defaultExtractorInput, this.playerId);
+            }
+            this.extractor = hlsMediaChunkExtractor;
+            if (hlsMediaChunkExtractor.isPackedAudioExtractor()) {
+                HlsSampleStreamWrapper hlsSampleStreamWrapper = this.output;
+                if (peekId3PrivTimestamp != C.TIME_UNSET) {
+                    j10 = this.timestampAdjuster.adjustTsTimestamp(peekId3PrivTimestamp);
+                } else {
+                    j10 = this.startTimeUs;
+                }
+                hlsSampleStreamWrapper.setSampleOffsetUs(j10);
+            } else {
+                this.output.setSampleOffsetUs(0);
+            }
+            this.output.onNewExtractor();
+            this.extractor.init(this.output);
+        }
+        this.output.setDrmInitData(this.drmInitData);
+        return defaultExtractorInput;
+    }
+
+    public static boolean shouldSpliceIn(@Nullable HlsMediaChunk hlsMediaChunk, Uri uri, HlsMediaPlaylist hlsMediaPlaylist, HlsChunkSource.SegmentBaseHolder segmentBaseHolder, long j10) {
+        if (hlsMediaChunk == null) {
+            return false;
+        }
+        if (uri.equals(hlsMediaChunk.playlistUrl) && hlsMediaChunk.loadCompleted) {
+            return false;
+        }
+        long j11 = j10 + segmentBaseHolder.segmentBase.relativeStartTimeUs;
+        if (!isIndependent(segmentBaseHolder, hlsMediaPlaylist) || j11 < hlsMediaChunk.endTimeUs) {
+            return true;
+        }
+        return false;
+    }
+
+    public void cancelLoad() {
+        this.loadCanceled = true;
+    }
+
+    public int getFirstSampleIndex(int i10) {
+        Assertions.checkState(!this.shouldSpliceIn);
+        if (i10 >= this.sampleQueueFirstSampleIndices.size()) {
+            return 0;
+        }
+        return this.sampleQueueFirstSampleIndices.get(i10).intValue();
+    }
+
+    public void init(HlsSampleStreamWrapper hlsSampleStreamWrapper, ImmutableList<Integer> immutableList) {
+        this.output = hlsSampleStreamWrapper;
+        this.sampleQueueFirstSampleIndices = immutableList;
+    }
+
+    public void invalidateExtractor() {
+        this.extractorInvalidated = true;
+    }
+
+    public boolean isLoadCompleted() {
+        return this.loadCompleted;
+    }
+
+    public boolean isPublished() {
+        return this.isPublished;
+    }
+
+    public void load() throws IOException {
+        HlsMediaChunkExtractor hlsMediaChunkExtractor;
+        Assertions.checkNotNull(this.output);
+        if (this.extractor == null && (hlsMediaChunkExtractor = this.previousExtractor) != null && hlsMediaChunkExtractor.isReusable()) {
+            this.extractor = this.previousExtractor;
+            this.initDataLoadRequired = false;
+        }
+        maybeLoadInitData();
+        if (!this.loadCanceled) {
+            if (!this.hasGapTag) {
+                loadMedia();
+            }
+            this.loadCompleted = !this.loadCanceled;
+        }
+    }
+
+    public void publish() {
+        this.isPublished = true;
+    }
+}

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:padding="5dp" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8dp" android:layout_marginRight="50dp">
+        <com.liveperson.infra.ui.view.ui.CustomTextView android:textSize="14sp" android:textColor="#123456" android:textColorLink="#123456" android:id="@+id/lpui_message_text" android:background="@drawable/lpinfra_ui_chat_bubble_start" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5dp" android:text="Hello Jasper!\10How can i help you today?" android:textIsSelectable="true" android:layerType="software" app:font_name="@string/custom_font_name_conversation_feed"/>
+        <com.liveperson.infra.ui.view.ui.CustomTextView android:textSize="12sp" android:textColor="#223344" android:id="@+id/lpui_message_timestamp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:layout_marginRight="7dp" android:text="10:10" android:layout_below="@+id/lpui_message_text" android:layout_alignLeft="@+id/lpui_message_text" app:font_name="@string/custom_font_name_conversation_feed"/>
+    </RelativeLayout>
+</RelativeLayout>

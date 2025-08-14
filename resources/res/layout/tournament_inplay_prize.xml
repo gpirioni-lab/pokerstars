@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@+id/prizesInfoLayout" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:id="@+id/prizepoolTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintLeft_toLeftOf="0" app:layout_constraintTop_toTopOf="0"/>
+        <TextView android:id="@+id/placesPaidTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintLeft_toLeftOf="0" app:layout_constraintTop_toBottomOf="@+id/prizepoolTitle"/>
+        <TextView android:id="@+id/paidOutTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintLeft_toLeftOf="0" app:layout_constraintTop_toBottomOf="@+id/placesPaidTitle"/>
+        <TextView android:id="@+id/prizepoolValue" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintRight_toRightOf="0" app:layout_constraintTop_toTopOf="@+id/prizepoolTitle"/>
+        <TextView android:id="@+id/placesPaidValue" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintRight_toRightOf="0" app:layout_constraintTop_toTopOf="@+id/placesPaidTitle"/>
+        <TextView android:id="@+id/paidOutValue" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintRight_toRightOf="0" app:layout_constraintTop_toTopOf="@+id/paidOutTitle"/>
+        <androidx.constraintlayout.widget.Group android:id="@+id/paidOutGroup" android:layout_width="wrap_content" android:layout_height="wrap_content" app:constraint_referenced_ids="paidOutTitle,paidOutValue"/>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</merge>

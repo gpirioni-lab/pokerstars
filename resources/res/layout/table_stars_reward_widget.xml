@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:layout_width="match_parent" android:layout_height="match_parent">
+    <com.pokerstars.casinog.views.MfLottieAnimationView android:id="@+id/chest_view" android:layout_width="match_parent" android:layout_height="match_parent" app:lottie_progress="1" app:lottie_rawRes="@raw/chest_animation"/>
+    <com.pokerstars.casinog.views.MfLottieAnimationView android:id="@+id/progress_view" android:layout_width="match_parent" android:layout_height="match_parent" app:lottie_rawRes="@raw/progress_bar_anim"/>
+    <TextView android:textSize="8sp" android:textColor="@color/white" android:gravity="center" android:id="@+id/tv_notif_count" android:background="@drawable/counter_badge" android:visibility="invisible" android:layout_width="12dp" android:layout_height="12dp" android:layout_alignParentEnd="true"/>
+</RelativeLayout>

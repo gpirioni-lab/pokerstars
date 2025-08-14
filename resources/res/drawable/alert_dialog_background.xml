@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<inset xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt"> android:insetLeft=&quot;16dp&quot;\10\9android:insetTop=&quot;16dp&quot;\10\9android:insetRight=&quot;16dp&quot;\10\9android:insetBottom=&quot;16dp&quot;&gt;
+    <shape android:shape="rectangle">
+        <corners android:radius="2dp"/>
+        <solid android:color="@color/lp_alert_dialog_background_color"/>
+        <stroke android:width="5dp" android:color="@color/lp_alert_dialog_background_color"/>
+    </shape>
+</inset>

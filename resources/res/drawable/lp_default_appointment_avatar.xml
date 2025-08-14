@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:height="46dp" android:width="46dp" android:viewportWidth="46" android:viewportHeight="46">
+    <path android:fillColor="@color/lp_default_appointment_avatar_fill_color" android:pathData="M32.5833,22.9998H23V32.5832H32.5833V22.9998ZM30.6667,1.9165V5.7498H15.3333V1.9165H11.5V5.7498H9.5833C7.4558,5.7498 5.7692,7.4748 5.7692,9.5832L5.75,36.4165C5.75,38.5248 7.4558,40.2498 9.5833,40.2498H36.4167C38.525,40.2498 40.25,38.5248 40.25,36.4165V9.5832C40.25,7.4748 38.525,5.7498 36.4167,5.7498H34.5V1.9165H30.6667ZM36.4167,36.4165H9.5833V15.3332H36.4167V36.4165Z" android:strokeAlpha="@dimen/lp_default_appointment_avatar_alpha" android:fillAlpha="@dimen/lp_default_appointment_avatar_alpha"/>
+</vector>

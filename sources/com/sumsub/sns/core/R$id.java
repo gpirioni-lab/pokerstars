@@ -1,0 +1,47 @@
+package com.sumsub.sns.core;
+
+public final class R$id {
+    public static final int design_bottom_sheet = 2131362414;
+    public static final int sns_bottom_sheet = 2131363963;
+    public static final int sns_button_close = 2131363967;
+    public static final int sns_button_option = 2131363968;
+    public static final int sns_checkgroup = 2131363972;
+    public static final int sns_data_bool = 2131363984;
+    public static final int sns_data_date = 2131363985;
+    public static final int sns_data_datetime = 2131363986;
+    public static final int sns_data_file = 2131363987;
+    public static final int sns_description = 2131363989;
+    public static final int sns_editor = 2131363997;
+    public static final int sns_editor_layout = 2131363998;
+    public static final int sns_end_icon = 2131364001;
+    public static final int sns_error = 2131364002;
+    public static final int sns_example = 2131364007;
+    public static final int sns_fragment_content = 2131364013;
+    public static final int sns_frame_border = 2131364015;
+    public static final int sns_frame_mask = 2131364016;
+    public static final int sns_guideline_end = 2131364019;
+    public static final int sns_guideline_start = 2131364020;
+    public static final int sns_item_end_icon = 2131364032;
+    public static final int sns_item_start_icon = 2131364033;
+    public static final int sns_item_subtitle = 2131364034;
+    public static final int sns_item_title = 2131364035;
+    public static final int sns_item_title_placeholder = 2131364036;
+    public static final int sns_label = 2131364037;
+    public static final int sns_list = 2131364038;
+    public static final int sns_phone = 2131364042;
+    public static final int sns_powered = 2131364050;
+    public static final int sns_primary_button = 2131364052;
+    public static final int sns_progress_bar = 2131364054;
+    public static final int sns_progress_bg = 2131364055;
+    public static final int sns_progress_text = 2131364056;
+    public static final int sns_radiogroup = 2131364057;
+    public static final int sns_secondary_button = 2131364064;
+    public static final int sns_start_icon = 2131364065;
+    public static final int sns_status_comment = 2131364067;
+    public static final int sns_status_icon = 2131364068;
+    public static final int sns_status_title = 2131364069;
+    public static final int sns_subtitle = 2131364071;
+    public static final int sns_text = 2131364072;
+    public static final int sns_title = 2131364073;
+    public static final int sns_toolbar = 2131364074;
+}

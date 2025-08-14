@@ -1,0 +1,4510 @@
+{
+  "poker-real-money-migration": {
+    "rows_poker_home": [
+      {
+        "visibility": "{dyn.brandMigrationMaintenanceEnabled}",
+        "uuid": "widget-lobby-image",
+        "style": "lobby-image-widget-style",
+        "data": {
+          "uri": {
+            "_KEY_": "{app.tablet_device}",
+            "false": "https://csapp.rationalcdn.com/common/maintenance-app/maintenance_wide.jpg",
+            "true": "https://csapp.rationalcdn.com/common/maintenance-app/maintenance_tablet.jpg"
+          }
+        }
+      },
+      {
+        "uuid": "widget-lobby-cell-divider",
+        "style": "poker-lobby-noline-divider-widget-style"
+      },
+      {
+        "footerSublicense": "{player.footerSublicenseVegas}",
+        "uuid": "widget-legal-footer",
+        "style": "legal-footer-poker-style"
+      }
+    ]
+  },
+  "poker-real-money": {
+    "rows_poker_home": [
+      {
+        "visibility": "{dyn.or=dyn.poker:ringGamesLobbyDown|dyn.poker:mainLobbyDown}",
+        "uuid": "widget-poker-lobby-warning",
+        "style": "warning-widget-style",
+        "title": {
+          "_KEY_": [
+            "{dyn.poker:ringGamesLobbyDown}",
+            "{dyn.poker:mainLobbyDown}"
+          ],
+          "*": "TXTMOB_Ring_Games_and_Tournaments_are_ELL",
+          "0": {
+            "_KEY_": "{dyn.poker:ringGamesLobbyDown}",
+            "*": "TXTMOB_Ring_Games_are_currently_not_a_ELL",
+            "0": "TXTMOB_Tournaments_are_currently_not__ELL"
+          }
+        },
+        "message": "TXTCLI_We_deal_millions_of_hands_per__ELL"
+      },
+      {
+        "visibility": [
+          "{static.brand:PS}",
+          "{dyn.hsp:ng-poker-promo-banner-disabled!}"
+        ],
+        "uuid": "widget-lobby-top-cell-web",
+        "style": "lobby-promo-web-widget-style",
+        "data": {
+          "zone": "POKERSTARSNGHOMETOP",
+          "topCell": [
+            "{static.license:DE!}",
+            "{app.isTopCellExcludedDevice!}"
+          ]
+        }
+      },
+      {
+        "visibility": [
+          "{static.brand:PS}"
+        ],
+        "uuid": "widget-lobby-cell-list",
+        "style": "pkr-lobby-horizontal-wide-icons-style",
+        "itemStyle": "pkr-list-launcher-widget-item-large-style",
+        "lbl": "{i18n.TXTMOB_Featured_by_XXPokerBrandXX}",
+        "detail": [
+          {
+            "visibility": "{dyn.count:poker-mttpowerpathsteps}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_powerpathsteps_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_powerpathsteps_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mttpowerpathsteps",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-mttpowerpathredeem}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_powerpathredeem_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_powerpathredeem_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mttpowerpathredeem",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-mttpreseason}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_preseason_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_preseason_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mttpreseason",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": [
+              "{static.license:USPA}",
+              "{dyn.count:poker-mttpacoop}"
+            ],
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_pacoop_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_pacoop_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mttpacoop",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-mttsundaymillionde}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_sm_de_sat_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_sm_de_sat_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mttsundaymillionde",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": [
+              "{dyn.count:poker-mttmicoop}"
+            ],
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_micoop_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_micoop_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mttmicoop",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": [
+              "{static.license:USMI|USNJ}",
+              "{dyn.count:poker-mttnjcoop}"
+            ],
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_njcoop_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_njcoop_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mttnjcoop",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-mttpascoop}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_pascoop_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_pascoop_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mttpascoop",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": [
+              "{dyn.count:poker-mttmiscoop}"
+            ],
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_miscoop_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_miscoop_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mttmiscoop",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": [
+              "{dyn.count:poker-mttnjscoop}"
+            ],
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_njscoop_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_njscoop_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mttnjscoop",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": [
+              "{dyn.count:poker-mttincoop}"
+            ],
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_incoop_{app.tds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_incoop_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mttincoop",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": [
+              "{dyn.count:poker-mttinscoop}"
+            ],
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_inscoop_{app.tds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_inscoop_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mttinscoop",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-mttpromo1}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_promo1_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_promo1_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mttpromo1",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-mttpromo2}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_promo2_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_promo2_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mttpromo2",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-mttpromo3}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_promo3_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_promo3_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mttpromo3",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-mttpromo4}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_promo4_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_promo4_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mttpromo4",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-mttpromo5}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_promo5_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_promo5_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mttpromo5",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-mttpromo6}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_promo6_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_promo6_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mttpromo6",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-mttpromo7}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_promo7_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_promo7_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mttpromo7",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-mttpromo8}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_promo8_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_promo8_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mttpromo8",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-mttpromo9}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_promo9_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_promo9_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mttpromo9",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-mttpromo10}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_promo10_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_promo10_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mttpromo10",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-mtteptonline}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_ept_online_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_ept_online_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mtteptonline",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-mttsecoop}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_secoop_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_secoop_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mttsecoop",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": [
+              "{dyn.count:poker-mtticoop}"
+            ],
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_icoop_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_icoop_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mtticoop",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-mttgalacticseries}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_galactic_series_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_galactic_series_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mttgalacticseries",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-mttwcoop}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_wcoop_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_wcoop_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mttwcoop",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-mttoncoop}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_oncoop_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_oncoop_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mttoncoop",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-mttwinterseries}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_winter_series_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_winter_series_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mttwinterseries",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-mttbountybuilderseries}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": {
+                "_KEY_": "{player.license}",
+                "*": "https://csapp.rationalcdn.com/pokerstars/ios/public/categories/pkr_branded_list_bounty_builder_series_{app.ds}.jpg",
+                "be": "https://csapp.rationalcdn.com/pokerstars/ios/public/categories/pkr_branded_list_bounty_builder_series_BE_{app.ds}.jpg"
+              },
+              "*": {
+                "_KEY_": "{player.license}",
+                "*": "https://csapp.rationalcdn.com/pokerstars/ios/public/categories/pkr_branded_list_bounty_builder_series_tall.jpg",
+                "be": "https://csapp.rationalcdn.com/pokerstars/ios/public/categories/pkr_branded_list_bounty_builder_series_BE_tall.jpg"
+              }
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mttbountybuilderseries",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-mttturboseries}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_turbo_series_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_turbo_series_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mttturboseries",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-mttmicromillions}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_micromillions_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_micromillions_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mttmicromillions",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-mttscoop}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_scoop_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_scoop_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mttscoop",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": [
+              "{dyn.count:poker-mttpspc}"
+            ],
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_pspc_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_pspc_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mttpspc",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": [
+              "{dyn.count:poker-mtt50_50_series}"
+            ],
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_50_50_series_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_50_50_series_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mtt50_50_series",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-mtthalf_price_sunday}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_half_price_sunday_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_half_price_sunday_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mtthalf_price_sunday",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": [
+              "{dyn.count:poker-mttko_sunday}"
+            ],
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_ko_sunday_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_ko_sunday_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mttko_sunday",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": [
+              "{dyn.count:poker-mttmicromillions_marathon}"
+            ],
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_micromillions_marathon_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_micromillions_marathon_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mttmicromillions_marathon",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-mttmidstake_madness}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_midstake_madness_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_midstake_madness_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mttmidstake_madness",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": [
+              "{dyn.count:poker-mtt30_30_ko}"
+            ],
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_30_30_ko_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_30_30_ko_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mtt30_30_ko",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-mtteptprague}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_ept_prague_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_ept_prague_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mtteptprague",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-mtteptmontecarlo}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_ept_monte_carlo_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_ept_monte_carlo_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mtteptmontecarlo",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-mtteptbarcelona}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": {
+                "_KEY_": "{player.license}",
+                "*": "https://csapp.rationalcdn.com/pokerstars/ios/public/categories/pkr_branded_list_ept_barcelona_{app.ds}.jpg",
+                "be": "https://csapp.rationalcdn.com/pokerstars/ios/public/categories/pkr_branded_list_ept_barcelona_BE_{app.ds}.jpg"
+              },
+              "*": {
+                "_KEY_": "{player.license}",
+                "*": "https://csapp.rationalcdn.com/pokerstars/ios/public/categories/pkr_branded_list_ept_barcelona_tall.jpg",
+                "be": "https://csapp.rationalcdn.com/pokerstars/ios/public/categories/pkr_branded_list_ept_barcelona_BE_tall.jpg"
+              }
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mtteptbarcelona",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-mtteptsochi}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_ept_sochi_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_ept_sochi_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mtteptsochi",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-mttukipt}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_ukipt_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_ukipt_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mttukipt",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-mttbsop}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_bsop_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_bsop_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mttbsop",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-mttlex_live}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_lex_live_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_lex_live_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mttlex_live",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-mttstadiumseries}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_stadium_series_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_stadium_series_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mttstadiumseries",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-mttsummerseries}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_summerseries_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_summerseries_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mttsummerseries",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-cashstealth}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_stealth_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_stealth_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-cashstealth",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": [
+              "{player.fusionVisible}",
+              "{dyn.count:poker-cashfusion}"
+            ],
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_fusion_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_fusion_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-cashfusion",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": [
+              "{player.showtimeHoldemVisible}",
+              "{dyn.count:poker-cashshowtimenlhe}"
+            ],
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_showtime_holdem_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_showtime_holdem_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-cashshowtimenlhe",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": [
+              "{player.showtimeOmahaVisible}",
+              "{dyn.count:poker-cashshowtimeplo}"
+            ],
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_showtime_omaha_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_showtime_omaha_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-cashshowtimeplo",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": [
+              "{player.splitHoldemVisible}",
+              "{dyn.count:poker-cashsplitnlhe}"
+            ],
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_split_holdem_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_split_holdem_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-cashsplitnlhe",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": [
+              "{player.splitOmahaVisible}",
+              "{dyn.count:poker-cashsplitplo}"
+            ],
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_split_omaha_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_split_omaha_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-cashsplitplo",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": [
+              "{player.deepWaterHoldemVisible}",
+              "{dyn.count:poker-cashdeepwaternlhe}"
+            ],
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_deep_water_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_deep_water_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-cashdeepwaternlhe",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": [
+              "{player.swapVisible}",
+              "{dyn.count:poker-cashswapnlhe}"
+            ],
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_swap_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_swap_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-cashswapnlhe",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": [
+              "{player.hgVisible}",
+              "{player.homeGamesAvailable}",
+              "{player.isLoggedIn}",
+              "{static.brand:PS}"
+            ],
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_home_games_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_home_games_tall.jpg"
+            },
+            "action": {
+              "_KEY_": "{player.withWebHomeGames}",
+              "0": {
+                "uuid": "action-lobby-show_all",
+                "d": "poker-homegames_all",
+                "presentationType": 1
+              },
+              "1": {
+                "uuid": "action-sn-show",
+                "d": "sn.homegames-web"
+              }
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-mttsunday}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_sunday_tournaments_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_sunday_tournaments_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mttsunday",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-mttwednesdaystorm}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_wednesday_storm_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_wednesday_storm_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mttwednesdaystorm",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-mttfridaynightfight}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_friday_night_fight_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_friday_night_fight_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mttfridaynightfight",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-mttdeepstacksaturday}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_deepstack_saturday_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_deepstack_saturday_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mttdeepstacksaturday",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-mttsupermonday}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_super_monday_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_super_monday_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mttsupermonday",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-mttsuperthursday}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_super_thursday_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_super_thursday_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mttsuperthursday",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-mttsaturday}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_saturday_line_up_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_saturday_line_up_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mttsaturday",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-mtthighrollers}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_high_rollers_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_high_rollers_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mtthighrollers",
+              "presentationType": 1
+            }
+          }
+        ]
+      },
+      {
+        "visibility": "{player.isLoggedIn}",
+        "uuid": "widget-lobby-cell-icons",
+        "catId": "poker-currentlyplaying_all",
+        "style": "pkr-lobby-horizontal-narrow-icons-style",
+        "mosaicRules": [
+          "4"
+        ],
+        "lbl": "{i18n.TXTCLI_My_Games}",
+        "detail": {
+          "title": "{i18n.TXTCLI_More}"
+        }
+      },
+      {
+        "visibility": [
+          "{player.casinoVisible}",
+          "{player.isLoggedIn}",
+          "{dyn.cbg:visible}"
+        ],
+        "uuid": "widget-lobby-sotd",
+        "style": "lobby-sotd-widget-style",
+        "lbl": "{l10n.sotd}"
+      },
+      {
+        "visibility": [
+          "{player.casinoVisible}",
+          "{player.isLoggedIn}",
+          "{dyn.cbg:visible_multi}"
+        ],
+        "uuid": "widget-lobby-sotd-multi",
+        "style": "lobby-icons-mosaic-square-style",
+        "catId": "sotd",
+        "mosaicRules": [
+          "2"
+        ],
+        "lbl": "{l10n.sotd}"
+      },
+      {
+        "visibility": [
+          "{player.isLoggedIn}",
+          "{static.brand:PS}"
+        ],
+        "uuid": "widget-lobby-cell-icons",
+        "catId": "poker-recentlyplayed_all",
+        "style": "pkr-lobby-horizontal-narrow-icons-style",
+        "mosaicRules": [
+          "4"
+        ],
+        "lbl": "{i18n.TXTMOB_Recently_Played}",
+        "detail": {
+          "title": "{i18n.TXTCLI_More}"
+        }
+      },
+      {
+        "visibility": [
+          "{player.isLoggedIn}",
+          "{static.brand:PS}"
+        ],
+        "uuid": "widget-lobby-cell-icons",
+        "catId": "poker-pppentries",
+        "style": "pkr-lobby-horizontal-narrow-icons-style",
+        "mosaicRules": [
+          "4"
+        ],
+        "lbl": "{i18n.TXTMOB_Games_in_Progress}",
+        "detail": {
+          "title": "{i18n.TXTCLI_More}"
+        }
+      },
+      {
+        "visibility": [
+          "{player.isLoggedIn}",
+          "{static.brand:PS}"
+        ],
+        "uuid": "widget-lobby-cell-icons",
+        "catId": "poker-allgamesfortickets",
+        "style": "pkr-lobby-horizontal-narrow-icons-style",
+        "mosaicRules": [
+          "4"
+        ],
+        "lbl": "{i18n.TXTMOB_Games_You_Have_Tickets_For}",
+        "detail": {
+          "title": "{i18n.TXTCLI_More}"
+        }
+      },
+      {
+        "visibility": [
+          "{player.hgVisible}",
+          "{player.homeGamesAvailable}",
+          "{player.isLoggedIn}",
+          "{static.brand:PS}"
+        ],
+        "uuid": "widget-lobby-cell-icons",
+        "catId": "poker-homegames_all",
+        "lbl": "{i18n.TXTCLI_Home_Games}",
+        "style": "pkr-lobby-horizontal-narrow-icons-style",
+        "mosaicRules": [
+          "4"
+        ],
+        "detail": {
+          "title": "{i18n.TXTCLI_More}"
+        }
+      },
+      {
+        "visibility": [
+          "{static.brand:PS}",
+          "{static.license:USNJ|USMI|IN!}"
+        ],
+        "uuid": "widget-lobby-cell-list",
+        "style": "pkr-lobby-horizontal-wide-icons-style",
+        "itemStyle": "pkr-list-launcher-widget-item-style",
+        "lbl": "{i18n.TXTCLI_Spin_X_Go}",
+        "detail": [
+          {
+            "visibility": "{dyn.count:poker-sagnlhe}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_spinandgo_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_spinandgo_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-sagnlhe",
+              "title": "{i18n.TXTCLI_Spin_X_Go}",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": [
+              "{player.sagFlashVisible}",
+              "{dyn.count:poker-sagflashnlhe}"
+            ],
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_spinandgo_flash_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_spinandgo_flash_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-sagflashnlhe",
+              "title": "{i18n.TXTMOB_Spin_X_Go_Flash}",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-sagmax}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_spinandgo_max_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_spinandgo_max_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-sagmax",
+              "title": "{i18n.TXTMOB_Spin_X_Go_Max}",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-sagomaha}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_spinandgo_omaha_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_spinandgo_omaha_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-sagomaha",
+              "title": "{i18n.TXTMOB_Omaha_Spin_X_Gos}",
+              "presentationType": 1
+            }
+          }
+        ]
+      },
+      {
+        "visibility": [
+          "{static.brand:PS}",
+          "{static.license:USNJ|USMI|IN}",
+          "{dyn.count:poker-sagnlhe}"
+        ],
+        "uuid": "widget-lobby-cell-icons",
+        "catId": "poker-sagnlhe",
+        "style": "pkr-lobby-horizontal-narrow-icons-style",
+        "mosaicRules": [
+          "4"
+        ],
+        "lbl": "{i18n.TXTCLI_Spin_X_Go}",
+        "detail": {
+          "title": "{i18n.TXTCLI_More}",
+          "primaryCat": true
+        }
+      },
+      {
+        "_comment_": "Because you played X",
+        "visibility": [
+          "{player.isLoggedIn}",
+          "{_.withRapid}",
+          "{dyn.hsp:ng-casino-rapid-2-poker-enabled}"
+        ],
+        "uuid": "widget-lobby-cell-icons",
+        "catId": "casino-rapid-2",
+        "style": "lobby-icons-mosaic-square-narrow-style",
+        "mosaicRules": [
+          "1"
+        ],
+        "detail": {
+          "title": "{i18n.TXTCLI_More+}"
+        }
+      },
+      {
+        "_comment_": "We think you'll like",
+        "visibility": [
+          "{player.isLoggedIn}",
+          "{_.withRapid}",
+          "{dyn.hsp:ng-casino-rapid-27-poker-enabled}"
+        ],
+        "uuid": "widget-lobby-cell-icons",
+        "catId": "casino-rapid-27",
+        "style": "lobby-icons-mosaic-square-narrow-style",
+        "mosaicRules": [
+          "1"
+        ],
+        "detail": {
+          "title": "{i18n.TXTMOB_See_All}"
+        }
+      },
+      {
+        "_comment_": "Top games in <country>",
+        "visibility": [
+          "{_.withRapid}",
+          "{dyn.hsp:ng-casino-rapid-19-poker-enabled}"
+        ],
+        "uuid": "widget-lobby-cell-icons",
+        "catId": "casino-rapid-19",
+        "style": "lobby-icons-mosaic-square-narrow-style",
+        "mosaicRules": [
+          "1"
+        ],
+        "detail": {
+          "title": "{i18n.TXTMOB_See_All}"
+        }
+      },
+      {
+        "_comment_": "Trending Now",
+        "visibility": [
+          "{player.isLoggedIn}",
+          "{_.withRapid}",
+          "{dyn.hsp:ng-casino-rapid-3-poker-enabled}"
+        ],
+        "uuid": "widget-lobby-cell-icons",
+        "catId": "casino-rapid-3",
+        "style": "lobby-icons-mosaic-square-narrow-style",
+        "mosaicRules": [
+          "1"
+        ],
+        "detail": {
+          "title": "{i18n.TXTMOB_See_All}"
+        }
+      },
+      {
+        "_comment_": "New for you",
+        "visibility": [
+          "{player.isLoggedIn}",
+          "{_.withRapid}",
+          "{dyn.hsp:ng-casino-rapid-25-poker-enabled}"
+        ],
+        "uuid": "widget-lobby-cell-icons",
+        "catId": "casino-rapid-25",
+        "style": "lobby-icons-mosaic-square-narrow-style",
+        "mosaicRules": [
+          "1"
+        ],
+        "detail": {
+          "title": "{i18n.TXTMOB_See_All}"
+        }
+      },
+      {
+        "visibility": [
+          "{static.brand:PS}"
+        ],
+        "uuid": "widget-lobby-cell-list",
+        "style": "pkr-lobby-horizontal-wide-icons-style",
+        "itemStyle": "pkr-list-launcher-widget-item-style",
+        "lbl": "{i18n.TXTCLI_Cash_Games}",
+        "detail": [
+          {
+            "visibility": "{dyn.count:poker-cashnlhe}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_nl_holdem_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_nl_holdem_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-cashnlhe",
+              "title": "NL Hold'em",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-cashzoomnlhe}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_zoom_holdem_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_zoom_holdem_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-cashzoomnlhe",
+              "title": "NL Hold'em Zoom",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-cash6plusnlhe}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_6plus_holdem_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_6plus_holdem_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-cash6plusnlhe",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-cashplo}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_pl_omaha_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_pl_omaha_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-cashplo",
+              "title": "{i18n.TXTMOB_Pot_Limit_Omaha}",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-cashzoomplo}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_zoom_omaha_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_zoom_omaha_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-cashzoomplo",
+              "title": "Zoom {i18n.TXTMOB_Pot_Limit_Omaha}",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": [
+              "{player.tempestVisible}",
+              "{dyn.count:poker-cashtempestnlhe}"
+            ],
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_tempest_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_tempest_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-cashtempestnlhe",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-cashnlheeur}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_eur_cash_games_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_eur_cash_games_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-cashnlheeur",
+              "title": "EUR Cash Games",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-cashnlhegbp}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_gbp_cash_games_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_gbp_cash_games_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-cashnlhegbp",
+              "title": "GBP Cash Games",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-cashflhe}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_limit_holdem_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_limit_holdem_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-cashflhe",
+              "title": "Limit Hold'em",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-cashnlo}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_no_limit_omaha_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_no_limit_omaha_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-cashnlo",
+              "title": "NL Omaha",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-cash6cardplo}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_pl_6_card_omaha_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_pl_6_card_omaha_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-cash6cardplo",
+              "title": "6-Card PLO",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-cash5cardomaha}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_5_card_omaha_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_5_card_omaha_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-cash5cardomaha",
+              "title": "5 Card Omaha",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-cash5cardomahahilo}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_5_card_omaha_hi_lo_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_5_card_omaha_hi_lo_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-cash5cardomahahilo",
+              "title": "5 Card Omaha Hi/Lo",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-cashomahahilo}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_omaha_high_low_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_omaha_high_low_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-cashomahahilo",
+              "title": "Omaha Hi/Lo",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-cashcourchevel}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_courchevel_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_courchevel_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-cashcourchevel",
+              "title": "Courchevel",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-cashcourchevelhilo}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_courchevel_hi_lo_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_courchevel_hi_lo_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-cashcourchevelhilo",
+              "title": "Courchevel Hi/Lo",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-cashstud}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_7_card_stud_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_7_card_stud_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-cashstud",
+              "title": "7 Card Stud",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-cashstudhilo}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_7_card_stud_hi_lo_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_7_card_stud_hi_lo_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-cashstudhilo",
+              "title": "7 Card Stud Hi/Lo",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-cashrazz}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_razz_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_razz_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-cashrazz",
+              "title": "Razz",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-cash5carddraw}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_5card_draw_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_5card_draw_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-cash5carddraw",
+              "title": "5 Card Draw",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-cash27singledraw}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_27single_draw_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_27single_draw_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-cash27singledraw",
+              "title": "2-7 Single Draw",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-cash27tripledraw}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_27triple_draw_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_27triple_draw_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-cash27tripledraw",
+              "title": "2-7 Triple Draw",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-cash8game}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_8game_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_8game_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-cash8game",
+              "title": "8-Game",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-cashhorse}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_horse_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_horse_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-cashhorse",
+              "title": "Horse",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-cashnlheplo}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_nlhe-plo_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_nlhe-plo_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-cashnlheplo",
+              "title": "NLHE/PLO Mix",
+              "presentationType": 1
+            }
+          }
+        ]
+      },
+      {
+        "visibility": [
+          "{static.brand:PS}"
+        ],
+        "uuid": "widget-lobby-cell-list",
+        "style": "pkr-lobby-horizontal-wide-icons-style",
+        "itemStyle": "pkr-list-launcher-widget-item-style",
+        "lbl": "{i18n.TXTCLI_Sit_X_Go}",
+        "detail": [
+          {
+            "visibility": "{dyn.count:poker-sngsingletablenlhe}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_single_table_sitngos_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_single_table_sitngos_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-sngsingletablenlhe",
+              "title": "Single Table Sit and Go's",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-sngko}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_knockout_poker_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_knockout_poker_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-sngko",
+              "title": "Knockout Poker",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": [
+              "{player.progressiveVisible}",
+              "{dyn.poker:mainLobbyDown!}"
+            ],
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{cfg.withPPPKickOffPromoImages}",
+              "true": {
+                "_KEY_": "{app.phone_device}",
+                "0": "{cfg.cdnpoker}/categories/pkr_branded_list{dyn.ppp_promo_uri_neymar}_kick_off_{app.ds}.jpg",
+                "*": "{cfg.cdnpoker}/categories/pkr_branded_list{dyn.ppp_promo_uri_neymar}_kick_off_tall.jpg"
+              },
+              "*": {
+                "_KEY_": "{app.phone_device}",
+                "0": "{cfg.cdnpoker}/categories/pkr_branded_list_grand_tour_{app.ds}{cfg.ppp_promo_uri_suffix}.jpg",
+                "*": "{cfg.cdnpoker}/categories/pkr_branded_list_grand_tour_tall{cfg.ppp_promo_uri_suffix}.jpg"
+              }
+            },
+            "action": {
+              "uuid": "action-sn-show",
+              "d": "sn.poker-progressive",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-sngmultitablenlhe}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_multi_table_sitngos_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_multi_table_sitngos_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-sngmultitablenlhe",
+              "title": "Multi Table Sit and Go's",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-sngheadsupnlhe}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_heads_up_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_heads_up_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-sngheadsupnlhe",
+              "title": "Heads Up Sit and Go's",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-sngplo}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_pl_omaha_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_pl_omaha_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-sngplo",
+              "title": "Pot Limit Omaha Sit and Go's",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-sngsatellites}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_satellite_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_satellite_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-sngsatellites",
+              "title": "Sit & Go Satellites",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-sngfifty50}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_fifty_50_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_fifty_50_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-sngfifty50",
+              "title": "No Limit Hold'em - Fifty50",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-sngomaha}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_omaha_games_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_omaha_games_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-sngomaha",
+              "title": "Omaha Games",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-sngstudall}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_stud_games_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_stud_games_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-sngstudall",
+              "title": "Stud Games",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-sngdrawall}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_draw_games_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_draw_games_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-sngdrawall",
+              "title": "Draw Games",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-sngmixed}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_mixed_games_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_mixed_games_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-sngmixed",
+              "title": "Mixed Games",
+              "presentationType": 1
+            }
+          }
+        ]
+      },
+      {
+        "visibility": [
+          "{dyn.hsp:ng_power_path}",
+          "{cfg.withPowerPath}"
+        ],
+        "uuid": "widget-lobby-cell-list",
+        "style": "pkr-lobby-vertical-icons-style",
+        "itemStyle": "pkr-list-launcher-widget-narrow-item-style",
+        "lbl": "Power Path",
+        "detail": [
+          {
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.tablet_device}",
+              "0": "https://csapp.rationalcdn.com/pokerstars/ios/public/categories/pkr_branded_list_powerpath_wide.jpg",
+              "*": "https://csapp.rationalcdn.com/pokerstars/ios/public/categories/pkr_branded_list_powerpath_tablet.jpg"
+            },
+            "action": {
+              "uuid": "action-sn-show",
+              "d": "sn.poker-powerpath",
+              "presentationType": 1
+            }
+          }
+        ]
+      },
+      {
+        "visibility": [
+          "{static.brand:PS}",
+          "{player.progressiveVisible}",
+          "{dyn.poker:mainLobbyDown!}"
+        ],
+        "uuid": "widget-lobby-cell-list",
+        "style": "pkr-lobby-vertical-icons-style",
+        "itemStyle": "pkr-list-launcher-widget-narrow-item-style",
+        "lbl": {
+          "_KEY_": "{cfg.withPPPKickOffPromoImages}",
+          "1": "{i18n.TXTCLI_Kick_Off}",
+          "0": {
+            "_KEY_": "{player.license}",
+            "*": "{i18n.TXTHHY_Grand_Tour}",
+            "fr": "{i18n.TXTCLI_La_Course}"
+          }
+        },
+        "detail": [
+          {
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list{dyn.ppp_promo_uri_neymar}_kick_off_wide.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list{dyn.ppp_promo_uri_neymar}_kick_off_tablet.jpg"
+            },
+            "action": {
+              "uuid": "action-sn-show",
+              "d": "sn.poker-progressive",
+              "presentationType": 1
+            }
+          }
+        ]
+      },
+      {
+        "visibility": [
+          "{static.brand:PS}"
+        ],
+        "uuid": "widget-lobby-cell-list",
+        "style": "pkr-lobby-horizontal-wide-icons-style",
+        "itemStyle": "pkr-list-launcher-widget-item-style",
+        "lbl": "{i18n.TXTCLI_Tournaments}",
+        "detail": [
+          {
+            "visibility": "{dyn.count:poker-mttupcoming}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_upcoming_tournaments_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_upcoming_tournaments_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mttupcoming",
+              "title": "{i18n.TXTMOB_Upcoming_Tournaments}",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-mttoncoop}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_oncoop_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_oncoop_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mttoncoop",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-mttsundaymillionde}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_sm_de_sat_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_sm_de_sat_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mttsundaymillionde",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-mttpreseason}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_preseason_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_preseason_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mttpreseason",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": [
+              "{static.license:USPA}",
+              "{dyn.count:poker-mttpacoop}"
+            ],
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_pacoop_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_pacoop_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mttpacoop",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": [
+              "{dyn.count:poker-mttmicoop}"
+            ],
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_micoop_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_micoop_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mttmicoop",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": [
+              "{static.license:USMI|USNJ}",
+              "{dyn.count:poker-mttnjcoop}"
+            ],
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_njcoop_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_njcoop_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mttnjcoop",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-mttpascoop}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_pascoop_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_pascoop_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mttpascoop",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": [
+              "{dyn.count:poker-mttmiscoop}"
+            ],
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_miscoop_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_miscoop_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mttmiscoop",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": [
+              "{dyn.count:poker-mttnjscoop}"
+            ],
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_njscoop_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_njscoop_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mttnjscoop",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-mtthalf_price_sunday}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_half_price_sunday_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_half_price_sunday_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mtthalf_price_sunday",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-mtt50_50_series}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_50_50_series_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_50_50_series_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mtt50_50_series",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": [
+              "{dyn.count:poker-mttko_sunday}"
+            ],
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_ko_sunday_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_ko_sunday_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mttko_sunday",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-mttbsop}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_bsop_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_bsop_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mttbsop",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": [
+              "{dyn.count:poker-mttmicromillions_marathon}"
+            ],
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_list_micro_marathon_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_list_micro_marathon_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mttmicromillions_marathon",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-mttmidstake_madness}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_midstake_madness_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_midstake_madness_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mttmidstake_madness",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": [
+              "{dyn.count:poker-mtt30_30_ko}"
+            ],
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_30_30_ko_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_30_30_ko_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mtt30_30_ko",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-mttpspc}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_pspc_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_pspc_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mttpspc",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-mttwednesdaystorm}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_wednesday_storm_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_wednesday_storm_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mttwednesdaystorm",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-mttfridaynightfight}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_friday_night_fight_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_friday_night_fight_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mttfridaynightfight",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-mttdeepstacksaturday}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_deepstack_saturday_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_deepstack_saturday_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mttdeepstacksaturday",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-mttfeatured}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_daily_specials_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_daily_specials_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mttfeatured",
+              "title": "Daily Specials",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-mttko}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_knockout_poker_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_knockout_poker_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mttko",
+              "title": "Knockout Poker",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-mttsatellites}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_satellite_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_satellite_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mttsatellites",
+              "title": "{i18n.TXTCLI_Satellites}",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-mtthighrollerclub}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_high_roller_club_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_high_roller_club_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mtthighrollerclub",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-mttlex_live}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_lex_live_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_lex_live_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mttlex_live",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-mtteptmontecarlo}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_ept_monte_carlo_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_ept_monte_carlo_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mtteptmontecarlo",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-mtteptbarcelona}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_ept_barcelona_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_ept_barcelona_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mtteptbarcelona",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-mttukipt}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_ukipt_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_ukipt_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mttukipt",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-mttlivesatellite}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_satellite_live_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_satellite_live_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mttlivesatellite",
+              "presentationType": 1
+            }
+          }
+        ]
+      },
+      {
+        "visibility": "{static.brand:PS!}",
+        "uuid": "widget-lobby-cell-icons",
+        "catId": "poker-sagnlhe",
+        "style": "pkr-lobby-horizontal-narrow-icons-style",
+        "mosaicRules": [
+          "4"
+        ],
+        "detail": {
+          "title": "{i18n.TXTCLI_More}"
+        }
+      },
+      {
+        "visibility": "{static.brand:PS!}",
+        "uuid": "widget-lobby-cell-icons",
+        "catId": "poker-sagflashnlhe",
+        "style": "pkr-lobby-horizontal-narrow-icons-style",
+        "mosaicRules": [
+          "4"
+        ],
+        "detail": {
+          "title": "{i18n.TXTCLI_More}"
+        }
+      },
+      {
+        "visibility": "{static.brand:PS!}",
+        "uuid": "widget-lobby-cell-icons",
+        "catId": "poker-mttstartingsoon",
+        "style": "pkr-lobby-horizontal-narrow-icons-style",
+        "mosaicRules": [
+          "4"
+        ],
+        "detail": {
+          "title": "{i18n.TXTCLI_More}"
+        }
+      },
+      {
+        "visibility": "{static.brand:PS!}",
+        "uuid": "widget-lobby-cell-icons",
+        "catId": "poker-sagmax",
+        "style": "pkr-lobby-horizontal-narrow-icons-style",
+        "mosaicRules": [
+          "4"
+        ],
+        "detail": {
+          "title": "{i18n.TXTCLI_More}"
+        }
+      },
+      {
+        "visibility": "{static.brand:PS!}",
+        "uuid": "widget-lobby-cell-icons",
+        "catId": "poker-sngsingletablenlhe",
+        "style": "pkr-lobby-horizontal-narrow-icons-style",
+        "mosaicRules": [
+          "4"
+        ],
+        "detail": {
+          "title": "{i18n.TXTCLI_More}"
+        }
+      },
+      {
+        "visibility": "{static.brand:PS!}",
+        "uuid": "widget-lobby-cell-icons",
+        "catId": "poker-sngko",
+        "style": "pkr-lobby-horizontal-narrow-icons-style",
+        "mosaicRules": [
+          "4"
+        ],
+        "detail": {
+          "title": "{i18n.TXTCLI_More}"
+        }
+      },
+      {
+        "visibility": "{static.brand:PS!}",
+        "uuid": "widget-lobby-cell-icons",
+        "catId": "poker-sngplo",
+        "style": "pkr-lobby-horizontal-narrow-icons-style",
+        "mosaicRules": [
+          "4"
+        ],
+        "detail": {
+          "title": "{i18n.TXTCLI_More}"
+        }
+      },
+      {
+        "visibility": "{static.brand:PS!}",
+        "uuid": "widget-lobby-cell-icons",
+        "catId": "poker-sngmultitablenlhe",
+        "style": "pkr-lobby-horizontal-narrow-icons-style",
+        "mosaicRules": [
+          "4"
+        ],
+        "detail": {
+          "title": "{i18n.TXTCLI_More}"
+        }
+      },
+      {
+        "visibility": [
+          "{static.brand:PS}",
+          "{static.license:USPA|USNJ}",
+          "{player.casinoLiveGamesVisible}",
+          "{spec.mid}"
+        ],
+        "uuid": "widget-lobby-cell-icons",
+        "catId": "live_dealer",
+        "style": "poster-icons-cell-style",
+        "mosaicRules": [
+          "6"
+        ],
+        "lbl": "{i18n.TXTCLI_Live_Casino}",
+        "detail": {
+          "title": "{i18n.TXTCLI_More+}",
+          "design": "{cfg.live_casino_tile_design}"
+        }
+      },
+      {
+        "visibility": [
+          "{static.brand:PS}",
+          "{static.license:USPA|USNJ}"
+        ],
+        "uuid": "widget-lobby-cell-icons",
+        "catId": "slots",
+        "style": "lobby-icons-mosaic-square-style",
+        "mosaicRules": [
+          "1",
+          "211",
+          "112",
+          "1"
+        ],
+        "lbl": "{l10n.slots}",
+        "detail": {
+          "title": "{i18n.TXTCLI_More+}"
+        }
+      },
+      {
+        "visibility": [
+          "{static.brand:PS}",
+          "{static.license:USPA|USNJ}",
+          "{spec.mid}"
+        ],
+        "uuid": "widget-lobby-cell-icons",
+        "catId": "table_games",
+        "style": "lobby-icons-mosaic-square-style",
+        "mosaicRules": [
+          "1"
+        ],
+        "lbl": "{l10n.table_games}",
+        "detail": {
+          "title": "{i18n.TXTCLI_More+}"
+        }
+      },
+      {
+        "visibility": [
+          "{static.brand:PS}",
+          "{static.license:USPA|USNJ}",
+          "{player.casinoLiveGamesVisible}",
+          "{spec.mid}"
+        ],
+        "uuid": "widget-lobby-cell-icons",
+        "catId": "live_dealer",
+        "style": {
+          "_KEY_": "{cfg.live_casino_tile_design}",
+          "live_casino": "lobby-icons-mosaic-square-live-casino-style",
+          "*": "lobby-icons-mosaic-square-style"
+        },
+        "mosaicRules": {
+          "_KEY_": "{cfg.live_casino_tile_design}",
+          "live_casino": [
+            "6"
+          ],
+          "*": [
+            "22"
+          ]
+        },
+        "lbl": "{i18n.TXTCLI_Live_Casino}",
+        "detail": {
+          "title": "{i18n.TXTCLI_More+}",
+          "design": "{cfg.live_casino_tile_design}"
+        }
+      },
+      {
+        "uuid": "widget-lobby-cell-divider",
+        "style": "poker-lobby-noline-divider-widget-style"
+      },
+      {
+        "footerSublicense": "{player.footerSublicenseVegas}",
+        "uuid": "widget-legal-footer",
+        "style": "legal-footer-poker-style"
+      }
+    ],
+    "rows_poker_home_sng": [],
+    "rows_poker_home_cash": [],
+    "rows_poker_home_newplayer": [],
+    "rows_poker_cashgames": [],
+    "rows_poker_sitngo": [],
+    "rows_poker_tournaments": [],
+    "rows_poker_launcher": [],
+    "rows_poker_branded_suggested": [
+      {
+        "uuid": "widget-lobby-cell-icons",
+        "catId": "poker-mttupcoming",
+        "style": "pkr-lobby-vertical-icons-noheader-style",
+        "mosaicRules": [
+          "4"
+        ]
+      },
+      {
+        "uuid": "widget-lobby-cell-divider",
+        "style": "game-root-noline-divider-widget-style"
+      },
+      {
+        "footerSublicense": "{player.footerSublicenseVegas}",
+        "uuid": "widget-legal-footer",
+        "style": "legal-footer-poker-style"
+      }
+    ],
+    "rows_poker_branded_starting_soon": [
+      {
+        "uuid": "widget-lobby-cell-icons",
+        "catId": "poker-mttupcoming",
+        "style": "pkr-lobby-vertical-icons-noheader-style",
+        "mosaicRules": [
+          "4"
+        ]
+      },
+      {
+        "uuid": "widget-lobby-cell-divider",
+        "style": "game-root-noline-divider-widget-style"
+      },
+      {
+        "footerSublicense": "{player.footerSublicenseVegas}",
+        "uuid": "widget-legal-footer",
+        "style": "legal-footer-poker-style"
+      }
+    ],
+    "rows_casino_launcher": [
+      {
+        "uuid": "widget-lobby-cell-icons",
+        "catId": "my_games",
+        "style": "lobby-icons-mosaic-square-narrow-style",
+        "mosaicRules": [
+          "1"
+        ],
+        "lbl": "{l10n.recently_played}",
+        "detail": {}
+      },
+      {
+        "uuid": "widget-lobby-cell-icons",
+        "catId": "free_spin_bonuses",
+        "style": "lobby-icons-mosaic-square-narrow-style",
+        "mosaicRules": [
+          "1"
+        ],
+        "lbl": "{l10n.free_spin_bonuses}",
+        "detail": {}
+      },
+      {
+        "uuid": "widget-lobby-cell-icons",
+        "catId": "live_dealer",
+        "style": "lobby-icons-mosaic-square-narrow-style",
+        "mosaicRules": [
+          "1"
+        ],
+        "lbl": "{i18n.TXTCLI_Live_Casino}",
+        "detail": {
+          "design": "{cfg.live_casino_tile_design}"
+        }
+      },
+      {
+        "uuid": "widget-lobby-cell-icons",
+        "catId": "slots",
+        "style": "lobby-icons-mosaic-square-narrow-style",
+        "mosaicRules": [
+          "1"
+        ],
+        "lbl": "{l10n.slots}",
+        "detail": {}
+      },
+      {
+        "uuid": "widget-lobby-cell-icons",
+        "catId": "jackpot_games",
+        "style": "lobby-icons-mosaic-square-narrow-style",
+        "lbl": "{l10n.jackpot_games}",
+        "mosaicRules": [
+          "1"
+        ],
+        "detail": {}
+      },
+      {
+        "uuid": "widget-lobby-cell-icons",
+        "catId": "live_dealer",
+        "style": {
+          "_KEY_": "{cfg.live_casino_tile_design}",
+          "live_casino": "lobby-icons-mosaic-square-live-casino-style",
+          "*": "lobby-icons-mosaic-square-style"
+        },
+        "mosaicRules": {
+          "_KEY_": "{cfg.live_casino_tile_design}",
+          "live_casino": [
+            "6"
+          ],
+          "*": [
+            "1"
+          ]
+        },
+        "lbl": "{i18n.TXTCLI_Live_Casino}",
+        "detail": {
+          "design": "{cfg.live_casino_tile_design}"
+        }
+      },
+      {
+        "uuid": "widget-lobby-cell-icons",
+        "catId": "table_games",
+        "style": "lobby-icons-mosaic-square-narrow-style",
+        "mosaicRules": [
+          "1"
+        ],
+        "lbl": "{l10n.table_games}",
+        "detail": {}
+      },
+      {
+        "uuid": "widget-lobby-cell-divider",
+        "style": "game-root-noline-divider-widget-style"
+      }
+    ],
+    "rows_custom_launcher": [
+      {
+        "visibility": [
+          "{player.isLoggedIn}",
+          "{static.brand:PS}"
+        ],
+        "uuid": "widget-lobby-cell-icons",
+        "catId": "poker-recentlyplayed_all",
+        "style": "pkr-lobby-horizontal-icons-style",
+        "mosaicRules": [
+          "4"
+        ],
+        "lbl": "{i18n.TXTMOB_Recently_played_games}",
+        "detail": {
+          "everything": true
+        }
+      },
+      {
+        "visibility": [
+          "{player.isLoggedIn}",
+          "{static.brand:PS}"
+        ],
+        "uuid": "widget-lobby-cell-icons",
+        "catId": "poker-mttstartingsoon",
+        "style": "pkr-lobby-horizontal-icons-style",
+        "mosaicRules": [
+          "4"
+        ],
+        "lbl": "{i18n.TXTCLI_Starting_Soon}",
+        "detail": {
+          "everything": true
+        }
+      },
+      {
+        "visibility": [
+          "{player.isLoggedIn}",
+          "{static.brand:PS}"
+        ],
+        "uuid": "widget-lobby-cell-icons",
+        "catId": "poker-allgamesfortickets",
+        "style": "pkr-lobby-horizontal-icons-style",
+        "mosaicRules": [
+          "4"
+        ],
+        "lbl": "{i18n.TXTMOB_Games_You_Have_Tickets_For}",
+        "detail": {
+          "everything": true
+        }
+      },
+      {
+        "visibility": [
+          "{player.isLoggedIn}",
+          "{static.brand:PS}"
+        ],
+        "uuid": "widget-lobby-cell-icons",
+        "catId": "poker-pppentries",
+        "style": "pkr-lobby-horizontal-icons-style",
+        "mosaicRules": [
+          "4"
+        ],
+        "lbl": "{i18n.TXTMOB_Games_in_Progress}",
+        "detail": {
+          "everything": true
+        }
+      },
+      {
+        "visibility": [
+          "{app.phone_device}",
+          "{static.brand:PS!}"
+        ],
+        "uuid": "widget-lobby-cell-icons",
+        "catId": "poker-sngnlhe",
+        "style": "pkr-lobby-horizontal-icons-style",
+        "mosaicRules": [
+          "4"
+        ],
+        "lbl": "{i18n.TXTMOB_HoldXem_Sit_X_Gos}",
+        "detail": {
+          "primaryCat": true
+        }
+      },
+      {
+        "visibility": [
+          "{app.tablet_device}",
+          "{static.brand:PS!}"
+        ],
+        "uuid": "widget-lobby-cell-icons",
+        "catId": "poker-sngnlhe",
+        "style": "pkr-lobby-horizontal-icons-style",
+        "mosaicRules": [
+          "4"
+        ],
+        "lbl": "{i18n.TXTMOB_HoldXem_Sit_X_Gos}",
+        "detail": {
+          "primaryCat": true
+        }
+      },
+      {
+        "visibility": [
+          "{app.phone_device}",
+          "{static.brand:PS!}"
+        ],
+        "uuid": "widget-lobby-cell-icons",
+        "catId": "poker-sngplo",
+        "style": "pkr-lobby-horizontal-icons-style",
+        "mosaicRules": [
+          "4"
+        ],
+        "lbl": "{i18n.TXTMOB_Pot_Limit_Omaha}",
+        "detail": {
+          "primaryCat": true
+        }
+      },
+      {
+        "visibility": [
+          "{app.tablet_device}",
+          "{static.brand:PS!}"
+        ],
+        "uuid": "widget-lobby-cell-icons",
+        "catId": "poker-sngplo",
+        "style": "pkr-lobby-horizontal-icons-style",
+        "mosaicRules": [
+          "4"
+        ],
+        "lbl": "{i18n.TXTMOB_Pot_Limit_Omaha}",
+        "detail": {
+          "primaryCat": true
+        }
+      },
+      {
+        "visibility": [
+          "{app.phone_device}",
+          "{static.brand:PS!}"
+        ],
+        "uuid": "widget-lobby-cell-icons",
+        "catId": "poker-sngheadsup",
+        "style": "pkr-lobby-horizontal-icons-style",
+        "mosaicRules": [
+          "4"
+        ],
+        "lbl": "{i18n.TXTMOB_HEADS_UP}",
+        "detail": {
+          "primaryCat": true
+        }
+      },
+      {
+        "visibility": [
+          "{app.tablet_device}",
+          "{static.brand:PS!}"
+        ],
+        "uuid": "widget-lobby-cell-icons",
+        "catId": "poker-sngheadsup",
+        "style": "pkr-lobby-horizontal-icons-style",
+        "mosaicRules": [
+          "4"
+        ],
+        "lbl": "{i18n.TXTMOB_HEADS_UP}",
+        "detail": {
+          "primaryCat": true
+        }
+      },
+      {
+        "uuid": "widget-lobby-cell-divider",
+        "style": "game-root-noline-divider-widget-style"
+      }
+    ]
+  },
+  "poker-play-money": {
+    "rows_poker_home": [
+      {
+        "visibility": "{dyn.or=dyn.poker:ringGamesLobbyDown|dyn.poker:mainLobbyDown}",
+        "uuid": "widget-poker-lobby-warning",
+        "style": "warning-widget-style",
+        "title": {
+          "_KEY_": [
+            "{dyn.poker:ringGamesLobbyDown}",
+            "{dyn.poker:mainLobbyDown}"
+          ],
+          "*": "TXTMOB_Ring_Games_and_Tournaments_are_ELL",
+          "0": {
+            "_KEY_": "{dyn.poker:ringGamesLobbyDown}",
+            "*": "TXTMOB_Ring_Games_are_currently_not_a_ELL",
+            "0": "TXTMOB_Tournaments_are_currently_not__ELL"
+          }
+        },
+        "message": "TXTCLI_We_deal_millions_of_hands_per__ELL"
+      },
+      {
+        "visibility": [
+          "{static.license:NET}",
+          "{dyn.hsp:ng-poker-promo-banner-disabled!}"
+        ],
+        "uuid": "widget-lobby-top-cell-web",
+        "style": "lobby-promo-web-widget-style",
+        "data": {
+          "zone": "POKERSTARSNGHOMETOP",
+          "topCell": [
+            "{static.license:DE!}",
+            "{app.isTopCellExcludedDevice!}"
+          ]
+        }
+      },
+      {
+        "visibility": [
+          "{static.brand:PS}",
+          "{static.license:NET}"
+        ],
+        "uuid": "widget-lobby-cell-list",
+        "style": "pkr-lobby-horizontal-wide-icons-style",
+        "itemStyle": "pkr-list-launcher-widget-item-large-style",
+        "lbl": "{i18n.TXTMOB_Featured_by_XXPokerBrandXX}",
+        "detail": [
+          {
+            "visibility": "{dyn.count:poker-mttpowerpathsteps}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_powerpathsteps_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_powerpathsteps_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mttpowerpathsteps",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-mttpowerpathredeem}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_powerpathredeem_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_powerpathredeem_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mttpowerpathredeem",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-mttpromo1}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_promo1_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_promo1_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mttpromo1",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-mttpromo2}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_promo2_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_promo2_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mttpromo2",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-mttpromo3}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_promo3_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_promo3_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mttpromo3",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-mttpromo4}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_promo4_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_promo4_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mttpromo4",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-mttpromo5}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_promo5_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_promo5_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mttpromo5",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-mttpromo6}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_promo6_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_promo6_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mttpromo6",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-mttpromo7}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_promo7_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_promo7_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mttpromo7",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-mttpromo8}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_promo8_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_promo8_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mttpromo8",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-mttpromo9}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_promo9_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_promo9_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mttpromo9",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-mttpromo10}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_promo10_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_promo10_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-mttpromo10",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-pff-sagnlhe}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_spinandgo_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_spinandgo_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-pff-sagnlhe",
+              "title": "{i18n.TXTCLI_Spin_X_Go}",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-pff-mttsundaybillion}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_sunday_billion_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_sunday_billion_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-pff-mttsundaybillion",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-pff-mttwednesdaystorm}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_wednesday_storm_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_wednesday_storm_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-pff-mttwednesdaystorm",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-pff-mttfridaynightfight}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_friday_night_fight_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_friday_night_fight_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-pff-mttfridaynightfight",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-pff-mttdeepstacksaturday}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_deepstack_saturday_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_deepstack_saturday_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-pff-mttdeepstacksaturday",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": [
+              "{player.hgVisible}",
+              "{player.homeGamesAvailable}",
+              "{player.isLoggedIn}"
+            ],
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_home_games_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_home_games_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-homegames_all",
+              "presentationType": 1
+            }
+          }
+        ]
+      },
+      {
+        "visibility": "{player.isLoggedIn}",
+        "uuid": "widget-lobby-cell-icons",
+        "catId": "poker-currentlyplaying_all",
+        "style": "pkr-lobby-horizontal-narrow-icons-style",
+        "mosaicRules": [
+          "4"
+        ],
+        "lbl": "{i18n.TXTCLI_My_Games}",
+        "detail": {
+          "title": "{i18n.TXTCLI_More}"
+        }
+      },
+      {
+        "visibility": [
+          "{player.isLoggedIn}",
+          "{static.brand:PS}"
+        ],
+        "uuid": "widget-lobby-cell-icons",
+        "catId": "poker-recentlyplayed_all",
+        "style": "pkr-lobby-horizontal-narrow-icons-style",
+        "mosaicRules": [
+          "4"
+        ],
+        "lbl": "{i18n.TXTMOB_Recently_Played}",
+        "detail": {
+          "title": "{i18n.TXTCLI_More}"
+        }
+      },
+      {
+        "visibility": [
+          "{player.isLoggedIn}",
+          "{static.brand:PS}"
+        ],
+        "uuid": "widget-lobby-cell-icons",
+        "catId": "poker-pppentries",
+        "style": "pkr-lobby-horizontal-narrow-icons-style",
+        "mosaicRules": [
+          "4"
+        ],
+        "lbl": "{i18n.TXTMOB_Games_in_Progress}",
+        "detail": {
+          "title": "{i18n.TXTCLI_More}"
+        }
+      },
+      {
+        "visibility": [
+          "{player.isLoggedIn}",
+          "{static.brand:PS}"
+        ],
+        "uuid": "widget-lobby-cell-icons",
+        "catId": "poker-allgamesfortickets",
+        "style": "pkr-lobby-horizontal-narrow-icons-style",
+        "mosaicRules": [
+          "4"
+        ],
+        "lbl": "{i18n.TXTMOB_Games_You_Have_Tickets_For}",
+        "detail": {
+          "title": "{i18n.TXTCLI_More}"
+        }
+      },
+      {
+        "visibility": [
+          "{player.hgVisible}",
+          "{player.homeGamesAvailable}",
+          "{player.isLoggedIn}",
+          "{static.brand:PS}"
+        ],
+        "uuid": "widget-lobby-cell-icons",
+        "catId": "poker-homegames_all",
+        "lbl": "{i18n.TXTCLI_Home_Games}",
+        "style": "pkr-lobby-horizontal-narrow-icons-style",
+        "mosaicRules": [
+          "4"
+        ],
+        "detail": {
+          "title": "{i18n.TXTCLI_More}"
+        }
+      },
+      {
+        "visibility": [
+          "{static.brand:PS!}",
+          "{static.license:USPA|USNJ|USMI}"
+        ],
+        "uuid": "widget-lobby-cell-icons",
+        "catId": "poker-pff-cashnlhe",
+        "style": "pkr-lobby-horizontal-narrow-icons-style",
+        "mosaicRules": [
+          "4"
+        ],
+        "detail": {
+          "title": "{i18n.TXTCLI_More}"
+        }
+      },
+      {
+        "visibility": [
+          "{static.brand:PS!}",
+          "{static.license:USPA|USNJ|USMI}"
+        ],
+        "uuid": "widget-lobby-cell-icons",
+        "catId": "poker-pff-sngplo",
+        "style": "pkr-lobby-horizontal-narrow-icons-style",
+        "mosaicRules": [
+          "4"
+        ],
+        "detail": {
+          "title": "{i18n.TXTCLI_More}"
+        }
+      },
+      {
+        "visibility": [
+          "{static.brand:PS!}",
+          "{static.license:USPA|USMI|USNJ}"
+        ],
+        "uuid": "widget-lobby-cell-icons",
+        "catId": "poker-pff-sngheadsup",
+        "style": "pkr-lobby-horizontal-narrow-icons-style",
+        "mosaicRules": [
+          "4"
+        ],
+        "detail": {
+          "title": "{i18n.TXTCLI_More}"
+        }
+      },
+      {
+        "visibility": [
+          "{static.brand:PS!}",
+          "{static.license:USPA|USMI|USNJ}"
+        ],
+        "uuid": "widget-lobby-cell-icons",
+        "catId": "poker-pff-mttnewplayers",
+        "style": "pkr-lobby-horizontal-narrow-icons-style",
+        "mosaicRules": [
+          "4"
+        ],
+        "lbl": "{i18n.TXTMOB_Most_Popular}",
+        "detail": {
+          "title": "{i18n.TXTCLI_More}"
+        }
+      },
+      {
+        "visibility": [
+          "{static.brand:PS!}",
+          "{static.license:USPA|USMI|USNJ}"
+        ],
+        "uuid": "widget-lobby-cell-icons",
+        "catId": "poker-pff-mttfeatured",
+        "style": "pkr-lobby-horizontal-narrow-icons-style",
+        "mosaicRules": [
+          "4"
+        ],
+        "lbl": "{i18n.TXTCLI_Featured}",
+        "detail": {
+          "title": "{i18n.TXTCLI_More}"
+        }
+      },
+      {
+        "visibility": [
+          "{static.brand:PS!}",
+          "{static.license:USPA|USMI|USNJ}"
+        ],
+        "uuid": "widget-lobby-cell-icons",
+        "catId": "poker-pff-mttplo",
+        "style": "pkr-lobby-horizontal-narrow-icons-style",
+        "mosaicRules": [
+          "4"
+        ],
+        "lbl": "{i18n.TXTMOB_Pot_Limit_Omaha}",
+        "detail": {
+          "title": "{i18n.TXTCLI_More}"
+        }
+      },
+      {
+        "visibility": [
+          "{static.brand:PS!}",
+          "{static.license:USPA|USMI|USNJ}"
+        ],
+        "uuid": "widget-lobby-cell-icons",
+        "catId": "poker-pff-sagflashnlhe",
+        "style": "pkr-lobby-horizontal-narrow-icons-style",
+        "mosaicRules": [
+          "4"
+        ],
+        "lbl": "SAG Flash NLHE",
+        "detail": {
+          "title": "{i18n.TXTCLI_More}"
+        }
+      },
+      {
+        "visibility": "{static.license:USNJ|USMI|IN!}",
+        "uuid": "widget-lobby-cell-list",
+        "style": "pkr-lobby-horizontal-wide-icons-style",
+        "itemStyle": "pkr-list-launcher-widget-item-style",
+        "lbl": "{i18n.TXTCLI_Spin_X_Go}",
+        "detail": [
+          {
+            "visibility": "{dyn.count:poker-pff-sagnlhe}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_spinandgo_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_spinandgo_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-pff-sagnlhe",
+              "title": "{i18n.TXTCLI_Spin_X_Go}",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": [
+              "{player.sagFlashVisible}",
+              "{dyn.count:poker-pff-sagflashnlhe}"
+            ],
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_spinandgo_flash_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_spinandgo_flash_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-pff-sagflashnlhe",
+              "title": "{i18n.TXTMOB_Spin_X_Go_Flash}",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-pff-sagmax}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_spinandgo_max_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_spinandgo_max_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-pff-sagmax",
+              "title": "{i18n.TXTMOB_Spin_X_Go_Max}",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-pff-sagomaha}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_spinandgo_omaha_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_spinandgo_omaha_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-pff-sagomaha",
+              "title": "{i18n.TXTMOB_Omaha_Spin_X_Gos}",
+              "presentationType": 1
+            }
+          }
+        ]
+      },
+      {
+        "visibility": [
+          "{static.brand:PS}",
+          "{static.license:USNJ|USMI|IN}"
+        ],
+        "uuid": "widget-lobby-cell-icons",
+        "catId": "poker-pff-sagnlhe",
+        "style": "pkr-lobby-horizontal-narrow-icons-style",
+        "mosaicRules": [
+          "4"
+        ],
+        "lbl": "{i18n.TXTCLI_Spin_X_Go}",
+        "detail": {
+          "title": "{i18n.TXTCLI_More}",
+          "primaryCat": true
+        }
+      },
+      {
+        "visibility": [
+          "{static.brand:PS}"
+        ],
+        "uuid": "widget-lobby-cell-list",
+        "style": "pkr-lobby-horizontal-wide-icons-style",
+        "itemStyle": "pkr-list-launcher-widget-item-style",
+        "lbl": "{i18n.TXTCLI_Cash_Games}",
+        "detail": [
+          {
+            "visibility": "{dyn.count:poker-pff-cashnlhe}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_nl_holdem_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_nl_holdem_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-pff-cashnlhe",
+              "title": "NL Hold'em",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-pff-cashzoomnlhe}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_zoom_holdem_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_zoom_holdem_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-pff-cashzoomnlhe",
+              "title": "NL Hold'em Zoom",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-pff-cash6plusnlhe}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_6plus_holdem_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_6plus_holdem_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-pff-cash6plusnlhe",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-pff-cashplo}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_pl_omaha_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_pl_omaha_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-pff-cashplo",
+              "title": "{i18n.TXTMOB_Pot_Limit_Omaha}",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-pff-cashzoomplo}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_zoom_omaha_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_zoom_omaha_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-pff-cashzoomplo",
+              "title": "Zoom {i18n.TXTMOB_Pot_Limit_Omaha}",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": [
+              "{player.tempestVisible}",
+              "{dyn.count:poker-pff-cashtempestnlhe}"
+            ],
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_tempest_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_tempest_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-pff-cashtempestnlhe",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-pff-cashflhe}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_limit_holdem_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_limit_holdem_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-pff-cashflhe",
+              "title": "Limit Hold'em",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-pff-cashnlo}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_no_limit_omaha_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_no_limit_omaha_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-pff-cashnlo",
+              "title": "NL Omaha",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-pff-cash6cardplo}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_pl_6_card_omaha_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_pl_6_card_omaha_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-pff-cash6cardplo",
+              "title": "6-Card PLO",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-pff-cash5cardomaha}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_5_card_omaha_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_5_card_omaha_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-pff-cash5cardomaha",
+              "title": "5 Card Omaha",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-pff-cash5cardomahahilo}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_5_card_omaha_hi_lo_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_5_card_omaha_hi_lo_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-pff-cash5cardomahahilo",
+              "title": "5 Card Omaha Hi/Lo",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-pff-cashomahahilo}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_omaha_high_low_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_omaha_high_low_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-pff-cashomahahilo",
+              "title": "Omaha Hi/Lo",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-pff-cashcourchevel}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_courchevel_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_courchevel_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-pff-cashcourchevel",
+              "title": "Courchevel",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-pff-cashcourchevelhilo}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_courchevel_hi_lo_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_courchevel_hi_lo_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-pff-cashcourchevelhilo",
+              "title": "Courchevel Hi/Lo",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-pff-cashstud}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_7_card_stud_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_7_card_stud_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-pff-cashstud",
+              "title": "7 Card Stud",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-pff-cashstudhilo}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_7_card_stud_hi_lo_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_7_card_stud_hi_lo_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-pff-cashstudhilo",
+              "title": "7 Card Stud Hi/Lo",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-pff-cashrazz}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_razz_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_razz_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-pff-cashrazz",
+              "title": "Razz",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-pff-cash5carddraw}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_5card_draw_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_5card_draw_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-pff-cash5carddraw",
+              "title": "5 Card Draw",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-pff-cash27singledraw}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_27single_draw_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_27single_draw_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-pff-cash27singledraw",
+              "title": "2-7 Single Draw",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-pff-cash27tripledraw}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_27triple_draw_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_27triple_draw_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-pff-cash27tripledraw",
+              "title": "2-7 Triple Draw",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-pff-cash8game}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_8game_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_8game_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-pff-cash8game",
+              "title": "8-Game",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-pff-cashhorse}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_horse_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_horse_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-pff-cashhorse",
+              "title": "Horse",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-pff-cashnlheplo}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_nlhe-plo_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_nlhe-plo_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-pff-cashnlheplo",
+              "title": "NLHE/PLO Mix",
+              "presentationType": 1
+            }
+          }
+        ]
+      },
+      {
+        "visibility": [
+          "{static.brand:PS}"
+        ],
+        "uuid": "widget-lobby-cell-list",
+        "style": "pkr-lobby-horizontal-wide-icons-style",
+        "itemStyle": "pkr-list-launcher-widget-item-style",
+        "lbl": "{i18n.TXTCLI_Sit_X_Go}",
+        "detail": [
+          {
+            "visibility": "{dyn.count:poker-pff-sngsingletablenlhe}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_single_table_sitngos_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_single_table_sitngos_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-pff-sngsingletablenlhe",
+              "title": "Single Table Sit and Go's",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-pff-sngko}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_knockout_poker_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_knockout_poker_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-pff-sngko",
+              "title": "Knockout Poker",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": [
+              "{player.progressiveVisible}",
+              "{dyn.poker:mainLobbyDown!}"
+              ],
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{cfg.withPPPKickOffPromoImages}",
+              "true": {
+                "_KEY_": "{app.phone_device}",
+                "0": "{cfg.cdnpoker}/categories/pkr_branded_list{dyn.ppp_promo_uri_neymar}_kick_off_{app.ds}.jpg",
+                "*": "{cfg.cdnpoker}/categories/pkr_branded_list{dyn.ppp_promo_uri_neymar}_kick_off_tall.jpg"
+              },
+              "*": {
+                "_KEY_": "{app.phone_device}",
+                "0": "{cfg.cdnpoker}/categories/pkr_branded_list_grand_tour_{app.ds}{cfg.ppp_promo_uri_suffix}.jpg",
+                "*": "{cfg.cdnpoker}/categories/pkr_branded_list_grand_tour_tall{cfg.ppp_promo_uri_suffix}.jpg"
+              }
+            },
+            "action": {
+              "uuid": "action-sn-show",
+              "d": "sn.poker-progressive",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-pff-sngmultitablenlhe}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_multi_table_sitngos_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_multi_table_sitngos_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-pff-sngmultitablenlhe",
+              "title": "Multi Table Sit and Go's",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-pff-sngheadsupnlhe}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_heads_up_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_heads_up_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-pff-sngheadsupnlhe",
+              "title": "Heads Up Sit and Go's",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-pff-sngplo}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_pl_omaha_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_pl_omaha_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-pff-sngplo",
+              "title": "Pot Limit Omaha Sit and Go's",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-pff-sngsatellites}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_satellite_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_satellite_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-pff-sngsatellites",
+              "title": "Sit & Go Satellites",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-pff-sngfifty50}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_fifty_50_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_fifty_50_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-pff-sngfifty50",
+              "title": "No Limit Hold'em - Fifty50",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-pff-sngomaha}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_omaha_games_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_omaha_games_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-pff-sngomaha",
+              "title": "Omaha Games",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-pff-sngstudall}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_stud_games_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_stud_games_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-pff-sngstudall",
+              "title": "Stud Games",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-pff-sngdrawall}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_draw_games_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_draw_games_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-pff-sngdrawall",
+              "title": "Stud Games",
+              "presentationType": 1
+            }
+          },
+          {
+            "visibility": "{dyn.count:poker-pff-sngmixed}",
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list_mixed_games_{app.ds}.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list_mixed_games_tall.jpg"
+            },
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-pff-sngmixed",
+              "title": "Mixed Games",
+              "presentationType": 1
+            }
+          }
+        ]
+      },
+      {
+        "visibility": [
+          "{static.brand:PS}",
+          "{player.progressiveVisible}",
+           "{dyn.poker:mainLobbyDown!}"
+        ],
+        "uuid": "widget-lobby-cell-list",
+        "style": "pkr-lobby-vertical-icons-style",
+        "itemStyle": "pkr-list-launcher-widget-narrow-item-style",
+        "lbl": {
+          "_KEY_": "{cfg.withPPPKickOffPromoImages}",
+          "1": "{i18n.TXTCLI_Kick_Off}",
+          "0": {
+            "_KEY_": "{player.license}",
+            "*": "{i18n.TXTHHY_Grand_Tour}",
+            "fr": "{i18n.TXTCLI_La_Course}"
+          }
+        },
+        "detail": [
+          {
+            "uuid": "widget-launcher-element",
+            "uri": {
+              "_KEY_": "{app.phone_device}",
+              "0": "{cfg.cdnpoker}/categories/pkr_branded_list{dyn.ppp_promo_uri_neymar}_kick_off_wide.jpg",
+              "*": "{cfg.cdnpoker}/categories/pkr_branded_list{dyn.ppp_promo_uri_neymar}_kick_off_tablet.jpg"
+            },
+            "action": {
+              "uuid": "action-sn-show",
+              "d": "sn.poker-progressive",
+              "presentationType": 1
+            }
+          }
+        ]
+      },
+      {
+        "visibility": "{static.brand:PS}",
+        "uuid": "widget-lobby-cell-icons",
+        "catId": "poker-pff-mttupcoming",
+        "style": "pkr-lobby-horizontal-narrow-icons-style",
+        "mosaicRules": [
+          "4"
+        ],
+        "lbl": "{i18n.TXTMOB_Upcoming_Tournaments}",
+        "detail": {
+          "title": "{i18n.TXTCLI_More}"
+        }
+      },
+      {
+        "visibility": "{static.brand:PS!}",
+        "uuid": "widget-lobby-cell-icons",
+        "catId": "poker-pff-mttupcoming",
+        "style": "pkr-lobby-horizontal-narrow-icons-style",
+        "mosaicRules": [
+          "4"
+        ],
+        "lbl": "{i18n.TXTMOB_Upcoming_Tournaments}",
+        "detail": {
+          "title": "{i18n.TXTCLI_More}",
+          "primaryCat": true
+        }
+      },
+      {
+        "visibility": "{static.brand:PS!}",
+        "uuid": "lobby-push-widget",
+        "lbl": "{i18n.TXTMOB_Popular_Daily_Tournament_Serie_ELL}",
+        "style": "pkr-lobby-push-widget-style"
+      },
+      {
+        "visibility": [
+          "{static.brand:PS!}",
+          "{app.tablet_device}"
+        ],
+        "uuid": "common-launcher-widget",
+        "style": "pkr-top-launcher-widget-style",
+        "detail": [
+          {
+            "uuid": "widget-launcher-element",
+            "uri": "{cfg.cdnpoker}/tiles/pkr_daily_bigs_square.jpg",
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-pff-mttbigs",
+              "title": "The Daily Bigs",
+              "presentationType": 1,
+              "styleId": "pkr-lobby-vertical-icons-no-branding-style"
+            }
+          },
+          {
+            "uuid": "widget-launcher-element",
+            "uri": "{cfg.cdnpoker}/tiles/pkr_hot_turbos_square.jpg",
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-pff-mtthots",
+              "title": "The Hot Turbos",
+              "presentationType": 1,
+              "styleId": "pkr-lobby-vertical-icons-no-branding-style"
+            }
+          },
+          {
+            "uuid": "widget-launcher-element",
+            "uri": "{cfg.cdnpoker}/tiles/pkr_bounty_builder_square.jpg",
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-pff-mttbounty",
+              "title": "Bounty Builders",
+              "presentationType": 1,
+              "styleId": "pkr-lobby-vertical-icons-no-branding-style"
+            }
+          },
+          {
+            "uuid": "widget-launcher-element",
+            "uri": "{cfg.cdnpoker}/tiles/pkr_omania_square.jpg",
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-pff-mttomania",
+              "title": "Omania",
+              "presentationType": 1,
+              "styleId": "pkr-lobby-vertical-icons-no-branding-style"
+            }
+          }
+        ]
+      },
+      {
+        "visibility": [
+          "{static.brand:PS!}",
+          "{app.phone_device}"
+        ],
+        "uuid": "common-launcher-widget",
+        "style": "pkr-top-launcher-widget-style",
+        "detail": [
+          {
+            "uuid": "widget-launcher-element",
+            "uri": "{cfg.cdnpoker}/categories/pkr_branded_list_the_daily_bigs_{app.ds}.jpg",
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-pff-mttbigs",
+              "title": "The Daily Bigs",
+              "presentationType": 1,
+              "styleId": "pkr-lobby-vertical-icons-no-branding-style"
+            }
+          },
+          {
+            "uuid": "widget-launcher-element",
+            "uri": "{cfg.cdnpoker}/categories/pkr_branded_list_the_hot_turbos_{app.ds}.jpg",
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-pff-mtthots",
+              "title": "The Hot Turbos",
+              "presentationType": 1,
+              "styleId": "pkr-lobby-vertical-icons-no-branding-style"
+            }
+          }
+        ]
+      },
+      {
+        "visibility": [
+          "{static.brand:PS!}",
+          "{app.phone_device}"
+        ],
+        "uuid": "common-launcher-widget",
+        "style": "pkr-common-launcher-widget-style",
+        "detail": [
+          {
+            "uuid": "widget-launcher-element",
+            "uri": "{cfg.cdnpoker}/categories/pkr_branded_list_bounty_builders_{app.ds}.jpg",
+            "action": {
+              "uuid": "action-lobby-show_all",
+              "d": "poker-pff-mttbounty",
+              "title": "Bounty Builders",
+              "presentationType": 1,
+              "styleId": "pkr-lobby-vertical-icons-no-branding-style"
+            }
+          }
+        ]
+      },
+      {
+        "uuid": "widget-lobby-cell-divider",
+        "style": "poker-lobby-noline-divider-widget-style"
+      },
+      {
+        "footerSublicense": "{player.footerSublicenseVegas}",
+        "uuid": "widget-legal-footer",
+        "style": "legal-footer-poker-style"
+      }
+    ],
+    "rows_poker_cashgames": [],
+    "rows_poker_sitngo": [],
+    "rows_poker_tournaments": [],
+    "rows_poker_launcher": [],
+    "rows_poker_branded_suggested": [
+      {
+        "uuid": "widget-lobby-cell-icons",
+        "catId": "poker-pff-mttupcoming",
+        "style": "pkr-lobby-vertical-icons-noheader-style",
+        "mosaicRules": [
+          "4"
+        ]
+      },
+      {
+        "uuid": "widget-lobby-cell-divider",
+        "style": "game-root-noline-divider-widget-style"
+      },
+      {
+        "footerSublicense": "{player.footerSublicenseVegas}",
+        "uuid": "widget-legal-footer",
+        "style": "legal-footer-poker-style"
+      }
+    ],
+    "rows_poker_branded_starting_soon": [
+      {
+        "uuid": "widget-lobby-cell-icons",
+        "catId": "poker-pff-mttupcoming",
+        "style": "pkr-lobby-vertical-icons-noheader-style",
+        "mosaicRules": [
+          "4"
+        ]
+      },
+      {
+        "uuid": "widget-lobby-cell-divider",
+        "style": "game-root-noline-divider-widget-style"
+      },
+      {
+        "footerSublicense": "{player.footerSublicenseVegas}",
+        "uuid": "widget-legal-footer",
+        "style": "legal-footer-poker-style"
+      }
+    ],
+    "rows_casino_launcher": [
+      {
+        "visibility": "{static.license:NET}",
+        "uuid": "widget-lobby-cell-icons",
+        "catId": "pff_casino_poker",
+        "style": "lobby-icons-mosaic-square-style",
+        "mosaicRules": [
+          "211",
+          "112"
+        ],
+        "lbl": "{l10n.video_poker}",
+        "detail": {
+          "title": "{i18n.TXTCLI_More+}"
+        }
+      },
+      {
+        "visibility": "{static.license:NET}",
+        "uuid": "widget-lobby-cell-icons",
+        "catId": "pff_table_games",
+        "style": "lobby-icons-mosaic-2x1-style",
+        "mosaicRules": [
+          "2"
+        ],
+        "lbl": "{l10n.pff_table_games}",
+        "detail": {
+          "title": "{i18n.TXTCLI_More+}"
+        }
+      },
+      {
+        "uuid": "widget-lobby-cell-icons",
+        "catId": "slots",
+        "style": "lobby-icons-mosaic-square-style",
+        "mosaicRules": [
+          "112",
+          "1111",
+          "1",
+          "211"
+        ],
+        "lbl": "Slots",
+        "detail": {}
+      },
+      {
+        "uuid": "widget-lobby-cell-icons",
+        "catId": "live_dealer",
+        "style": {
+          "_KEY_": "{cfg.live_casino_tile_design}",
+          "live_casino": "lobby-icons-mosaic-square-live-casino-style",
+          "*": "lobby-icons-mosaic-square-style"
+        },
+        "mosaicRules": {
+          "_KEY_": "{cfg.live_casino_tile_design}",
+          "live_casino": [
+            "6"
+          ],
+          "*": [
+            "1",
+            "1",
+            "1",
+            "211"
+          ]
+        },
+        "lbl": "{i18n.TXTCLI_Live_Casino}",
+        "detail": {
+          "design": "{cfg.live_casino_tile_design}"
+        }
+      },
+      {
+        "uuid": "widget-lobby-cell-icons",
+        "catId": "table_games",
+        "style": "lobby-icons-mosaic-square-style",
+        "mosaicRules": [
+          "1",
+          "211"
+        ],
+        "lbl": "{i18n.TXTMOB_Card_X_Table}",
+        "detail": {}
+      },
+      {
+        "uuid": "widget-lobby-cell-divider",
+        "style": "game-root-noline-divider-widget-style"
+      }
+    ],
+    "rows_custom_launcher": [
+      {
+        "visibility": [
+          "{player.isLoggedIn}",
+          "{static.brand:PS}"
+        ],
+        "uuid": "widget-lobby-cell-icons",
+        "catId": "poker-recentlyplayed_all",
+        "style": "pkr-lobby-horizontal-icons-style",
+        "mosaicRules": [
+          "4"
+        ],
+        "lbl": "{i18n.TXTMOB_Recently_played_games}",
+        "detail": {
+          "everything": true
+        }
+      },
+      {
+        "visibility": [
+          "{player.isLoggedIn}",
+          "{static.brand:PS}"
+        ],
+        "uuid": "widget-lobby-cell-icons",
+        "catId": "poker-pff-mttstartingsoon",
+        "style": "pkr-lobby-horizontal-icons-style",
+        "mosaicRules": [
+          "4"
+        ],
+        "lbl": "{i18n.TXTCLI_Starting_Soon}",
+        "detail": {
+          "everything": true
+        }
+      },
+      {
+        "visibility": [
+          "{player.isLoggedIn}",
+          "{static.brand:PS}"
+        ],
+        "uuid": "widget-lobby-cell-icons",
+        "catId": "poker-allgamesfortickets",
+        "style": "pkr-lobby-horizontal-icons-style",
+        "mosaicRules": [
+          "4"
+        ],
+        "lbl": "{i18n.TXTMOB_Games_You_Have_Tickets_For}",
+        "detail": {
+          "everything": true
+        }
+      },
+      {
+        "visibility": [
+          "{player.isLoggedIn}",
+          "{static.brand:PS}"
+        ],
+        "uuid": "widget-lobby-cell-icons",
+        "catId": "poker-pppentries",
+        "style": "pkr-lobby-horizontal-icons-style",
+        "mosaicRules": [
+          "4"
+        ],
+        "lbl": "{i18n.TXTMOB_Games_in_Progress}",
+        "detail": {
+          "everything": true
+        }
+      },
+      {
+        "visibility": [
+          "{static.brand:PS!}"
+        ],
+        "uuid": "widget-lobby-cell-icons",
+        "catId": "poker-pff-sagnlhe",
+        "style": "pkr-lobby-horizontal-icons-style",
+        "mosaicRules": [
+          "4"
+        ],
+        "lbl": "{i18n.TXTMOB_Spin_X_Gos}",
+        "detail": {
+          "primaryCat": true,
+          "everything": true
+        }
+      },
+      {
+        "visibility": [
+          "{static.brand:PS!}"
+        ],
+        "uuid": "widget-lobby-cell-icons",
+        "catId": "poker-pff-sngnewplayers",
+        "style": "pkr-lobby-horizontal-icons-style",
+        "mosaicRules": [
+          "4"
+        ],
+        "lbl": "SNG New Players",
+        "detail": {
+          "primaryCat": true
+        }
+      },
+      {
+        "visibility": [
+          "{static.brand:PS!}"
+        ],
+        "uuid": "widget-lobby-cell-icons",
+        "catId": "poker-pff-cashzoomregular",
+        "style": "pkr-lobby-horizontal-icons-style",
+        "mosaicRules": [
+          "4"
+        ],
+        "lbl": "Zoom",
+        "detail": {
+          "primaryCat": true
+        }
+      },
+      {
+        "uuid": "widget-lobby-cell-divider",
+        "style": "game-root-noline-divider-widget-style"
+      }
+    ]
+  }
+}

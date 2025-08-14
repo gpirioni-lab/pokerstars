@@ -1,0 +1,22 @@
+package com.google.android.gms.internal.ads;
+
+import android.net.Uri;
+import java.util.Map;
+import java.util.concurrent.atomic.AtomicLong;
+
+public final class zztj {
+    private static final AtomicLong zzd = new AtomicLong();
+    public final zzgn zza;
+    public final Uri zzb;
+    public final Map zzc;
+
+    public zztj(long j10, zzgn zzgn, Uri uri, Map map, long j11, long j12, long j13) {
+        this.zza = zzgn;
+        this.zzb = uri;
+        this.zzc = map;
+    }
+
+    public static long zza() {
+        return zzd.getAndIncrement();
+    }
+}

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="lp_feedback_array">
+        <item>@string/lp_feedback_1</item>
+        <item>@string/lp_feedback_2</item>
+        <item>@string/lp_feedback_3</item>
+        <item>@string/lp_feedback_4</item>
+        <item>@string/lp_feedback_5</item>
+    </array>
+    <array name="lp_message_status_accessibility_text">
+        <item>Terkirim</item>
+        <item>Sudah disampaikan</item>
+        <item>Sudah dibaca</item>
+        <item>Tidak terkirim</item>
+        <item>Sedang mengirim</item>
+    </array>
+    <array name="message_receive_text">
+        <item>Terkirim</item>
+        <item>Sudah disampaikan</item>
+        <item>Sudah dibaca</item>
+        <item>Tidak terkirim</item>
+        <item>Sedang mengirim</item>
+    </array>
+</resources>

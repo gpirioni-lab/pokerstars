@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:height="@dimen/navbar_buttons_size" android:width="@dimen/navbar_buttons_size" android:viewportWidth="210" android:viewportHeight="210">
+    <path android:fillColor="@color/lobby_topbar_default" android:pathData="M104.7,0.6C47.1,0.6 0.3,47.4 0.3,105C0.3,162.6 47.1,209.4 104.7,209.4C162.3,209.4 209.1,162.6 209.1,105C209.1,47.4 162.3,0.6 104.7,0.6ZM157,154C153.3,157.7 147.3,157.7 143.6,154L119,129.4C118.9,129.3 118.8,129.1 118.7,129C111.4,133.9 102.6,136.7 93.1,136.7C67.4,136.7 46.5,115.8 46.5,90.1C46.5,64.4 67.4,43.5 93.1,43.5C118.8,43.5 139.7,64.4 139.7,90.1C139.7,99.6 136.8,108.4 132,115.7C132.1,115.8 132.3,115.9 132.4,116L157,140.6C160.7,144.3 160.7,150.3 157,154Z"/>
+    <path android:fillColor="@color/lobby_topbar_default" android:pathData="M93.1,59.7C76.3,59.7 62.7,73.3 62.7,90.1C62.7,106.9 76.3,120.5 93.1,120.5C109.9,120.5 123.5,106.9 123.5,90.1C123.5,73.3 109.9,59.7 93.1,59.7Z"/>
+</vector>

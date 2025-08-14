@@ -1,0 +1,17 @@
+package com.google.android.gms.internal.ads;
+
+public final /* synthetic */ class zzcen implements zzgh {
+    public final /* synthetic */ zzcev zza;
+    public final /* synthetic */ String zzb;
+    public final /* synthetic */ boolean zzc;
+
+    public /* synthetic */ zzcen(zzcev zzcev, String str, boolean z10) {
+        this.zza = zzcev;
+        this.zzb = str;
+        this.zzc = z10;
+    }
+
+    public final zzgi zza() {
+        return this.zza.zzX(this.zzb, this.zzc);
+    }
+}

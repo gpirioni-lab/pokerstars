@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.pokerstars.casinog.views.SwipeMaterialCardView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:theme="@style/Theme.MaterialComponents.DayNight" android:id="@+id/mainLayout" android:layout_width="match_parent" android:layout_height="match_parent" app:cardUseCompatPadding="true" app:layout_constrainedHeight="true" app:layout_constrainedWidth="true">
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_gravity="center" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:id="@+id/ivClose" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintEnd_toEndOf="0" app:layout_constraintTop_toTopOf="0"/>
+        <ImageView android:id="@+id/ivIcon" android:layout_width="40dp" android:layout_height="40dp" app:layout_constraintBottom_toTopOf="@+id/tvTitle" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0"/>
+        <TextView android:id="@+id/tvTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toTopOf="@+id/tvDescription" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0"/>
+        <TextView android:id="@+id/tvDescription" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toTopOf="@+id/llButtons" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0"/>
+        <androidx.appcompat.widget.LinearLayoutCompat android:orientation="vertical" android:id="@+id/llButtons" android:layout_width="0dp" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0">
+            <Button android:id="@+id/btnAction1" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+            <Button android:id="@+id/btnAction2" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+            <Button android:id="@+id/btnAction3" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        </androidx.appcompat.widget.LinearLayoutCompat>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.pokerstars.casinog.views.SwipeMaterialCardView>

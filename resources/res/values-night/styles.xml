@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="LpSdkAppThemeParent">
+    </style>
+    <style name="Theme.AppCompat.DayNight">
+    </style>
+    <style name="Theme.AppCompat.DayNight.DarkActionBar">
+    </style>
+    <style name="Theme.AppCompat.DayNight.Dialog">
+    </style>
+    <style name="Theme.AppCompat.DayNight.Dialog.Alert">
+    </style>
+    <style name="Theme.AppCompat.DayNight.Dialog.MinWidth">
+    </style>
+    <style name="Theme.AppCompat.DayNight.DialogWhenLarge">
+    </style>
+    <style name="Theme.AppCompat.DayNight.NoActionBar">
+    </style>
+    <style name="Theme.Material3.DayNight">
+    </style>
+    <style name="Theme.Material3.DayNight.BottomSheetDialog">
+    </style>
+    <style name="Theme.Material3.DayNight.Dialog">
+    </style>
+    <style name="Theme.Material3.DayNight.Dialog.Alert">
+    </style>
+    <style name="Theme.Material3.DayNight.Dialog.MinWidth">
+    </style>
+    <style name="Theme.Material3.DayNight.DialogWhenLarge">
+    </style>
+    <style name="Theme.Material3.DayNight.NoActionBar">
+    </style>
+    <style name="Theme.Material3.DayNight.SideSheetDialog">
+    </style>
+    <style name="Theme.Material3.DynamicColors.DayNight">
+    </style>
+    <style name="Theme.MaterialComponents.DayNight">
+    </style>
+    <style name="Theme.MaterialComponents.DayNight.BottomSheetDialog">
+    </style>
+    <style name="Theme.MaterialComponents.DayNight.Bridge">
+    </style>
+    <style name="Theme.MaterialComponents.DayNight.DarkActionBar">
+    </style>
+    <style name="Theme.MaterialComponents.DayNight.DarkActionBar.Bridge">
+    </style>
+    <style name="Theme.MaterialComponents.DayNight.Dialog">
+    </style>
+    <style name="Theme.MaterialComponents.DayNight.Dialog.Alert">
+    </style>
+    <style name="Theme.MaterialComponents.DayNight.Dialog.Alert.Bridge">
+    </style>
+    <style name="Theme.MaterialComponents.DayNight.Dialog.Bridge">
+    </style>
+    <style name="Theme.MaterialComponents.DayNight.Dialog.FixedSize">
+    </style>
+    <style name="Theme.MaterialComponents.DayNight.Dialog.FixedSize.Bridge">
+    </style>
+    <style name="Theme.MaterialComponents.DayNight.Dialog.MinWidth">
+    </style>
+    <style name="Theme.MaterialComponents.DayNight.Dialog.MinWidth.Bridge">
+    </style>
+    <style name="Theme.MaterialComponents.DayNight.DialogWhenLarge">
+    </style>
+    <style name="Theme.MaterialComponents.DayNight.NoActionBar">
+    </style>
+    <style name="Theme.MaterialComponents.DayNight.NoActionBar.Bridge">
+    </style>
+    <style name="Theme.SNSCore">
+        <item name="android:colorBackground">@color/sns_color_primary_100</item>
+        <item name="android:textColorPrimary">@color/sns_color_white_80</item>
+        <item name="android:textColorSecondary">@color/sns_color_white_60</item>
+        <item name="colorControlNormal">@color/sns_color_neutral_60</item>
+        <item name="colorError">@color/sns_color_critical_50</item>
+        <item name="colorOnBackground">@color/sns_color_white_80</item>
+        <item name="colorOnError">@color/sns_color_critical_50</item>
+        <item name="colorOnPrimary">#ffffff</item>
+        <item name="colorOnSecondary">#ffffff</item>
+        <item name="colorOnSurface">@color/sns_color_white_40</item>
+        <item name="colorPrimary">@color/sns_color_primary_60</item>
+        <item name="colorPrimaryVariant">@color/sns_color_primary_80</item>
+        <item name="colorSecondary">@color/sns_color_primary_60</item>
+        <item name="colorSecondaryVariant">@color/sns_color_primary_80</item>
+        <item name="colorSurface">@color/sns_color_white_5_on_primary</item>
+        <item name="sns_colorInit">@color/sns_color_white_5</item>
+        <item name="sns_colorOnInit">@color/sns_color_white_40</item>
+        <item name="sns_colorOnPending">@color/sns_color_warning_50</item>
+        <item name="sns_colorOnProcessing">@color/sns_color_primary_50</item>
+        <item name="sns_colorOnRejected">@color/sns_color_critical_50</item>
+        <item name="sns_colorOnSuccess">@color/sns_color_success_50</item>
+        <item name="sns_colorPending">@color/sns_color_warning_30</item>
+        <item name="sns_colorProcessing">@color/sns_color_primary_90</item>
+        <item name="sns_colorRejected">@color/sns_color_critical_30</item>
+        <item name="sns_colorSuccess">@color/sns_color_success_30</item>
+    </style>
+    <style name="ThemeOverlay.AppCompat.DayNight">
+    </style>
+    <style name="ThemeOverlay.Material3.DynamicColors.DayNight">
+    </style>
+    <style name="Widget.MaterialComponents.ActionBar.PrimarySurface">
+    </style>
+    <style name="Widget.MaterialComponents.AppBarLayout.PrimarySurface">
+    </style>
+    <style name="Widget.MaterialComponents.BottomAppBar.PrimarySurface">
+    </style>
+    <style name="Widget.MaterialComponents.BottomNavigationView.PrimarySurface">
+    </style>
+    <style name="Widget.MaterialComponents.NavigationRailView.PrimarySurface">
+    </style>
+    <style name="Widget.MaterialComponents.TabLayout.PrimarySurface">
+    </style>
+    <style name="Widget.MaterialComponents.Toolbar.PrimarySurface">
+    </style>
+    <style name="Widget.SNSCore.ModalBottomSheetDialog">
+        <item name="backgroundTint">@color/sns_color_primary_100</item>
+        <item name="shapeAppearance">@style/ShapeAppearance.SNSCore.LargeComponent</item>
+    </style>
+</resources>

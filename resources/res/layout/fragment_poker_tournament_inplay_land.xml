@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:id="@+id/scroll" android:layout_width="match_parent" android:layout_height="match_parent">
+    <androidx.constraintlayout.widget.ConstraintLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="0dp" android:divider="@drawable/divider_list_item" android:animateLayoutChanges="true" android:showDividers="middle">
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@+id/leftLayout" android:layout_width="0dp" android:layout_height="match_parent" android:animateLayoutChanges="true" app:layout_constraintLeft_toLeftOf="0" app:layout_constraintRight_toLeftOf="@+id/verticalSeparator">
+            <FrameLayout android:id="@+id/leftSubLayout" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintTop_toTopOf="0">
+                <include android:id="@+id/inPlayTimers" layout="@layout/tournament_inplay_timers"/>
+            </FrameLayout>
+            <View android:id="@+id/itemSeparator" android:background="@color/menu_divider" android:layout_width="match_parent" android:layout_height="1px" app:layout_constraintTop_toBottomOf="@+id/leftSubLayout"/>
+            <FrameLayout android:id="@+id/levelLayoutWrapper" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintBottom_toTopOf="@+id/rebuyAddonLayoutWrapper" app:layout_constraintTop_toBottomOf="@+id/itemSeparator">
+                <include android:id="@+id/inPlayLevelInfo" layout="@layout/tournament_inplay_level_info"/>
+            </FrameLayout>
+            <FrameLayout android:id="@+id/rebuyAddonLayoutWrapper" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="0">
+                <include android:id="@+id/inPlayRebuyInfo" layout="@layout/tournament_inplay_rebuy_info"/>
+            </FrameLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <View android:id="@+id/verticalSeparator" android:background="@color/menu_divider" android:layout_width="1dp" android:layout_height="match_parent" app:layout_constraintLeft_toLeftOf="0" app:layout_constraintRight_toRightOf="0"/>
+        <LinearLayout android:orientation="vertical" android:id="@+id/rightLayout" android:layout_width="0dp" android:layout_height="wrap_content" android:divider="@drawable/divider_list_item" android:showDividers="middle" app:layout_constraintLeft_toRightOf="@+id/verticalSeparator" app:layout_constraintRight_toRightOf="0" app:layout_constraintTop_toTopOf="0">
+            <include android:id="@+id/inPlayStatus" layout="@layout/tournament_inplay_status"/>
+            <include android:id="@+id/inPlayStacks" layout="@layout/tournament_inplay_stacks"/>
+            <include android:id="@+id/inPlayPlayerInfo" layout="@layout/tournament_inplay_player_info"/>
+            <include android:id="@+id/inPlayPrize" layout="@layout/tournament_inplay_prize"/>
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>

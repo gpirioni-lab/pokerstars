@@ -1,0 +1,166 @@
+{
+  "@platform-general": {
+    "tab-bar": {
+      "background": "&tabbar_bg"
+    }
+  },
+  "@platform-screen": {
+    "close-button": "@platform-screen-close-button",
+    "drawer-button": "@platform-screen-drawer-button",
+    "navigation-bar": "@platform-screen-navigation-bar",
+    "drawer": {
+      "width": "0.73",
+      "disable-gestures": "false"
+    },
+    "dialog": "@platform-dialog"
+  },
+  "@platform-screen-drawer-button": {
+    "image": "&ic_burger_menu",
+    "image-pressed": "&ic_burger_menu_pressed",
+    "padding": "0 0 0 0",
+    "hidden": "false"
+  },
+  "@platform-screen-navigation-bar": {
+    "title-text": {
+      "color": "#FFFFFF",
+      "font": "&app_default",
+      "font-size": "18"
+    },
+    "background": "#212121",
+    "hidden": "false",
+    "navigation_inset_start": "0"
+  },
+  "@platform-screen-full-screen": {
+    "base": "@platform-screen",
+    "dialog": {}
+  },
+  "@platform-style-no-drawer": {
+    "base": "@platform-screen",
+    "drawer": {
+      "disable-gestures": "true"
+    }
+  },
+  "@platform-screen-big-dialog-no-navigation-bar": {
+    "base": "@platform-screen-big-dialog",
+    "navigation-bar": {
+      "hidden": "true"
+    }
+  },
+  "@wide-screen-dialog": {
+    "base": "@platform-screen",
+    "dialog": "@platform-dialog"
+  },
+  "@platform-screen-game-album": {
+    "base": "@platform-screen"
+  },
+  "@wide-screen-dialog-no-navigation-bar": {
+    "base": "@wide-screen-dialog",
+    "navigation-bar": {
+      "hidden": "true"
+    }
+  },
+  "@platform-screen-big-dialog": {
+    "base": "@platform-screen",
+    "dialog": "@platform-dialog"
+  },
+  "@platform-screen-overlay": {
+    "background": "#A0000000"
+  },
+  "@platform-dialog-no-close-button": {
+    "base": "@platform-screen-big-dialog",
+    "close-button": {
+      "hidden": "true"
+    }
+  },
+  "@platform-dialog": {
+    "width": "0.875",
+    "height": "0.875",
+    "anchor": "0.125"
+  },
+  "@platform-social-casino-style": {
+    "base" : "@platform-screen",
+    "navigation-bar": {
+      "hidden" : "true"
+    },
+    "dialog": {
+      "width": "1",
+      "height": "1"
+    }
+  },
+  "@platform-bold-chat-maximized": {
+    "base": "@platform-screen",
+    "dialog": {
+      "width": "0.75",
+      "height": "0.9",
+      "blur-shadow": "true"
+    },
+    "close-button": {
+      "hidden": "true"
+    },
+    "bold-chat-buttons": {
+      "close": {
+        "_image": "",
+        "_image-pressed": "",
+        "padding": "0 10 0 10"
+      },
+      "minimize": {
+        "_image": "",
+        "_image-pressed": "",
+        "padding": "0 10 0 10"
+      }
+    }
+  },
+  "@platform-bold-chat-minimized": {
+    "offset-x": "0.9",
+    "offset-y": "0.9",
+    "_image": "",
+    "_image-pressed": "",
+    "_color-center": "",
+    "_color-edge": ""
+  },
+  "@html-dialog-template": {
+    "width": "0.8",
+    "width_sw600": "400dp",
+    "width_sw720": "450dp",
+    "width_sw900": "450dp",
+    "height": "0",
+    "anchor": "0.2",
+    "blur-shadow": "false"
+  },
+  "@message_box_html_style": {
+    "html-body-text-color": {
+      "_KEY_": "{player.theme}",
+      "darkTheme": "#ffffff",
+      "*": "#000000"
+    },
+    "navbar-text-color": "#ffffff",
+    "navbar-text-bg-color": "#000000"
+  },
+  "@platform-html-message-dialog": {
+    "base": "@platform-screen",
+    "dialog": "@html-dialog-template"
+  },
+  "@html-dialog-template-no-padding": {
+    "base": "@html-dialog-template",
+    "window-padding":"false"
+  },
+  "@platform-html-message-dialog-no-padding": {
+    "base": "@platform-screen",
+    "dialog": "@html-dialog-template-no-padding"
+  },
+  "@wide-screen-dialog-custom-close-button": {
+    "base": "@wide-screen-dialog",
+    "close-button": {
+      "image": "&ic_close",
+      "padding": "0"
+    }
+  },
+  "@r2d-dark-wide-screen-dialog-custom-close-button": {
+    "base": "@wide-screen-dialog-custom-close-button",
+    "close-button": {
+      "image": "&ic_close_white",
+      "padding": "0",
+      "color": "#ffffff"
+    }
+  }
+}

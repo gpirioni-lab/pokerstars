@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.drawerlayout.widget.DrawerLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:id="@+id/drawerLayout" android:layout_width="match_parent" android:layout_height="match_parent" android:keepScreenOn="true">
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@+id/game_root_top_panel_layout" android:layout_width="0dp" android:layout_height="40dp" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0">
+            <ImageView android:id="@+id/btnMenu" android:layout_width="wrap_content" android:layout_height="match_parent" android:scaleType="fitCenter" android:adjustViewBounds="true" app:layout_constraintStart_toStartOf="0"/>
+            <androidx.recyclerview.widget.RecyclerView android:id="@+id/btnGamesList" android:layout_width="0dp" android:layout_height="match_parent" app:layout_constraintStart_toEndOf="@+id/btnMenu"/>
+            <LinearLayout android:orientation="horizontal" android:id="@+id/llBtnLayout" android:layout_width="wrap_content" android:layout_height="match_parent" app:layout_constraintStart_toEndOf="@+id/btnGamesList">
+                <ImageView android:id="@+id/btnAddGame" android:layout_width="wrap_content" android:layout_height="match_parent" android:scaleType="fitCenter" android:adjustViewBounds="true"/>
+                <Button android:id="@+id/btnRebuy" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="match_parent" style="@style/Widget.AppCompat.Button.Small"/>
+                <Button android:id="@+id/btnAddon" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="match_parent" style="@style/Widget.AppCompat.Button.Small"/>
+            </LinearLayout>
+            <LinearLayout android:gravity="end" android:orientation="horizontal" android:id="@+id/rightButtonsLayout" android:layout_width="0dp" android:layout_height="match_parent" app:layout_constraintEnd_toEndOf="0" app:layout_constraintHorizontal_bias="1" app:layout_constraintStart_toEndOf="@+id/llBtnLayout">
+                <ImageButton android:id="@+id/btnSessionSummary" android:background="@null" android:layout_width="wrap_content" android:layout_height="match_parent" android:scaleType="fitCenter" android:adjustViewBounds="true"/>
+                <com.pokerstars.casinog.views.MfTableRewardsWidgetView android:layout_gravity="center" android:id="@+id/gameRewardsWidget" android:layout_width="40dp" android:layout_height="40dp"/>
+                <ImageView android:id="@+id/viewExternalContent" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="match_parent" android:scaleType="fitCenter" android:adjustViewBounds="true"/>
+                <ImageButton android:id="@+id/btnChallenges" android:background="@null" android:layout_width="wrap_content" android:layout_height="match_parent" android:scaleType="fitCenter" android:adjustViewBounds="true"/>
+                <ImageButton android:id="@+id/btnTheDeal" android:background="@null" android:layout_width="wrap_content" android:layout_height="match_parent" android:scaleType="fitCenter"/>
+                <Button android:id="@+id/btnCasino" android:layout_width="wrap_content" android:layout_height="match_parent" android:adjustViewBounds="true" android:textAllCaps="false" style="@style/Widget.AppCompat.Button.Small"/>
+                <ImageButton android:id="@+id/btnCasinoSmall" android:background="@null" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="match_parent" android:scaleType="fitCenter" android:adjustViewBounds="true"/>
+                <Button android:id="@+id/btnSports" android:layout_width="wrap_content" android:layout_height="match_parent" android:adjustViewBounds="true" android:textAllCaps="false" style="@style/Widget.AppCompat.Button.Small"/>
+                <ImageButton android:id="@+id/btnSportsSmall" android:background="@null" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="match_parent" android:scaleType="fitCenter" android:adjustViewBounds="true"/>
+                <Button android:id="@+id/btnPoker" android:layout_width="wrap_content" android:layout_height="match_parent" android:adjustViewBounds="true" android:textAllCaps="false" style="@style/Widget.AppCompat.Button.Small"/>
+                <ImageButton android:id="@+id/btnPokerSmall" android:background="@null" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="match_parent" android:scaleType="fitCenter" android:adjustViewBounds="true"/>
+                <androidx.constraintlayout.widget.ConstraintLayout android:layout_gravity="center" android:id="@+id/panicBodyLayout" android:layout_width="wrap_content" android:layout_height="match_parent">
+                    <ImageButton android:id="@+id/btnPanic" android:background="@null" android:layout_width="wrap_content" android:layout_height="match_parent" android:scaleType="fitCenter" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0"/>
+                    <TextView android:id="@+id/txtPanic" android:layout_width="wrap_content" android:layout_height="match_parent" android:lineSpacingMultiplier="0.8" app:autoSizeMaxTextSize="16sp" app:autoSizeMinTextSize="8sp" app:autoSizeStepGranularity="1sp" app:autoSizeTextType="1" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0"/>
+                </androidx.constraintlayout.widget.ConstraintLayout>
+            </LinearLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <FrameLayout android:id="@+id/game_root_content_container" android:layout_width="0dp" android:layout_height="0dp" android:layout_alignParentBottom="true" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toBottomOf="@+id/game_root_top_panel_layout">
+            <com.pokerstars.casinog.views.TableViewHost android:id="@+id/tableViewHost" android:layout_width="match_parent" android:layout_height="match_parent">
+                <androidx.viewpager2.widget.ViewPager2 android:orientation="horizontal" android:id="@+id/gamePager" android:layout_width="match_parent" android:layout_height="match_parent"/>
+            </com.pokerstars.casinog.views.TableViewHost>
+            <FrameLayout android:id="@+id/contentOverlayContainer" android:layout_width="match_parent" android:layout_height="match_parent"/>
+            <LinearLayout android:layout_gravity="top|left|center_vertical|center_horizontal|center|start" android:orientation="vertical" android:id="@+id/top_container" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="7dp">
+                <androidx.constraintlayout.widget.ConstraintLayout android:layout_gravity="center" android:id="@+id/panicPortraitBodyLayout" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <ImageButton android:id="@+id/btnPanicPortrait" android:background="@null" android:layout_width="wrap_content" android:layout_height="match_parent" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0"/>
+                    <TextView android:layout_gravity="center" android:id="@+id/txtPanicPortrait" android:layout_width="wrap_content" android:layout_height="match_parent" android:lineSpacingMultiplier="0.8" app:autoSizeMaxTextSize="16sp" app:autoSizeMinTextSize="8sp" app:autoSizeStepGranularity="1sp" app:autoSizeTextType="1" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0"/>
+                </androidx.constraintlayout.widget.ConstraintLayout>
+                <ImageButton android:id="@+id/btnMenuPortrait" android:background="@null" android:layout_width="wrap_content" android:layout_height="wrap_content" android:adjustViewBounds="true"/>
+            </LinearLayout>
+        </FrameLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <com.google.android.material.navigation.NavigationView android:layout_gravity="start" android:id="@+id/menuDrawer" android:layout_width="wrap_content" android:layout_height="match_parent"/>
+</androidx.drawerlayout.widget.DrawerLayout>

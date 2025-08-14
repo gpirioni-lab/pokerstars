@@ -1,0 +1,23 @@
+package com.google.android.exoplayer2.analytics;
+
+import com.google.android.exoplayer2.MediaMetadata;
+import com.google.android.exoplayer2.analytics.AnalyticsListener;
+import com.google.android.exoplayer2.util.ListenerSet;
+
+public final /* synthetic */ class v0 implements ListenerSet.Event {
+
+    /* renamed from: a  reason: collision with root package name */
+    public final /* synthetic */ AnalyticsListener.EventTime f16572a;
+
+    /* renamed from: b  reason: collision with root package name */
+    public final /* synthetic */ MediaMetadata f16573b;
+
+    public /* synthetic */ v0(AnalyticsListener.EventTime eventTime, MediaMetadata mediaMetadata) {
+        this.f16572a = eventTime;
+        this.f16573b = mediaMetadata;
+    }
+
+    public final void invoke(Object obj) {
+        ((AnalyticsListener) obj).onPlaylistMetadataChanged(this.f16572a, this.f16573b);
+    }
+}

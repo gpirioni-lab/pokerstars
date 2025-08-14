@@ -1,0 +1,389 @@
+{
+  "cfg": {
+    "starscrm": {
+      "BRAND": "pokerstarscasino",
+      "POKERSTARSCASINONGTOP": "POKERSTARSCASINONGTOP",
+      "POKERSTARSCASINONGTOPV2": "POKERSTARSCASINONGTOPV2",
+      "POKERSTARSCASINONGTOPV2AND": "POKERSTARSCASINONGTOPV2AND",
+      "POKERSTARSCASINONGSUB1": "POKERSTARSCASINONGSUB1",
+      "POKERSTARSCASINONGSUB2": "POKERSTARSCASINONGSUB2",
+      "POKERSTARSCASINONGSUB3": "POKERSTARSCASINONGSUB3",
+      "POKERSTARSCASINOVEGASNGTOP": "POKERSTARSCASINOVEGASNGTOP",
+      "POKERSTARSCASINOVEGASNGSUB1": "POKERSTARSCASINOVEGASNGSUB1",
+      "POKERSTARSCASINOVEGASNGSUB2": "POKERSTARSCASINOVEGASNGSUB2",
+      "POKERSTARSCASINOVEGASNGSUB3": "POKERSTARSCASINOVEGASNGSUB3",
+      "POKERSTARSCASINONGWHATSNEW": "POKERSTARSCASINONGWHATSNEW",
+      "POKERSTARSCASINONGNEWGAMES": "POKERSTARSCASINONGNEWGAMES",
+      "POKERSTARSCASINONGUPDATE": "POKERSTARSCASINONGUPDATE",
+      "WELCOMEBONUSNG": "WELCOMEBONUSNG",
+      "MOBILENGPOSTLOGIN": "MOBILENGPOSTLOGIN"
+    },
+    "onetrust-endpoint": "cdn.cookielaw.org"
+  },
+  "production": {
+    "arba": {
+      "ua": {
+        "appkey": "aR4aM3rAR2iPNxwHyIiw2Q",
+        "appsecret": "l1-27k6rR6S_lG3u4A0gGg"
+      },
+      "appsflyer": {
+        "devkey": "8j7HP5CkPkV4ih2vqd7zMa"
+      },
+      "ga": {
+        "trackerid": "UA-89194818-1"
+      }
+    },
+    "bg": {
+      "ua": {
+        "appkey": "HnObJWtaRluEHs6WIKdBYA",
+        "appsecret": "Bm7Nn6u0Rtm39HUNPoYIYw"
+      },
+      "appsflyer": {
+        "devkey": "8j7HP5CkPkV4ih2vqd7zMa"
+      },
+      "ga": {
+        "trackerid": "UA-89194818-1"
+      }
+    },
+    "com": {
+      "ua": {
+        "appkey": "aR4aM3rAR2iPNxwHyIiw2Q",
+        "appsecret": "l1-27k6rR6S_lG3u4A0gGg"
+      },
+      "appsflyer": {
+        "devkey": "8j7HP5CkPkV4ih2vqd7zMa"
+      },
+      "ga": {
+        "trackerid": "UA-89194818-1"
+      },
+      "oneTrust": {
+        "appId": "45cca231-a7a6-4127-b1ac-bdbf3a41a1b5"
+      }
+    },
+    "caon": {
+      "ua": {
+        "appkey": "JdyRbcqlQT2R6NVR3tXApA",
+        "appsecret": "bfk1fxMYSAqy54KJwiIp3g"
+      },
+      "appsflyer": {
+        "devkey": "8j7HP5CkPkV4ih2vqd7zMa"
+      },
+      "ga": {
+        "trackerid": "UA-89194818-1"
+      },
+      "oneTrust": {
+        "appId": "83a02cb6-0341-4250-a265-d5921bb0d49d"
+      }
+    },
+    "es": {
+      "ua": {
+        "appkey": "okB32_NbSuW_-zxVkNosQQ",
+        "appsecret": "8Pma1s19RGKg0DTlcNQAJQ"
+      },
+      "appsflyer": {
+        "devkey": "8j7HP5CkPkV4ih2vqd7zMa"
+      },
+      "ga": {
+        "trackerid": "UA-89194818-1"
+      },
+      "oneTrust": {
+        "appId": "cf800cf6-9147-4d64-91a0-acabb061410a"
+      }
+    },
+    "eu": {
+      "ua": {
+        "appkey": "uIexhp5nQRCdXCqn3bbfTA",
+        "appsecret": "OaiXSm8MSqu1uTEzCN76Kg"
+      },
+      "appsflyer": {
+        "devkey": "8j7HP5CkPkV4ih2vqd7zMa"
+      },
+      "ga": {
+        "trackerid": "UA-89194818-1"
+      },
+      "oneTrust": {
+        "appId": "f3d453cf-bf1b-45f6-aa1d-28aea9f682af"
+      }
+    },
+    "it": {
+      "ua": {
+        "appkey": "ZmVI-4E2TSi8xzF6cPPHIA",
+        "appsecret": "Pdnf8TRyRq-Rz49UYw0XJA"
+      },
+      "appsflyer": {
+        "devkey": "8j7HP5CkPkV4ih2vqd7zMa"
+      },
+      "ga": {
+        "trackerid": "UA-89194818-1"
+      },
+      "oneTrust": {
+        "appId": "2d83a3ad-4421-422a-823c-f39393618db7"
+      }
+    },
+    "nl": {
+      "todo": "Set the UA keys correctly",
+      "ua": {
+        "appkey": "I-JKD4ZIQW2-XC_iMGTytg",
+        "appsecret": "gN44e7l2T36n9oQ8qY6X0w"
+      },
+      "appsflyer": {
+        "devkey": "8j7HP5CkPkV4ih2vqd7zMa"
+      },
+      "ga": {
+        "trackerid": "UA-89194818-1"
+      }
+    },
+    "ro": {
+      "ua": {
+        "appkey": "qscGgUYHRdyerB-6qZEXNQ",
+        "appsecret": "eBPxs9khQhqS1EHVrc7UCQ"
+      },
+      "appsflyer": {
+        "devkey": "8j7HP5CkPkV4ih2vqd7zMa"
+      },
+      "ga": {
+        "trackerid": "UA-89194818-1"
+      },
+      "oneTrust": {
+        "appId": "08f532cc-0b29-4b53-a652-cef43c695ef2"
+      }
+    },
+    "uk": {
+      "ua": {
+        "appkey": "-kLVde1ZQB6qyYhSJv9vaw",
+        "appsecret": "rLHwJ8d8RO6oFK-MuLbZdA"
+      },
+      "appsflyer": {
+        "devkey": "8j7HP5CkPkV4ih2vqd7zMa"
+      },
+      "ga": {
+        "trackerid": "UA-89194818-1"
+      },
+      "oneTrust": {
+        "appId": "0d6515f2-abdb-4c67-9801-bd90a19649f8"
+      }
+    },
+    "usmi": {
+      "ua": {
+        "appkey": "tBBmn3rQTv2ihtkovDnB0g",
+        "appsecret": "CjJuFNTMTzKLjrfqXj51Ow"
+      },
+      "appsflyer": {
+        "devkey": "8j7HP5CkPkV4ih2vqd7zMa"
+      },
+      "ga": {
+        "trackerid": "UA-89194818-1"
+      }
+    },
+    "usnj": {
+      "ua": {
+        "appkey": "57Bs9_pqTU2VbyGCeUhMug",
+        "appsecret": "zQdg1zbLT6CTprhDw6Ydsg"
+      },
+      "appsflyer": {
+        "devkey": "8j7HP5CkPkV4ih2vqd7zMa"
+      },
+      "ga": {
+        "trackerid": "UA-89194818-1"
+      }
+    },
+    "uspa": {
+      "ua": {
+        "appkey": "GEcSlMQ3T92a3dAtnO2ysw",
+        "appsecret": "xep1OFErQ1usOggQwFOTUg"
+      },
+      "appsflyer": {
+        "devkey": "8j7HP5CkPkV4ih2vqd7zMa"
+      },
+      "ga": {
+        "trackerid": "UA-89194818-1"
+      },
+      "oneTrust": {
+        "appId": "a5fcb49c-8ae1-4fea-927e-937d3eb7fb99"
+      }
+    }
+  },
+  "qa": {
+    "arba": {
+      "ua": {
+        "appkey": "qEsjCDguRHG1iX1g5hrVdg",
+        "appsecret": "6zXDYlQkQBaXGDb0xdgU-w"
+      },
+      "appsflyer": {
+        "devkey": "8j7HP5CkPkV4ih2vqd7zMa"
+      },
+      "ga": {
+        "trackerid": "UA-47268742-11"
+      }
+    },
+    "bg": {
+      "ua": {
+        "appkey": "PXr_2zPAQJiEfh-HlxdNRA",
+        "appsecret": "CL-BWt_RTc6YMO9cKeSflw"
+      },
+      "appsflyer": {
+        "devkey": "8j7HP5CkPkV4ih2vqd7zMa"
+      },
+      "ga": {
+        "trackerid": "UA-47268742-11"
+      }
+    },
+    "com": {
+      "ua": {
+        "appkey": "qEsjCDguRHG1iX1g5hrVdg",
+        "appsecret": "6zXDYlQkQBaXGDb0xdgU-w"
+      },
+      "appsflyer": {
+        "devkey": "8j7HP5CkPkV4ih2vqd7zMa"
+      },
+      "ga": {
+        "trackerid": "UA-47268742-11"
+      },
+      "oneTrust": {
+        "appId": "45cca231-a7a6-4127-b1ac-bdbf3a41a1b5-test"
+      }
+    },
+    "caon": {
+      "ua": {
+        "appkey": "7n7zWbNiTxOKHfsVwRibzA",
+        "appsecret": "emvLgOkIQrKSjdxPYSiKUw"
+      },
+      "appsflyer": {
+        "devkey": "8j7HP5CkPkV4ih2vqd7zMa"
+      },
+      "ga": {
+        "trackerid": "UA-89194818-1"
+      },
+      "oneTrust": {
+        "appId": "83a02cb6-0341-4250-a265-d5921bb0d49d-test"
+      }
+    },
+    "es": {
+      "ua": {
+        "appkey": "-x4SQVmsSs29P7JHe0S81w",
+        "appsecret": "2m7jEMOAR92EVteVjXa8ow"
+      },
+      "appsflyer": {
+        "devkey": "8j7HP5CkPkV4ih2vqd7zMa"
+      },
+      "ga": {
+        "trackerid": "UA-47268742-11"
+      },
+      "oneTrust": {
+        "appId": "cf800cf6-9147-4d64-91a0-acabb061410a-test"
+      }
+    },
+    "eu": {
+      "ua": {
+        "appkey": "PXr_2zPAQJiEfh-HlxdNRA",
+        "appsecret": "CL-BWt_RTc6YMO9cKeSflw"
+      },
+      "appsflyer": {
+        "devkey": "8j7HP5CkPkV4ih2vqd7zMa"
+      },
+      "ga": {
+        "trackerid": "UA-47268742-11"
+      },
+      "oneTrust": {
+        "appId": "f3d453cf-bf1b-45f6-aa1d-28aea9f682af-test"
+      }
+    },
+    "it": {
+      "ua": {
+        "appkey": "-x4SQVmsSs29P7JHe0S81w",
+        "appsecret": "2m7jEMOAR92EVteVjXa8ow"
+      },
+      "appsflyer": {
+        "devkey": "8j7HP5CkPkV4ih2vqd7zMa"
+      },
+      "ga": {
+        "trackerid": "UA-47268742-11"
+      },
+      "oneTrust": {
+        "appId": "2d83a3ad-4421-422a-823c-f39393618db7-test"
+      }
+    },
+    "nl": {
+      "todo": "Set the UA keys correctly",
+      "ua": {
+        "appkey": "I-JKD4ZIQW2-XC_iMGTytg",
+        "appsecret": "gN44e7l2T36n9oQ8qY6X0w"
+      },
+      "appsflyer": {
+        "devkey": "8j7HP5CkPkV4ih2vqd7zMa"
+      },
+      "ga": {
+        "trackerid": "UA-89194818-1"
+      }
+    },
+    "ro": {
+      "ua": {
+        "appkey": "-x4SQVmsSs29P7JHe0S81w",
+        "appsecret": "2m7jEMOAR92EVteVjXa8ow"
+      },
+      "appsflyer": {
+        "devkey": "8j7HP5CkPkV4ih2vqd7zMa"
+      },
+      "ga": {
+        "trackerid": "UA-47268742-11"
+      },
+      "oneTrust": {
+        "appId": "08f532cc-0b29-4b53-a652-cef43c695ef2-test"
+      }
+    },
+    "uk": {
+      "ua": {
+        "appkey": "-x4SQVmsSs29P7JHe0S81w",
+        "appsecret": "2m7jEMOAR92EVteVjXa8ow"
+      },
+      "appsflyer": {
+        "devkey": "8j7HP5CkPkV4ih2vqd7zMa"
+      },
+      "ga": {
+        "trackerid": "UA-47268742-11"
+      },
+      "oneTrust": {
+        "appId": "0d6515f2-abdb-4c67-9801-bd90a19649f8-test"
+      }
+    },
+    "usmi": {
+      "ua": {
+        "appkey": "27Vz270IQlC8WK3QV5JePw",
+        "appsecret": "78gX34gORrGkPye3WgDtAQ"
+      },
+      "appsflyer": {
+        "devkey": "8j7HP5CkPkV4ih2vqd7zMa"
+      },
+      "ga": {
+        "trackerid": "UA-89194818-1"
+      }
+    },
+    "usnj": {
+      "ua": {
+        "appkey": "PXr_2zPAQJiEfh-HlxdNRA",
+        "appsecret": "CL-BWt_RTc6YMO9cKeSflw"
+      },
+      "appsflyer": {
+        "devkey": "8j7HP5CkPkV4ih2vqd7zMa"
+      },
+      "ga": {
+        "trackerid": "UA-47268742-11"
+      }
+    },
+    "uspa": {
+      "ua": {
+        "appkey": "D1eq17ABTbyJxRMH3dE23A",
+        "appsecret": "rhlaAsWwT6Sk_PtkSnie7w"
+      },
+      "appsflyer": {
+        "devkey": "8j7HP5CkPkV4ih2vqd7zMa"
+      },
+      "ga": {
+        "trackerid": "UA-47268742-11"
+      },
+      "oneTrust": {
+        "appId": "a5fcb49c-8ae1-4fea-927e-937d3eb7fb99-test"
+      }
+    }
+  }
+}

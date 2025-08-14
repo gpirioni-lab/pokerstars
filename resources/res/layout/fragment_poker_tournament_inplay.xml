@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:id="@+id/scroll" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintTop_toTopOf="0">
+    <LinearLayout android:orientation="vertical" android:id="@+id/mainLayout" android:layout_width="match_parent" android:layout_height="wrap_content" android:divider="@drawable/divider_list_item" android:animateLayoutChanges="true" android:showDividers="middle">
+        <include android:id="@+id/inPlayStatus" layout="@layout/tournament_inplay_status"/>
+        <include android:id="@+id/inPlayTimers" layout="@layout/tournament_inplay_timers"/>
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:animateLayoutChanges="true">
+            <include android:id="@+id/inPlayLevelInfo" layout="@layout/tournament_inplay_level_info"/>
+            <include android:id="@+id/inPlayRebuyInfo" layout="@layout/tournament_inplay_rebuy_info"/>
+        </LinearLayout>
+        <include android:id="@+id/inPlayStacks" layout="@layout/tournament_inplay_stacks"/>
+        <include android:id="@+id/inPlayPlayerInfo" layout="@layout/tournament_inplay_player_info"/>
+        <include android:id="@+id/inPlayPrize" layout="@layout/tournament_inplay_prize"/>
+    </LinearLayout>
+</ScrollView>

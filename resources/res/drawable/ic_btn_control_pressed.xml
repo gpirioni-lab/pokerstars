@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:height="26dp" android:width="26dp" android:viewportWidth="28" android:viewportHeight="28">
+    <group>
+        <clip-path android:pathData="M0,0h28v28h-28z"/>
+        <path android:fillColor="@color/lobby_topbar_default" android:pathData="M14,14m-13.5,0a13.5,13.5 0,1 1,27 0a13.5,13.5 0,1 1,-27 0" android:strokeColor="@color/lobby_topbar_default" android:strokeWidth="1"/>
+        <path android:fillColor="@color/lobby_topbar_background" android:pathData="M19.8293,9H22V11H19.8293C19.4175,12.1652 18.3062,13 17,13C15.6938,13 14.5825,12.1652 14.1707,11H6V9H14.1707C14.5825,7.8348 15.6938,7 17,7C18.3062,7 19.4175,7.8348 19.8293,9Z" android:fillType="1"/>
+        <path android:fillColor="@color/lobby_topbar_background" android:pathData="M13.8293,17H22V19H13.8293C13.4175,20.1652 12.3062,21 11,21C9.6938,21 8.5825,20.1652 8.1707,19H6V17H8.1707C8.5825,15.8348 9.6938,15 11,15C12.3062,15 13.4175,15.8348 13.8293,17Z" android:fillType="1"/>
+        <path android:fillColor="@color/lobby_topbar_default" android:pathData="M11,18m-1,0a1,1 0,1 1,2 0a1,1 0,1 1,-2 0"/>
+        <path android:fillColor="@color/lobby_topbar_default" android:pathData="M17,10m-1,0a1,1 0,1 1,2 0a1,1 0,1 1,-2 0"/>
+    </group>
+</vector>

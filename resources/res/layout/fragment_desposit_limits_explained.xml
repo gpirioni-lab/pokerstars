@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:id="@+id/mainLayout" android:layout_width="match_parent" android:layout_height="match_parent">
+    <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0">
+        <androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@+id/clContainer" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@+id/llBottomContainer">
+            <com.google.android.material.appbar.AppBarLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                <com.google.android.material.appbar.CollapsingToolbarLayout android:layout_width="match_parent" android:layout_height="match_parent" app:layout_scrollFlags="3">
+                    <ImageView android:id="@+id/ivBanner" android:layout_width="match_parent" android:layout_height="200dp" android:scaleType="fitXY" android:layout_alignParentTop="true" app:layout_collapseMode="2"/>
+                </com.google.android.material.appbar.CollapsingToolbarLayout>
+                <RelativeLayout android:id="@+id/container" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <androidx.appcompat.widget.LinearLayoutCompat android:orientation="vertical" android:id="@+id/llViewContainer" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_alignParentTop="true">
+                        <TextView android:layout_gravity="start" android:id="@+id/tvTitle" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                    </androidx.appcompat.widget.LinearLayoutCompat>
+                </RelativeLayout>
+            </com.google.android.material.appbar.AppBarLayout>
+            <androidx.recyclerview.widget.RecyclerView android:id="@+id/rvDetailsList" android:layout_width="match_parent" android:layout_height="match_parent" app:layout_behavior="com.google.android.material.appbar.AppBarLayout$ScrollingViewBehavior"/>
+        </androidx.coordinatorlayout.widget.CoordinatorLayout>
+        <androidx.appcompat.widget.LinearLayoutCompat android:orientation="vertical" android:id="@+id/llBottomContainer" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+            <Button android:layout_gravity="center" android:id="@+id/btnContinue" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        </androidx.appcompat.widget.LinearLayoutCompat>
+    </RelativeLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

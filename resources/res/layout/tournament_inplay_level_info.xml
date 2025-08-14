@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@+id/levelLayout" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:id="@+id/curLevelTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0"/>
+        <LinearLayout android:gravity="left|center_vertical|center_horizontal|center|start" android:orientation="vertical" android:id="@+id/curLevelLayout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" app:layout_constraintBottom_toTopOf="@+id/anteTitle" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toBottomOf="@+id/curLevelTitle">
+            <TextView android:id="@+id/blindsTitle" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <TextView android:id="@+id/buttonBlindTitle" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <TextView android:id="@+id/sbValue" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <TextView android:id="@+id/bbValue" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        </LinearLayout>
+        <TextView android:id="@+id/anteTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_above="@+id/anteValue" app:layout_constraintBottom_toTopOf="@+id/anteValue" app:layout_constraintStart_toStartOf="0"/>
+        <TextView android:id="@+id/anteValue" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintStart_toStartOf="0"/>
+        <TextView android:id="@+id/nextLevelTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintEnd_toEndOf="0" app:layout_constraintTop_toTopOf="0"/>
+        <LinearLayout android:gravity="right|center_vertical|center_horizontal|center|end" android:orientation="vertical" android:id="@+id/nextBlindsLayout" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toTopOf="@+id/nextAnteTitle" app:layout_constraintEnd_toEndOf="0" app:layout_constraintTop_toBottomOf="@+id/nextLevelTitle">
+            <TextView android:id="@+id/nextBlindsTitle" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <TextView android:id="@+id/nextButtonBlindTitle" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <TextView android:id="@+id/nextSbValue" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <TextView android:id="@+id/nextBbValue" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        </LinearLayout>
+        <TextView android:id="@+id/nextAnteTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toTopOf="@+id/nextAnteValue" app:layout_constraintEnd_toEndOf="0"/>
+        <TextView android:id="@+id/nextAnteValue" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toEndOf="0"/>
+        <FrameLayout android:layout_width="wrap_content" android:layout_height="match_parent" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toEndOf="0" app:layout_constraintHeight_default="1" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toBottomOf="@+id/curLevelTitle" app:layout_constraintWidth_default="1">
+            <com.pokerstars.casinog.views.CircularTimeBar android:layout_gravity="center" android:id="@+id/levelTimebar" android:layout_width="wrap_content" android:layout_height="match_parent"/>
+        </FrameLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</merge>

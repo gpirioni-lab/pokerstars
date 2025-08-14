@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:id="@+id/cardLayout" android:clipToPadding="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:stateListAnimator="@animator/lift_on_touch" app:cardCornerRadius="6dp">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@+id/background" android:layout_width="match_parent" android:layout_height="wrap_content" android:scaleType="fitCenter" android:adjustViewBounds="true"/>
+        <ImageView android:id="@+id/ticket" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentTop="true" android:layout_alignParentRight="true"/>
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@+id/mainLayout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignTop="@+id/background" android:layout_alignBottom="@+id/background" android:layout_alignStart="@+id/background" android:layout_alignEnd="@+id/background">
+            <ImageView android:id="@+id/buyInPin" android:layout_width="wrap_content" android:layout_height="0dp" android:scaleType="fitCenter" android:adjustViewBounds="true" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0"/>
+            <View android:id="@+id/guidelineBuyInPrice" android:layout_width="1dp" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="@+id/buyInPin" app:layout_constraintEnd_toEndOf="@+id/buyInPin" app:layout_constraintHorizontal_bias="0.67" app:layout_constraintStart_toStartOf="@+id/buyInPin" app:layout_constraintTop_toTopOf="@+id/buyInPin"/>
+            <TextView android:id="@+id/buyInPrice" android:layout_width="0dp" android:layout_height="0dp" app:layout_constraintBottom_toBottomOf="@+id/buyInPin" app:layout_constraintEnd_toStartOf="@+id/guidelineBuyInPrice" app:layout_constraintStart_toStartOf="@+id/buyInPin" app:layout_constraintTop_toTopOf="@+id/buyInPin"/>
+            <TextView android:textColor="@android:color/white" android:id="@+id/info" android:background="@android:color/black" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0"/>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </RelativeLayout>
+</androidx.cardview.widget.CardView>

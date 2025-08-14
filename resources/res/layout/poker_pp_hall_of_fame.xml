@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@+id/hallOfFameLayout" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:id="@+id/hallOfFameTextLayout" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintStart_toStartOf="@+id/hallOfFameIcon" app:layout_constraintTop_toTopOf="@+id/hallOfFameIcon">
+            <TextView android:textColor="@android:color/white" android:layout_gravity="center" android:id="@+id/hallOfFameTitle" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <TextView android:layout_gravity="center_horizontal" android:id="@+id/hallOfFameInfo" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textAlignment="center"/>
+        </LinearLayout>
+        <ImageView android:id="@+id/hallOfFameIcon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:scaleType="centerCrop" android:adjustViewBounds="true" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0"/>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</merge>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<transition xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt">
+    <item android:drawable="@drawable/must_go_jackpot_background_hot_end_state"/>
+    <item android:drawable="@drawable/must_go_jackpot_background_hot_start_state"/>
+</transition>

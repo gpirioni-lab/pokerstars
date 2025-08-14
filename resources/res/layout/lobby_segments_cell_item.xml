@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:id="@+id/title_tabs_layout" android:background="@drawable/topbar_switch" android:padding="1dp" android:clipToPadding="true" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_centerInParent="true">
+    <com.google.android.material.tabs.TabLayout android:id="@+id/tabLayout" android:layout_width="wrap_content" android:layout_height="match_parent" android:textAlignment="center" app:tabBackground="@drawable/lobby_navbar_selector" app:tabContentStart="0dp" app:tabGravity="0" app:tabIndicatorHeight="0dp" app:tabMode="1" app:tabSelectedTextColor="@color/lobby_topbar_background" app:tabTextColor="@color/lobby_topbar_default"/>
+</FrameLayout>

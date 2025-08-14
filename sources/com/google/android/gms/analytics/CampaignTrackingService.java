@@ -1,0 +1,17 @@
+package com.google.android.gms.analytics;
+
+import android.app.Service;
+import android.content.Intent;
+import android.os.IBinder;
+import androidx.annotation.NonNull;
+import androidx.annotation.Nullable;
+import androidx.annotation.VisibleForTesting;
+
+@VisibleForTesting
+@Deprecated
+public class CampaignTrackingService extends Service {
+    @Nullable
+    public IBinder onBind(@NonNull Intent intent) {
+        return null;
+    }
+}

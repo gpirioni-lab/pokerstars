@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:id="@+id/account_created_main_layout" android:layout_width="match_parent" android:layout_height="match_parent">
+    <ImageView android:id="@+id/account_created_background" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop"/>
+    <RelativeLayout android:layout_gravity="center_horizontal" android:id="@+id/account_created_content_layout" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent">
+        <TextView android:textAppearance="@style/TextAppearance.Material.Headline" android:id="@+id/account_created_title" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <TextView android:textAppearance="@style/TextAppearance.Material.Headline" android:gravity="center_horizontal" android:id="@+id/account_created_message" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@+id/account_created_title" android:layout_centerHorizontal="true"/>
+        <FrameLayout android:id="@+id/account_created_webview_layout" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@+id/account_created_bottom_layout" android:layout_below="@+id/account_created_message" android:layout_centerHorizontal="true">
+            <com.pokerstars.casinog.views.MfWebView android:layout_gravity="center" android:id="@+id/account_created_webview" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        </FrameLayout>
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@+id/account_created_bottom_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_above="@+id/accountCreatedBadges" android:layout_centerHorizontal="true">
+            <androidx.appcompat.widget.SwitchCompat android:theme="@style/AccentTheme" android:id="@+id/account_created_marketing_text" style="@style/GdprSwitch"/>
+            <Button android:id="@+id/account_created_positive_btn" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+            <TextView android:textAppearance="@style/TextAppearance.Material.Small" android:id="@+id/account_created_negative_btn" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        </LinearLayout>
+        <ImageView android:id="@+id/accountCreatedBadges" android:paddingTop="10dp" android:paddingBottom="5dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:scaleType="centerInside" android:adjustViewBounds="true" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true"/>
+    </RelativeLayout>
+</FrameLayout>

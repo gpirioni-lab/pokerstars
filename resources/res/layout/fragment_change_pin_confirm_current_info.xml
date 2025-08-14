@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.pokerstars.casinog.views.NoClickThroughFrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:layout_width="match_parent" android:layout_height="match_parent">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@+id/change_pin_container" android:descendantFocusability="beforeDescendants" android:layout_width="match_parent" android:layout_height="match_parent" android:animateLayoutChanges="true">
+        <ScrollView android:id="@+id/change_pin_scroll_view" android:layout_width="0dp" android:layout_height="0dp" app:layout_constraintBottom_toTopOf="@+id/submit_button" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0">
+            <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <com.google.android.material.textfield.TextInputLayout android:theme="@style/AccentTheme" android:id="@+id/current_password_layout" android:layout_width="match_parent" android:layout_height="wrap_content" app:errorEnabled="true" app:hintEnabled="true">
+                    <com.google.android.material.textfield.TextInputEditText android:id="@+id/current_password_edit_text" android:background="@android:color/transparent" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="1" android:maxLength="@integer/password_limit" android:inputType="textPassword" android:imeOptions="actionNext"/>
+                </com.google.android.material.textfield.TextInputLayout>
+                <TextView android:layout_gravity="center" android:id="@+id/above_pin_text" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                <include android:layout_gravity="center" android:id="@+id/stars_pin_digits_layout" android:layout_width="wrap_content" android:layout_height="wrap_content" layout="@layout/pin_view_layout"/>
+                <TextView android:id="@+id/under_pin_layout_text" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+            </LinearLayout>
+        </ScrollView>
+        <Button android:id="@+id/submit_button" android:layout_width="0dp" android:layout_height="50dp" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toBottomOf="@+id/change_pin_scroll_view" app:layout_constraintVertical_bias="0.2"/>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.pokerstars.casinog.views.NoClickThroughFrameLayout>

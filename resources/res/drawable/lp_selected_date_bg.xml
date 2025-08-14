@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:shape="rectangle">
+    <size android:height="@dimen/dayOfMonthBoxSize" android:width="@dimen/dayOfMonthBoxSize"/>
+    <corners android:radius="4dp"/>
+    <solid android:color="@color/lp_datepicker_selected_date_circle_color"/>
+</shape>

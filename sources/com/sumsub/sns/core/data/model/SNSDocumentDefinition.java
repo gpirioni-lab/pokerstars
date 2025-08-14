@@ -1,0 +1,115 @@
+package com.sumsub.sns.core.data.model;
+
+import kotlin.Metadata;
+import kotlin.jvm.internal.DefaultConstructorMarker;
+import kotlin.jvm.internal.Intrinsics;
+import kotlinx.serialization.descriptors.f;
+import kotlinx.serialization.internal.e2;
+import kotlinx.serialization.internal.p1;
+import kotlinx.serialization.internal.z1;
+import org.jetbrains.annotations.NotNull;
+import wn.c;
+import wn.j;
+import yn.d;
+
+@Metadata(bv = {}, d1 = {"\u0000:\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0002\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\b\n\u0002\b\u0002\n\u0002\u0010\u000b\n\u0002\b\r\n\u0002\u0018\u0002\n\u0002\b\u0005\b\b\u0018\u0000 \u001f2\u00020\u0001:\u0002 \u001fB\u001f\u0012\n\b\u0002\u0010\u0010\u001a\u0004\u0018\u00010\t\u0012\n\b\u0002\u0010\u0016\u001a\u0004\u0018\u00010\t¢\u0006\u0004\b\u0019\u0010\u001aB3\b\u0017\u0012\u0006\u0010\u001b\u001a\u00020\u000b\u0012\n\b\u0001\u0010\u0010\u001a\u0004\u0018\u00010\t\u0012\n\b\u0001\u0010\u0016\u001a\u0004\u0018\u00010\t\u0012\b\u0010\u001d\u001a\u0004\u0018\u00010\u001c¢\u0006\u0004\b\u0019\u0010\u001eJ!\u0010\b\u001a\u00020\u00072\u0006\u0010\u0002\u001a\u00020\u00002\u0006\u0010\u0004\u001a\u00020\u00032\u0006\u0010\u0006\u001a\u00020\u0005HÇ\u0001J\t\u0010\n\u001a\u00020\tHÖ\u0001J\t\u0010\f\u001a\u00020\u000bHÖ\u0001J\u0013\u0010\u000f\u001a\u00020\u000e2\b\u0010\r\u001a\u0004\u0018\u00010\u0001HÖ\u0003R\"\u0010\u0010\u001a\u0004\u0018\u00010\t8\u0006X\u0004¢\u0006\u0012\n\u0004\b\u0010\u0010\u0011\u0012\u0004\b\u0014\u0010\u0015\u001a\u0004\b\u0012\u0010\u0013R\"\u0010\u0016\u001a\u0004\u0018\u00010\t8\u0006X\u0004¢\u0006\u0012\n\u0004\b\u0016\u0010\u0011\u0012\u0004\b\u0018\u0010\u0015\u001a\u0004\b\u0017\u0010\u0013¨\u0006!"}, d2 = {"Lcom/sumsub/sns/core/data/model/SNSDocumentDefinition;", "", "self", "Lyn/d;", "output", "Lkotlinx/serialization/descriptors/f;", "serialDesc", "", "write$Self", "", "toString", "", "hashCode", "other", "", "equals", "idDocType", "Ljava/lang/String;", "getIdDocType", "()Ljava/lang/String;", "getIdDocType$annotations", "()V", "country", "getCountry", "getCountry$annotations", "<init>", "(Ljava/lang/String;Ljava/lang/String;)V", "seen1", "Lkotlinx/serialization/internal/z1;", "serializationConstructorMarker", "(ILjava/lang/String;Ljava/lang/String;Lkotlinx/serialization/internal/z1;)V", "Companion", "$serializer", "idensic-mobile-sdk-publicapi_release"}, k = 1, mv = {1, 7, 1})
+@j
+public final class SNSDocumentDefinition {
+    @NotNull
+    public static final Companion Companion = new Companion((DefaultConstructorMarker) null);
+    private final String country;
+    private final String idDocType;
+
+    @Metadata(bv = {}, d1 = {"\u0000\u0014\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0004\b\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0005\u0010\u0006J\u000f\u0010\u0004\u001a\b\u0012\u0004\u0012\u00020\u00030\u0002HÆ\u0001¨\u0006\u0007"}, d2 = {"Lcom/sumsub/sns/core/data/model/SNSDocumentDefinition$Companion;", "", "Lwn/c;", "Lcom/sumsub/sns/core/data/model/SNSDocumentDefinition;", "serializer", "<init>", "()V", "idensic-mobile-sdk-publicapi_release"}, k = 1, mv = {1, 7, 1})
+    public static final class Companion {
+        private Companion() {
+        }
+
+        public /* synthetic */ Companion(DefaultConstructorMarker defaultConstructorMarker) {
+            this();
+        }
+
+        @NotNull
+        public final c<SNSDocumentDefinition> serializer() {
+            return SNSDocumentDefinition$$serializer.INSTANCE;
+        }
+    }
+
+    public SNSDocumentDefinition() {
+        this((String) null, (String) null, 3, (DefaultConstructorMarker) null);
+    }
+
+    public /* synthetic */ SNSDocumentDefinition(int i10, String str, String str2, z1 z1Var) {
+        if ((i10 & 0) != 0) {
+            p1.a(i10, 0, SNSDocumentDefinition$$serializer.INSTANCE.getDescriptor());
+        }
+        if ((i10 & 1) == 0) {
+            this.idDocType = null;
+        } else {
+            this.idDocType = str;
+        }
+        if ((i10 & 2) == 0) {
+            this.country = null;
+        } else {
+            this.country = str2;
+        }
+    }
+
+    public static final void write$Self(@NotNull SNSDocumentDefinition sNSDocumentDefinition, @NotNull d dVar, @NotNull f fVar) {
+        boolean z10 = false;
+        if (dVar.z(fVar, 0) || sNSDocumentDefinition.idDocType != null) {
+            dVar.i(fVar, 0, e2.f43502a, sNSDocumentDefinition.idDocType);
+        }
+        if (dVar.z(fVar, 1) || sNSDocumentDefinition.country != null) {
+            z10 = true;
+        }
+        if (z10) {
+            dVar.i(fVar, 1, e2.f43502a, sNSDocumentDefinition.country);
+        }
+    }
+
+    public boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof SNSDocumentDefinition)) {
+            return false;
+        }
+        SNSDocumentDefinition sNSDocumentDefinition = (SNSDocumentDefinition) obj;
+        return Intrinsics.a(this.idDocType, sNSDocumentDefinition.idDocType) && Intrinsics.a(this.country, sNSDocumentDefinition.country);
+    }
+
+    public final String getCountry() {
+        return this.country;
+    }
+
+    public final String getIdDocType() {
+        return this.idDocType;
+    }
+
+    public int hashCode() {
+        String str = this.idDocType;
+        int i10 = 0;
+        int hashCode = (str == null ? 0 : str.hashCode()) * 31;
+        String str2 = this.country;
+        if (str2 != null) {
+            i10 = str2.hashCode();
+        }
+        return hashCode + i10;
+    }
+
+    @NotNull
+    public String toString() {
+        return "SNSDocumentDefinition(idDocType=" + this.idDocType + ", country=" + this.country + ')';
+    }
+
+    public SNSDocumentDefinition(String str, String str2) {
+        this.idDocType = str;
+        this.country = str2;
+    }
+
+    /* JADX INFO: this call moved to the top of the method (can break code semantics) */
+    public /* synthetic */ SNSDocumentDefinition(String str, String str2, int i10, DefaultConstructorMarker defaultConstructorMarker) {
+        this((i10 & 1) != 0 ? null : str, (i10 & 2) != 0 ? null : str2);
+    }
+}

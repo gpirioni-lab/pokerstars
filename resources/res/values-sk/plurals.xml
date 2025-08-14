@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="exo_controls_fastforward_by_amount_description">
+        <item quantity="one">Pretočiť dopredu o %d sekundu</item>
+        <item quantity="few">Pretočiť dopredu o %d sekundy</item>
+        <item quantity="many">Pretočiť dopredu o %d sekundy</item>
+        <item quantity="other">Pretočiť dopredu o %d sekúnd</item>
+    </plurals>
+    <plurals name="exo_controls_rewind_by_amount_description">
+        <item quantity="one">Pretočiť späť o %d sekundu</item>
+        <item quantity="few">Pretočiť späť o %d sekundy</item>
+        <item quantity="many">Pretočiť späť o %d sekundy</item>
+        <item quantity="other">Pretočiť späť o %d sekúnd</item>
+    </plurals>
+    <plurals name="lp_accessibility_links">
+        <item quantity="one">%1$s prepojenie</item>
+        <item quantity="other">%1$s prepojenia/prepojení</item>
+    </plurals>
+    <plurals name="lp_ttr_message_days">
+        <item quantity="one">%1$s deň</item>
+        <item quantity="other">%1$s dni/dní</item>
+    </plurals>
+    <plurals name="lp_ttr_message_hours">
+        <item quantity="one">%1$s hodina</item>
+        <item quantity="other">%1$s hod.</item>
+    </plurals>
+    <plurals name="lp_ttr_message_minutes">
+        <item quantity="one">%1$s minúta</item>
+        <item quantity="other">%1$s min.</item>
+    </plurals>
+    <plurals name="lp_unread_message">
+        <item quantity="one">%1$d NEPREČÍTANÁ SPRÁVA</item>
+        <item quantity="other">NEPREČÍTANÝCH SPRÁV: %1$d</item>
+    </plurals>
+    <plurals name="lpmessaging_ui_quick_replies_count">
+        <item quantity="one">%1$d položka celkovo</item>
+        <item quantity="other">Celkový počet položiek: %1$d</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d nové upozornenie</item>
+        <item quantity="few">%d nové upozornenia</item>
+        <item quantity="many">%d new notifications</item>
+        <item quantity="other">%d nových upozornení</item>
+    </plurals>
+    <plurals name="ua_selected_count">
+        <item quantity="one">%1$d jeden zvolený</item>
+        <item quantity="few">%1$d zopár zvolených</item>
+        <item quantity="many">%1$d veľa zvolených</item>
+        <item quantity="other">%1$d ďalší zvolený</item>
+    </plurals>
+</resources>

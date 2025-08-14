@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:orientation="vertical" android:id="@+id/mainLayout" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <LinearLayout android:id="@+id/firstBuyInBar" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:gravity="start" android:id="@+id/satelliteLabel" android:visibility="invisible" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"/>
+        <TextView android:gravity="end" android:id="@+id/satelliteLink" android:visibility="invisible" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"/>
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@+id/secondBuyInBar" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <androidx.emoji.widget.EmojiTextView android:gravity="start" android:id="@+id/buyInLabel" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <com.google.android.flexbox.FlexboxLayout android:id="@+id/badgeContainer" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" app:alignItems="2" app:dividerDrawable="@drawable/divider_flexbox" app:flexWrap="1" app:justifyContent="1" app:showDivider="2"/>
+    </LinearLayout>
+</LinearLayout>

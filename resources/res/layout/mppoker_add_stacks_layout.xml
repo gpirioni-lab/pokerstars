@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.pokerstars.mppoker.impl.AddStacksView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:layout_gravity="center" android:background="@drawable/mppoker_black_with_corners" android:padding="20dp" android:layout_width="wrap_content" android:layout_height="wrap_content">
+    <ScrollView android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <TextView android:textColor="#fff" android:gravity="center" android:id="@+id/add_stacks_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerHorizontal="true"/>
+            <TextView android:textColor="#fff" android:id="@+id/add_stacks_message" android:background="@drawable/mppoker_chat_background" android:padding="5dp" android:layout_width="320dp" android:layout_height="wrap_content" android:layout_margin="10dp" android:layout_below="@+id/add_stacks_title" android:layout_centerHorizontal="true"/>
+            <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@+id/add_stacks_slider_container" android:padding="10dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@+id/add_stacks_message" android:layout_centerHorizontal="true">
+                <TextView android:textColor="#fff" android:gravity="center" android:id="@+id/add_stacks_minus" android:background="@drawable/mppoker_red_gradient_with_corners" android:layout_width="40dp" android:layout_height="40dp" android:text="-"/>
+                <SeekBar android:id="@+id/add_stacks_slider" android:layout_width="250dp" android:layout_height="wrap_content" android:layout_margin="10dp" android:progressTint="#888" android:progressBackgroundTint="#888" android:thumbTint="#fff" style="@style/Widget.AppCompat.SeekBar"/>
+                <TextView android:textColor="#fff" android:gravity="center" android:id="@+id/add_stacks_plus" android:background="@drawable/mppoker_red_gradient_with_corners" android:layout_width="40dp" android:layout_height="40dp" android:text="+"/>
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@+id/add_stacks_slider_container" android:layout_centerHorizontal="true">
+                <TextView android:textColor="#fff" android:gravity="center" android:id="@+id/add_stacks_add_button" android:background="@drawable/mppoker_red_gradient_with_corners" android:padding="5dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="20dp" android:minWidth="80dp"/>
+                <TextView android:textColor="#fff" android:gravity="center" android:id="@+id/add_stacks_close_button" android:background="@drawable/mppoker_gray_gradient_with_corners" android:padding="5dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="20dp" android:minWidth="80dp"/>
+            </LinearLayout>
+        </RelativeLayout>
+    </ScrollView>
+</com.pokerstars.mppoker.impl.AddStacksView>

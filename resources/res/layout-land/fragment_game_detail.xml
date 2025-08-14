@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.pokerstars.casinog.views.SwipeMaterialCardView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:theme="@style/Theme.MaterialComponents.DayNight" android:gravity="center" android:id="@+id/mainLayout" android:layout_width="match_parent" android:layout_height="match_parent" app:cardBackgroundColor="@android:color/transparent">
+    <RelativeLayout android:id="@+id/rlOutsideContainer" android:layout_width="match_parent" android:layout_height="match_parent">
+        <RelativeLayout android:gravity="center" android:id="@+id/rlContentContainer" android:layout_width="match_parent" android:layout_height="match_parent">
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:weightSum="2">
+                <androidx.viewpager2.widget.ViewPager2 android:id="@+id/vpContentPager" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"/>
+                <LinearLayout android:orientation="vertical" android:id="@+id/llBottomContainer" android:focusable="true" android:clickable="true" android:layout_width="0dp" android:layout_height="wrap_content" android:weightSum="1" android:layout_weight="1">
+                    <RelativeLayout android:id="@+id/rlShare" android:visibility="gone" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="0.5">
+                        <androidx.appcompat.widget.AppCompatTextView android:id="@+id/tvShareLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_alignParentStart="true"/>
+                        <androidx.appcompat.widget.AppCompatImageView android:id="@+id/ivShareIcon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_alignParentEnd="true"/>
+                    </RelativeLayout>
+                    <RelativeLayout android:id="@+id/rlPlayNow" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="0.5">
+                        <androidx.appcompat.widget.AppCompatTextView android:id="@+id/tvPlayNowLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_alignParentStart="true"/>
+                        <androidx.appcompat.widget.AppCompatImageView android:id="@+id/ivPlayNowIcon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_alignParentEnd="true"/>
+                    </RelativeLayout>
+                </LinearLayout>
+            </LinearLayout>
+        </RelativeLayout>
+    </RelativeLayout>
+</com.pokerstars.casinog.views.SwipeMaterialCardView>

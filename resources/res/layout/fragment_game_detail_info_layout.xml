@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:id="@+id/rlGameDetailInfoContainer" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent">
+    <androidx.appcompat.widget.AppCompatImageView android:id="@+id/ivClose" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentTop="true" android:layout_alignParentEnd="true"/>
+    <FrameLayout android:id="@+id/flBanner" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center" android:id="@+id/ivBanner" android:layout_width="match_parent" android:layout_height="wrap_content" android:scaleType="fitXY" android:adjustViewBounds="true"/>
+        <ImageView android:layout_gravity="top|right|center_vertical|center_horizontal|center|end" android:id="@+id/marketingIcon" android:layout_width="48dp" android:layout_height="48dp" android:scaleType="fitXY" android:adjustViewBounds="true"/>
+        <androidx.constraintlayout.widget.ConstraintLayout android:layout_gravity="top|left|center_vertical|center_horizontal|center|start" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <TextView android:id="@+id/tag1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lines="1" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0"/>
+            <TextView android:id="@+id/tag2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lines="1" app:layout_constraintStart_toEndOf="@+id/tag1" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toBottomOf="@+id/tag1"/>
+            <TextView android:id="@+id/tag3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lines="1" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toBottomOf="@+id/tag2"/>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </FrameLayout>
+    <androidx.appcompat.widget.AppCompatTextView android:ellipsize="end" android:gravity="center" android:layout_gravity="bottom" android:id="@+id/jackpot" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:lines="1" android:layout_below="@+id/flBanner"/>
+    <LinearLayout android:orientation="vertical" android:id="@+id/rlDetailContainer" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@+id/jackpot">
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@+id/llGameInfoContainer" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <androidx.appcompat.widget.AppCompatTextView android:textStyle="bold" android:id="@+id/tvGameName" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <androidx.appcompat.widget.AppCompatTextView android:ellipsize="end" android:gravity="center" android:id="@+id/tvGameDescription" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@+id/llBonusFeaturesContainer" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <androidx.appcompat.widget.AppCompatTextView android:textStyle="bold" android:id="@+id/tvBonusFeatureLabel" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                <androidx.appcompat.widget.AppCompatImageView android:id="@+id/ivInfo" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toEndOf="@+id/tvBonusFeatureLabel"/>
+            </RelativeLayout>
+            <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@+id/llBonusRoundContainer" android:layout_width="match_parent" android:layout_height="wrap_content" android:weightSum="4">
+                <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@+id/rlBonusRound" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1">
+                    <androidx.appcompat.widget.AppCompatImageView android:id="@+id/ivBonusRoundIcon" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                    <androidx.appcompat.widget.AppCompatTextView android:textStyle="bold" android:gravity="center" android:id="@+id/tvBonusRoundLabel" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                </LinearLayout>
+                <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@+id/rlMultipliers" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1">
+                    <androidx.appcompat.widget.AppCompatImageView android:id="@+id/ivMultiplierIcon" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                    <androidx.appcompat.widget.AppCompatTextView android:textStyle="bold" android:gravity="center" android:id="@+id/tvMultipliersLabel" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                </LinearLayout>
+                <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@+id/rlFreeSpins" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1">
+                    <androidx.appcompat.widget.AppCompatImageView android:id="@+id/ivFreeSpinIcon" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                    <androidx.appcompat.widget.AppCompatTextView android:textStyle="bold" android:gravity="center" android:id="@+id/tvFreeSpinsLabel" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                </LinearLayout>
+                <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@+id/rlWilds" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1">
+                    <androidx.appcompat.widget.AppCompatImageView android:id="@+id/ivWildsIcon" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                    <androidx.appcompat.widget.AppCompatTextView android:textStyle="bold" android:gravity="center" android:id="@+id/tvWildsLabel" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@+id/llBuy" android:layout_width="match_parent" android:layout_height="wrap_content" android:weightSum="3">
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@+id/llMinBet" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1">
+                <androidx.appcompat.widget.AppCompatTextView android:id="@+id/tvMinBetLabel" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                <androidx.appcompat.widget.AppCompatTextView android:textStyle="bold" android:id="@+id/tvMinBetValue" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@+id/llMaxBet" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1">
+                <androidx.appcompat.widget.AppCompatTextView android:id="@+id/tvMaxBetLabel" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                <androidx.appcompat.widget.AppCompatTextView android:textStyle="bold" android:id="@+id/tvMaxBetValue" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@+id/llPaylines" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1">
+                <androidx.appcompat.widget.AppCompatTextView android:id="@+id/tvPaylinesLabel" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                <androidx.appcompat.widget.AppCompatTextView android:textStyle="bold" android:id="@+id/tvPaylinesValue" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</RelativeLayout>

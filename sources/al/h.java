@@ -1,0 +1,4 @@
+package al;
+
+class h {
+}

@@ -1,0 +1,21 @@
+package com.google.android.gms.internal.ads;
+
+public final /* synthetic */ class zzcgd implements Runnable {
+    public final /* synthetic */ zzcge zza;
+    public final /* synthetic */ int zzb;
+    public final /* synthetic */ int zzc;
+    public final /* synthetic */ boolean zzd;
+    public final /* synthetic */ boolean zze;
+
+    public /* synthetic */ zzcgd(zzcge zzcge, int i10, int i11, boolean z10, boolean z11) {
+        this.zza = zzcge;
+        this.zzb = i10;
+        this.zzc = i11;
+        this.zzd = z10;
+        this.zze = z11;
+    }
+
+    public final void run() {
+        this.zza.zzd(this.zzb, this.zzc, this.zzd, this.zze);
+    }
+}

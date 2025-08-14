@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:id="@+id/mainLayout" android:layout_width="match_parent" android:layout_height="match_parent">
+    <TextView android:id="@+id/tvTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentStart="true"/>
+    <androidx.appcompat.widget.AppCompatImageView android:id="@+id/ivClose" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/btn_close" android:layout_alignParentEnd="true"/>
+    <androidx.coordinatorlayout.widget.CoordinatorLayout android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@+id/tvTitle" android:nestedScrollingEnabled="true">
+        <ScrollView android:id="@+id/svSections" android:layout_width="match_parent" android:layout_height="match_parent">
+            <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:animateLayoutChanges="true">
+                <RelativeLayout android:id="@+id/rlOpenContainer" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:id="@+id/tvOpenGameTitle" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                    <View android:id="@+id/vDivider" android:layout_width="match_parent" android:layout_height="1dp" android:layout_below="@+id/tvOpenGameTitle"/>
+                    <androidx.recyclerview.widget.RecyclerView android:id="@+id/rvOpenGamesList" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@+id/vDivider"/>
+                    <View android:id="@+id/vDivider2" android:layout_width="match_parent" android:layout_height="1dp" android:layout_below="@+id/rvOpenGamesList"/>
+                </RelativeLayout>
+                <RelativeLayout android:id="@+id/rlActiveContainer" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@+id/rlOpenContainer">
+                    <TextView android:id="@+id/tvActiveGamesTitle" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                    <View android:id="@+id/vDivider3" android:layout_width="match_parent" android:layout_height="1dp" android:layout_below="@+id/tvActiveGamesTitle"/>
+                    <androidx.recyclerview.widget.RecyclerView android:id="@+id/rvActiveGamesList" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@+id/vDivider3"/>
+                    <View android:id="@+id/vDivider4" android:layout_width="match_parent" android:layout_height="1dp" android:layout_below="@+id/rvActiveGamesList"/>
+                </RelativeLayout>
+                <RelativeLayout android:id="@+id/rlUpcomingContainer" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@+id/rlActiveContainer">
+                    <TextView android:id="@+id/tvUpcomingGamesTitle" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                    <View android:id="@+id/vDivider5" android:layout_width="match_parent" android:layout_height="1dp" android:layout_below="@+id/tvUpcomingGamesTitle"/>
+                    <androidx.recyclerview.widget.RecyclerView android:id="@+id/rvUpcomingGamesList" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@+id/vDivider5"/>
+                    <View android:id="@+id/vDivider6" android:layout_width="match_parent" android:layout_height="1dp" android:layout_below="@+id/rvUpcomingGamesList"/>
+                </RelativeLayout>
+            </RelativeLayout>
+        </ScrollView>
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+</RelativeLayout>

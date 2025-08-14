@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.liveperson.lp_structured_content.ui.customlayout.RoundedCornersLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:id="@+id/map_container" android:layout_width="wrap_content" android:layout_height="wrap_content">
+    <com.google.android.gms.maps.MapView android:layout_gravity="center_vertical" android:id="@+id/map_view_element" android:layout_width="wrap_content" android:layout_height="match_parent" app:liteMode="true" app:mapType="1"/>
+</com.liveperson.lp_structured_content.ui.customlayout.RoundedCornersLayout>

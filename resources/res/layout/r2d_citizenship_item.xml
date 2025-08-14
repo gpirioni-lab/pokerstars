@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:id="@+id/mainLayout" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <androidx.appcompat.widget.LinearLayoutCompat android:orientation="vertical" android:id="@+id/llCitizenshipContainer" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" android:animateLayoutChanges="true" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0">
+        <androidx.appcompat.widget.LinearLayoutCompat android:gravity="center_vertical" android:orientation="vertical" android:id="@+id/llRomaniaView" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content" android:weightSum="2" android:animateLayoutChanges="true">
+            <RelativeLayout android:id="@+id/rlRomaniaTopContainer" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+                <ImageView android:id="@+id/ivRomaniaFlag" android:layout_width="50dp" android:layout_height="50dp" android:layout_alignParentTop="true" android:layout_centerVertical="true" android:layout_alignParentStart="true"/>
+                <TextView android:id="@+id/tvCountryName" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_toEndOf="@+id/ivRomaniaFlag"/>
+                <ImageView android:id="@+id/ivInfo" android:layout_width="24dp" android:layout_height="24dp" android:layout_alignParentTop="true" android:layout_centerVertical="true" android:layout_alignParentEnd="true"/>
+            </RelativeLayout>
+            <RelativeLayout android:id="@+id/rlRomaniaBottomContainer" android:visibility="visible" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+                <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@+id/llLabelContainer" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:animateLayoutChanges="true">
+                    <TextView android:layout_gravity="center" android:id="@+id/tvCNPLabel" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                    <ImageView android:layout_gravity="center" android:id="@+id/ivTick" android:visibility="gone" android:layout_width="18dp" android:layout_height="18dp"/>
+                </LinearLayout>
+                <com.google.android.material.textfield.TextInputLayout android:theme="@style/AccentTheme" android:textColorHint="@color/menu_dark_grey" android:id="@+id/tilCNP" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentTop="true" android:layout_toEndOf="@+id/llLabelContainer" app:errorEnabled="true" app:hintEnabled="true">
+                    <com.google.android.material.textfield.TextInputEditText android:id="@+id/etCNP" android:background="@android:color/transparent" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="1" android:digits="0123456789" android:inputType="number" android:imeOptions="actionDone"/>
+                </com.google.android.material.textfield.TextInputLayout>
+            </RelativeLayout>
+        </androidx.appcompat.widget.LinearLayoutCompat>
+        <androidx.appcompat.widget.LinearLayoutCompat android:gravity="center_vertical" android:orientation="vertical" android:id="@+id/llOtherView" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content" android:weightSum="2" android:animateLayoutChanges="true">
+            <RelativeLayout android:id="@+id/rlOtherTopContainer" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+                <ImageView android:id="@+id/ivOtherFlag" android:layout_width="50dp" android:layout_height="50dp" android:layout_alignParentTop="true" android:layout_centerVertical="true" android:layout_alignParentStart="true"/>
+                <TextView android:id="@+id/tvOtherCountryName" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_toEndOf="@+id/ivOtherFlag"/>
+            </RelativeLayout>
+            <RelativeLayout android:id="@+id/rlOtherBottomContainer" android:visibility="gone" android:descendantFocusability="blocksDescendants" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+                <RelativeLayout android:gravity="center_vertical" android:id="@+id/rlCountry" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content" android:animateLayoutChanges="true">
+                    <TextView android:gravity="start" android:id="@+id/tvCitizenshipLabel" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_alignParentStart="true"/>
+                    <RelativeLayout android:gravity="end" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_toStartOf="@+id/tvCitizenshipLabel" android:layout_alignParentEnd="true">
+                        <androidx.emoji.widget.EmojiTextView android:id="@+id/tvCountry" android:background="@android:color/transparent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="20dp" android:maxLines="1" android:layout_centerVertical="true" android:layout_toStartOf="@+id/ivChevron"/>
+                        <ImageView android:id="@+id/ivChevron" android:layout_width="24dp" android:layout_height="24dp" android:layout_centerVertical="true" android:layout_alignParentEnd="true"/>
+                    </RelativeLayout>
+                </RelativeLayout>
+            </RelativeLayout>
+        </androidx.appcompat.widget.LinearLayoutCompat>
+        <com.pokerstars.casinog.views.MfErrorView android:id="@+id/errorView" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    </androidx.appcompat.widget.LinearLayoutCompat>
+</androidx.constraintlayout.widget.ConstraintLayout>

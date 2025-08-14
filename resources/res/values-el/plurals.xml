@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="exo_controls_fastforward_by_amount_description">
+        <item quantity="one">Γρήγορη προώθηση κατά %d δευτερόλεπτο</item>
+        <item quantity="other">Γρήγορη προώθηση κατά %d δευτερόλεπτα</item>
+    </plurals>
+    <plurals name="exo_controls_rewind_by_amount_description">
+        <item quantity="one">Μετάβαση προς τα πίσω κατά %d δευτερόλεπτο</item>
+        <item quantity="other">Μετάβαση προς τα πίσω κατά %d δευτερόλεπτα</item>
+    </plurals>
+    <plurals name="lp_accessibility_links">
+        <item quantity="one">%1$s σύνδεσμος </item>
+        <item quantity="other">%1$s σύνδεσμοι </item>
+    </plurals>
+    <plurals name="lp_ttr_message_days">
+        <item quantity="one"> %1$s ημέρα</item>
+        <item quantity="other"> %1$s ημέρες</item>
+    </plurals>
+    <plurals name="lp_ttr_message_hours">
+        <item quantity="one"> %1$s ώρα</item>
+        <item quantity="other"> %1$s ώρες</item>
+    </plurals>
+    <plurals name="lp_ttr_message_minutes">
+        <item quantity="one"> %1$s λεπτό</item>
+        <item quantity="other"> %1$s λεπτά</item>
+    </plurals>
+    <plurals name="lp_unread_message">
+        <item quantity="one">%1$d ΜΗ ΑΝΑΓΝΩΣΜΕΝΟ ΜΗΝΥΜΑ</item>
+        <item quantity="other">%1$d ΜΗ ΑΝΑΓΝΩΣΜΕΝΑ ΜΗΝΥΜΑΤΑ</item>
+    </plurals>
+    <plurals name="lpmessaging_ui_quick_replies_count">
+        <item quantity="one">%1$d συνολικό στοιχείο</item>
+        <item quantity="other">%1$d συνολικά στοιχεία</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d νέα ειδοποίηση</item>
+        <item quantity="other">%d νέες ειδοποιήσεις</item>
+    </plurals>
+    <plurals name="ua_selected_count">
+        <item quantity="one">Επιλέχθηκε %1$d</item>
+        <item quantity="other">Επιλέχθηκε %1$d</item>
+    </plurals>
+</resources>

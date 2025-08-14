@@ -1,0 +1,50 @@
+{
+  "@narrow-screen-dialog": {
+    "base": "@platform-screen-{app.device}",
+    "dialog": {
+      "_KEY_": "{app.device}",
+      "phone": "@platform-dialog-phone",
+      "*": "@platform-narrow-dialog"
+    }
+  },
+  "@platform-screen-phone": {
+    "close-button": "@platform-screen-close-button",
+    "drawer-button": "@platform-screen-drawer-button",
+    "navigation-bar": "@platform-screen-navigation-bar",
+    "drawer": {
+      "width": "0.73",
+      "disable-gestures": "false"
+    },
+    "dialog": "@platform-dialog-phone"
+  },
+  "@platform-screen-tablet": {
+    "close-button": "@platform-screen-close-button",
+    "drawer-button": "@platform-screen-drawer-button",
+    "navigation-bar": "@platform-screen-navigation-bar",
+    "drawer": {
+      "width": "0.5",
+      "disable-gestures": "false"
+    },
+    "dialog": "@platform-dialog-tablet"
+  },
+  "@platform-dialog-phone": {
+    "width": "0.875",
+    "height": "0.875",
+    "anchor": "0.125"
+  },
+  "@platform-dialog-tablet": {
+    "width": "0.6",
+    "height": "0.9",
+    "width_port": "0.7",
+    "height_port": "0.7"
+  },
+  "@platform-narrow-dialog": {
+    "width": "0.4",
+    "height": "0.9",
+    "width_port": "450dp",
+    "height_port": "0.85"
+  },
+  "@platform-screen-close-button": {
+    "color": "#FFFFFF"
+  }
+}

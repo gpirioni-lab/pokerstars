@@ -1,0 +1,44 @@
+{
+  "@platform-screen-close-button": {
+    "color": {
+      "_KEY_": "{player.theme}",
+      "darkTheme": "#ffffff",
+      "*": "#2e2e2e"
+    }
+  },
+  "@platform-screen-navigation-bar": {
+    "title-text": {
+      "color": {
+        "_KEY_": "{player.theme}",
+        "darkTheme": "#FFFFFF",
+        "*": "#2e2e2e"
+      },
+      "font": "&app_default",
+      "font-size": "18"
+    },
+    "background": {
+      "_KEY_": "{player.theme}",
+      "darkTheme": "#000000",
+      "*": "#FFFFFF"
+    },
+    "hidden": "false",
+    "navigation_inset_start": "0"
+  },
+  "@message_box_html_style": {
+    "html-body-text-color": {
+      "_KEY_": "{player.theme}",
+      "darkTheme": "#ffffff",
+      "*": "#000000"
+    },
+    "navbar-text-color": {
+      "_KEY_": "{player.theme}",
+      "darkTheme": "#ffffff",
+      "*": "#000000"
+    },
+    "navbar-text-bg-color": {
+      "_KEY_": "{player.theme}",
+      "darkTheme": "#000000",
+      "*": "#FFFFFF"
+    }
+  }
+}

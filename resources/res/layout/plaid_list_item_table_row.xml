@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt">
+    <TextView android:gravity="start" android:id="@+id/title" android:paddingTop="@dimen/plaid_space_2x" android:paddingBottom="@dimen/plaid_space_2x" android:layout_width="0dp" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toStartOf="@+id/spacer" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0" style="@style/PlaidText.B1.Regular"/>
+    <Space android:id="@+id/spacer" android:layout_width="@dimen/plaid_space_2x" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toStartOf="@+id/label" app:layout_constraintStart_toEndOf="@+id/title" app:layout_constraintTop_toTopOf="0"/>
+    <TextView android:enabled="true" android:gravity="start" android:id="@+id/label" android:paddingTop="@dimen/plaid_space_2x" android:paddingBottom="@dimen/plaid_space_2x" android:layout_width="0dp" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toEndOf="@+id/spacer" app:layout_constraintTop_toTopOf="0" style="@style/PlaidText.B1.Semibold"/>
+</merge>

@@ -1,0 +1,1080 @@
+{
+  "eu": {
+    "logos": [
+      {
+        "icon": "rg_18_flat",
+        "uri": "{cfg.footer_resolver_tag}/mc_responsible#verification"
+      },
+      {
+        "icon": "rg_mga",
+        "uri": "https://authorisation.mga.org.mt/verification.aspx?lang=EN&company=68341bc6-27d7-4a0c-a142-5e5f5526b206&details=1"
+      },
+      {
+        "icon": "rg_glc",
+        "uri": "https://www.gaminglabs.com/extranetGLI/cmsAdmin/getsplash.asp?i=187"
+      },
+      {
+        "icon": "rg_gtrpy",
+        "uri": {
+          "_KEY_": "{app.language}",
+          "en": "https://www.gamblingtherapy.org/?ReferrerID=342",
+          "is": "https://www.gamblingtherapy.org/?ReferrerID=342",
+          "sl": "https://www.gamblingtherapy.org/?ReferrerID=342",
+          "pt": {
+            "_KEY_": "{app.languageFull}",
+            "pt": "https://www.gamblingtherapy.org/pt-pt/?ReferrerID=342",
+            "*": "https://www.gamblingtherapy.org/{app.languageFull}/?ReferrerID=342"
+          },
+          "*": "https://www.gamblingtherapy.org/{app.language}/?ReferrerID=342"
+        }
+      },
+      {
+        "icon": "rg_rgcheck_v2",
+        "uri": "https://www.responsiblegambling.org/for-industry/rg-check-accreditation/"
+      },
+      {
+        "icon": "rg_ibia",
+        "uri": "https://ibia.bet/"
+      },
+      {
+        "icon": "rg_affiliates",
+        "uri": {
+          "_KEY_": "{app.language}",
+          "*": "https://www.starsaffiliateclub.com/",
+          "de": "https://www.starsaffiliateclub.com/de/",
+          "fr": "https://www.starsaffiliateclub.com/francais/",
+          "ru": "https://www.starsaffiliateclub.com/ru/"
+        }
+      }
+    ],
+    "html": {
+      "_KEY_": "{app.language}",
+      "*": "<div class=\"copyright\" ><p>Copyright © 2001-{cfg.currentYear}, Rational Intellectual Holdings Limited.&nbsp;All rights reserved.<br>Operated by TSG Interactive Gaming Europe Limited, a company registered in Malta under No. C54266, with registered office at Spinola Park, Level 2, Triq Mikiel Ang Borg, St Julians SPK 1000, Malta.&nbsp;License No. MGA/B2C/213/2011, awarded on August 1, 2018. Maltese VAT-ID MT24413927.&nbsp;Online gambling is regulated in&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_rg_malta\">Malta</a>&nbsp;by the Malta Gaming Authority.</p><p><b>Gambling can be harmful if not controlled and may lead to addiction! <u><a href=\"{cfg.footer_resolver_tag}/mc_responsible/#guidance-on-responsible-gaming\">Use our online tools and play responsibly.</a></u></b></p><p><a href=\"{cfg.footer_resolver_tag}/mc_eula\">General Terms</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_privacy\">Privacy Policy</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">Cookie Policy</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">Responsible Gaming</a></p></div>",
+      "de": "<div class=\"copyright\"><p>Copyright © 2001-{cfg.currentYear}, Rational Intellectual Holdings Limited.&nbsp;Alle Rechte vorbehalten.<br>Betrieben von TSG Interactive Gaming Europe Limited betrieben, einem in Malta unter der Firmennummer C54266 registrierten Unternehmen mit dem eingetragenen Firmensitz Spinola Park, Level 2, Triq Mikiel Ang Borg, St Julians SPK 1000, Malta. Die Lizenz mit der Nr. MGA/B2C/213/2011 wurde am 1. August 2018 erteilt. Maltesische Umsatzsteuernummer MT24413927.&nbsp;Online-Glücksspiel in <a href=\"{cfg.footer_resolver_tag}/mc_rg_malta\">Malta</a> ist reguliert durch die Malta Gaming Authority.</p><br><p>Unkontrolliertes Glücksspiel kann sich nachteilig auswirken und abhängig machen! <u><a href=\"{cfg.footer_resolver_tag}/mc_responsible/#guidance-on-responsible-gaming\">Nutzen Sie unsere Online-Tools für Verantwortungsbewusstes Spielen.</a></u><br> <br> <a href=\"{cfg.footer_resolver_tag}/mc_eula\">Allgemeine Geschäftsbedingungen</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_privacy\">Datenschutzrichtlinie</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">Cookie-Erklärung</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">Verantwortungsbewusstes Spielen</a></p></div>",
+      "fr": "<div class=\"copyright\"><p>Copyright © 2001-{cfg.currentYear}, Rational Intellectual Holdings Limited&nbsp;Tous droits réservés.<br>Géré par TSG Interactive Gaming Europe Limited, une société immatriculée à Malte sous le numéro C54266 ayant son siège social à Spinola Park, Level 2, Triq Mikiel Ang Borg, St Julians SPK 1000, Malta.&nbsp;Licence n° MGA/B2C/213/2011 délivrée le 1er août 2018. Identifiant fiscal maltais&nbsp;: MT24413927.&nbsp;Les jeux d'argent en ligne sont réglementés à <a href=\"{cfg.footer_resolver_tag}/mc_rg_malta\">Malte</a> par la Malta Gaming Authority.</p><p><b>Non maîtrisés, les jeux peuvent être néfastes et entraîner une dépendance&nbsp;! <u><a href=\"{cfg.footer_resolver_tag}/mc_responsible/#guidance-on-responsible-gaming\">Utilisez nos outils en ligne et jouez de manière responsable.</a></u></b></p><p><a href=\"{cfg.footer_resolver_tag}/mc_eula\">Modalités générales</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_privacy\">Politique de confidentialité</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">Politique sur les cookies</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">Jeu responsable</a></p></div>",
+      "ru": "<div class=\"copyright\"><p>Copyright © 2001-{cfg.currentYear}  Rational Intellectual Holdings Limited.&nbsp;Все права защищены.<br>Оператором является компания TSG Interactive Gaming Europe Limited с регистрационным номером C54266, зарегистрированная на Мальте по адресу Спинола Парк, уровень 2, Трик Микиел Анг Борг, Сэнт-Джулианс SPK1000, Мальта (Spinola Park, Level 2, Triq Mikiel Ang Borg, St Julians SPK 1000, Malta).&nbsp;Лицензия № MGA/B2C/213/2011 выдана 1 августа 2018 г. Деятельность по организации игр через Интернет на <a href=\"{cfg.footer_resolver_tag}/mc_rg_malta\">Мальте</a> регулируется Malta Gaming Authority (Управление по азартным играм Мальты).</p><p><b>Бесконтрольное увлечение азартными играми может быть опасным и привести к зависимости! <u><a href=\"{cfg.footer_resolver_tag}/mc_responsible/#guidance-on-responsible-gaming\">Используйте наши онлайн-инструменты и играйте ответственно.</a></u></b></p><p><a href=\"{cfg.footer_resolver_tag}/mc_eula\">Общие условия</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_privacy\">Политика конфиденциальности</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">Политика использования cookies</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">Ответственная игра</a></p></div>",
+      "pl": "<div class=\"copyright\"><p>Copyright © 2001-{cfg.currentYear}, Rational Intellectual Holdings Limited.&nbsp;Wszelkie prawa zastrzeżone.<br>Operator:TSG Interactive Gaming Europe Limited, firmę zarejestrowaną na Malcie pod numerem C54266, mającą swoją siedzibę pod adresem: Spinola Park, Level 2, Triq Mikiel Ang Borg, St Julians SPK 1000, Malta.&nbsp;Licencja numer MGA/B2C/213/2011 przyznana 1&nbsp;sierpnia 2018&nbsp;r. Maltański identyfikator VAT: MT24413927.&nbsp;Organem regulującym rynek internetowych gier hazardowych na <a href=\"{cfg.footer_resolver_tag}/mc_rg_malta\">Malcie</a> jest Malta Gaming Authority.</p><p><b>Niekontrolowany hazard może być szkodliwy i&nbsp;prowadzić do&nbsp;uzależnień! <u><a href=\"{cfg.footer_resolver_tag}/mc_responsible/#guidance-on-responsible-gaming\">Korzystaj z naszych oferowanych online narzędzi i graj odpowiedzialnie.</a></u></b></p><p><a href=\"{cfg.footer_resolver_tag}/mc_eula\">Ogólne warunki</a> | <a href=\"{cfg.footer_resolver_tag}/mc_privacy\">Ochrona prywatności</a> | <a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">Informacje o plikach cookie</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">Odpowiedzialna gra</a></p></div>",
+      "hu": "<div class=\"copyright\"><p>Copyright © 2001-{cfg.currentYear}, Rational Intellectual Holdings Limited.&nbsp;Minden jog fenntartva.<br>Üzemeltető a TSG Interactive Gaming Europe Limited üzemelteti, amely a C54266 szám alatt van nyilvántartásba véve Máltán, és amelynek bejegyzett székhelye SPK 1000 Málta, St Julians, Triq Mikiel Ang Borg, Spinola Park, 2. szint.&nbsp;Az engedély száma MGA/B2C/213/2011, kiadva: 2018. augusztus 1. Máltai adószám: MT24413927.&nbsp;Az online szerencsejátékot&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_rg_malta\">Máltán</a>&nbsp;a Máltai Játékfelügyelet (Malta Gaming Authority) szabályozza.</p><p><b>A túlzásba vitt szerencsejáték ártalmas lehet, szenvedélybetegség kialakulásához vezethet! <u><a href=\"{cfg.footer_resolver_tag}/mc_responsible/#guidance-on-responsible-gaming\">Használd online eszközeinket, és játssz felelősségteljesen.</a></u></b></p><p><a href=\"{cfg.footer_resolver_tag}/mc_eula\">Általános Feltételek</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_privacy\">Adatvédelmi Szabályzat</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">Sütiszabályzat</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">Felelősségteljes szerencsejáték</a></p></div>",
+      "fi": "<div class=\"copyright\"><p>Copyright © 2001-{cfg.currentYear}, Rational Intellectual Holdings Limited.&nbsp;Kaikki oikeudet pidätetään.<br>Operaattorina TSG Interactive Gaming Europe Limited, Maltalla rekisteröity yritys (C54266), jonka rekisteröity osoite on Spinola Park, Level 2, Triq Mikiel Ang Borg, St Julians SPK 1000, Malta.&nbsp;Lisenssinumero MGA/B2C/213/2011, myönnetty 1.8.2018. Maltan ALV-tunniste MT24413927.&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_rg_malta\">Maltan</a> internetpelaamista säätelee Malta Gaming Authority.</p><p><b>Kontrolloimaton uhkapelaaminen voi olla haitallista ja saattaa johtaa riippuvuuteen!</b></p><p><a href=\"{cfg.footer_resolver_tag}/mc_eula\">Yleiset ehdot</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_privacy\">Tietosuojakäytäntö</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">Evästekäytännöt</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">Vastuullinen pelaaminen</a></p></div>",
+      "sl": "<div class=\"copyright\"><p>Copyright © 2001-{cfg.currentYear}, Rational Intellectual Holdings Limited.&nbsp;Vse pravice pridržane.<br>Upravlja družba TSG Interactive Gaming Europe Limited, ki je registrirana na Malti z matično številko C54266 in sedežem na naslovu Spinola Park, Level 2, Triq Mikiel Ang Borg, St Julians SPK 1000, Malta. Licenca št.&nbsp;MGA/B2C/213/2011, dodeljena 1.&nbsp;avgusta&nbsp;2018. Malteška identifikacijska št. za DDV: MT24413927.&nbsp;Spletno igralništvo ureja Urad za igre na srečo na <a href=\"{cfg.footer_resolver_tag}/mc_rg_malta\">Malti</a>.</p><p><b>Nenadzorovano igranje na srečo je lahko škodljivo in povzroči zasvojenost! <u><a href=\"{cfg.footer_resolver_tag}/mc_responsible/#guidance-on-responsible-gaming\">Uporabi naša spletna orodja in igraj odgovorno.</a></u></b><p></p><a href=\"{cfg.footer_resolver_tag}/mc_eula\">Splošni pogoji</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_privacy\">Pravila o varovanju zasebnosti</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">Pravila o rabi piškotkov</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">Odgovorno igranje</a></p></div>",
+      "lt": "<div class=\"copyright\"><p>© Rational Intellectual Holdings Limited, 2001-{cfg.currentYear}, Visos teisės saugomos.<br>Valdo TSG Interactive Gaming Europe Limited – Maltoje registruota kompanija (nr. C54266), kurios buveinės adresas yra Spinola Park, Level 2, Triq Mikiel Ang Borg, St Julians SPK 1000, Malta.&nbsp;Licencija nr. LGA/CL2/213/2011, suteikta 2018 m. rugpjūčio 1 d. Maltos PVM mokėtojo kodas MT24413927.&nbsp;Internetinius lošimus&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_rg_malta\">Maltoje</a>&nbsp;reguliuoja Maltos lošimų priežiūros tarnyba.</p><p><b>Nekontroliuojami azartiniai lošimai gali būti žalingi ir sukelti priklausomybę! <u><a href=\"{cfg.footer_resolver_tag}/mc_responsible/#guidance-on-responsible-gaming\">Naudokite mūsų internetinius įrankius ir žaiskite atsakingai.</a></u></b></p><p><a href=\"{cfg.footer_resolver_tag}/mc_eula\">Bendrosios sąlygos</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_privacy\">Privatumo politika</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">Slapukų politika</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">Atsakingas žaidimas</a></p></div>",
+      "hr": "<div class=\"copyright\"><p>Copyright © 2001-{cfg.currentYear}, Rational Intellectual Holdings Limited.&nbsp;Sva prava pridržana.<br>Navedenim upravlja TSG Interactive Gaming Europe Limited, poduzeće registrirano na Malti pod brojem C54266, s registriranim uredom na adresi Spinola Park, Level 2, Triq Mikiel Ang Borg, St Julians SPK 1000, Malta.&nbsp;Licenca br.&nbsp;MGA/B2C/213/2011, izdana 1.&nbsp;kolovoza 2018.&nbsp;godine. Malteški porezni identifikacijski broj MT24413927.&nbsp;Online igre na sreću uređuje Malta Gaming Authority na&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_rg_malta\">Malti</a>.</p><p><b>Nekontrolirano igranje na sreću može biti štetno i može postati ovisnost! <u><a href=\"{cfg.footer_resolver_tag}/mc_responsible/#guidance-on-responsible-gaming\">Koristite naše online alata i igrajte odgovorno.</a></u></b></p><p><a href=\"{cfg.footer_resolver_tag}/mc_eula\">Opći uvjeti</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_privacy\">Pravila o zaštiti privatnosti</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">Pravila o kolačićima</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">Odgovorno igranje</a></p></div>"
+    }
+  },
+  "com": {
+    "logos": [
+      {
+        "icon": "rg_18_flat",
+        "uri": "{cfg.footer_resolver_tag}/mc_responsible#verification"
+      },
+      {
+        "icon": "rg_mga",
+        "uri": "https://authorisation.mga.org.mt/verification.aspx?lang=EN&company=68341bc6-27d7-4a0c-a142-5e5f5526b206&details=1"
+      },
+      {
+        "icon": "rg_glc",
+        "uri": "https://www.gaminglabs.com/extranetGLI/cmsAdmin/getsplash.asp?i=187"
+      },
+      {
+        "icon": "rg_gtrpy",
+        "uri": {
+          "_KEY_": "{app.language}",
+          "en": "https://www.gamblingtherapy.org/?ReferrerID=342",
+          "is": "https://www.gamblingtherapy.org/?ReferrerID=342",
+          "sl": "https://www.gamblingtherapy.org/?ReferrerID=342",
+          "pt": {
+            "_KEY_": "{app.languageFull}",
+            "pt": "https://www.gamblingtherapy.org/pt-pt/?ReferrerID=342",
+            "*": "https://www.gamblingtherapy.org/{app.languageFull}/?ReferrerID=342"
+          },
+          "*": "https://www.gamblingtherapy.org/{app.language}/?ReferrerID=342"
+        }
+      },
+      {
+        "icon": "rg_rgcheck_v2",
+        "uri": "https://www.responsiblegambling.org/for-industry/rg-check-accreditation/"
+      },
+      {
+        "icon": "rg_ibia",
+        "uri": "https://ibia.bet/"
+      },
+      {
+        "icon": "rg_affiliates",
+        "uri": {
+          "_KEY_": "{app.language}",
+          "*": "https://www.starsaffiliateclub.com/",
+          "de": "https://www.starsaffiliateclub.com/de",
+          "es": "https://www.starsaffiliateclub.com/es",
+          "fr": "https://www.starsaffiliateclub.com/francais",
+          "ru": "https://www.starsaffiliateclub.com/ru"
+        }
+      }
+    ],
+    "html": {
+      "_KEY_": "{app.language}",
+      "*": "<div class=\"copyright\"><p>Copyright © 2001-{cfg.currentYear}, Rational Intellectual Holdings Limited.&nbsp;All rights reserved.<br>Operated by TSG Interactive Gaming Europe Limited, a company registered in Malta under No. C54266, with registered office at Spinola Park, Level 2, Triq Mikiel Ang Borg, St Julians SPK 1000, Malta.&nbsp;License No. MGA/B2C/213/2011, awarded on August 1, 2018. Maltese VAT-ID MT24413927.&nbsp;Online gambling is regulated in&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_rg_malta\">Malta</a>&nbsp;by the Malta Gaming Authority.</p><p><b>Gambling can be harmful if not controlled and may lead to addiction! <u><a href=\"{cfg.footer_resolver_tag}/mc_responsible/#guidance-on-responsible-gaming\">Use our online tools and play responsibly.</a></u></b></p><p><a href=\"{cfg.footer_resolver_tag}/mc_eula\">General Terms</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_privacy\">Privacy Policy</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">Cookie Policy</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">Responsible Gaming</a></p></div>",
+      "de": "<div class=\"copyright\"><p>Copyright © 2001-{cfg.currentYear}, Rational Intellectual Holdings Limited.&nbsp;Alle Rechte vorbehalten.<br>Betrieben von TSG Interactive Gaming Europe Limited betrieben, einem in Malta unter der Firmennummer C54266 registrierten Unternehmen mit dem eingetragenen Firmensitz Spinola Park, Level 2, Triq Mikiel Ang Borg, St Julians SPK 1000, Malta.&nbsp;Die Lizenz mit der Nr. MGA/B2C/213/2011 wurde am 1. August 2018 erteilt. Maltesische Umsatzsteuernummer MT24413927.&nbsp;Online-Glücksspiel in <a href=\"{cfg.footer_resolver_tag}/mc_rg_malta\">Malta</a> ist reguliert durch die Malta Gaming Authority.</p><p><b>Unkontrolliertes Glücksspiel kann sich nachteilig auswirken und abhängig machen! <u><a href=\"{cfg.footer_resolver_tag}/mc_responsible/#guidance-on-responsible-gaming\">Nutzen Sie unsere Online-Tools für Verantwortungsbewusstes Spielen.</a></u></b></p><p><a href=\"{cfg.footer_resolver_tag}/mc_eula\">Allgemeine Geschäftsbedingungen</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_privacy\">Datenschutzrichtlinie</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">Cookie-Erklärung</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">Verantwortungsbewusstes Spielen</a></p></div>",
+      "es": "<div class=\"copyright\"><p>Copyright © 2001-{cfg.currentYear}, Rational Intellectual Holdings Limited.&nbsp;Todos los derechos reservados.<br> Operado por TSG Interactive Gaming Europe Limited, una compañía registrada en Malta bajo el número C54266, con domicilio social en Spinola Park, Level 2, Triq Mikiel Ang Borg, St Julians SPK 1000, Malta.&nbsp;N.º de licencia MGA/B2C/213/2011, otorgada el 1 de agosto de 2018. N.º de IVA maltés MT24413927.&nbsp;El juego online está regulado en&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_rg_malta\">Malta</a>&nbsp;por la Autoridad de Loterías y Juegos de Malta.</p><p><b>Las apuestas pueden ser perjudiciales si no se controlan y pueden generar adicción. <u><a href=\"{cfg.footer_resolver_tag}/mc_responsible/#guidance-on-responsible-gaming\">Usa nuestras herramientas online y juega con responsabilidad.</a></u></b></p><p><a href=\"{cfg.footer_resolver_tag}/mc_eula\">Términos generales</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_privacy\">Política de privacidad</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">Política sobre cookies</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">Juego responsable</a></p></div>",
+      "fr": "<div class=\"copyright\"><p>Copyright © 2001-{cfg.currentYear} Rational Intellectual Holdings Limited&nbsp;Tous droits réservés. <br>Géré par TSG  Interactive Gaming Europe Limited, une société immatriculée à Malte sous le numéro C54266 ayant son siège social à Spinola Park, Level 2, Triq Mikiel Ang Borg, St Julians SPK 1000, Malta.&nbsp;Licence n° MGA/B2C/213/2011 délivrée le 1er août 2018. Identifiant fiscal maltais&nbsp;: MT24413927.&nbsp;Les jeux d'argent en ligne sont réglementés à <a href=\"{cfg.footer_resolver_tag}/mc_rg_malta\">Malte</a> par la Malta Gaming Authority.</p><p><b>Non maîtrisés, les jeux peuvent être néfastes et entraîner une dépendance&nbsp;! <u><a href=\"{cfg.footer_resolver_tag}/mc_responsible/#guidance-on-responsible-gaming\">Utilisez nos outils en ligne et jouez de manière responsable.</a></u></b></p><p><a href=\"{cfg.footer_resolver_tag}/mc_eula\">Modalités générales</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_privacy\">Politique de confidentialité</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">Politique sur les cookies</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">Jeu responsable</a></p></div>",
+      "it": "<div class=\"copyright\"><p>Copyright © 2001-{cfg.currentYear}, Rational Intellectual Holdings Limited.&nbsp;Tutti i diritti riservati. <br>Gestito da TSG Interactive Gaming Europe Limited, società registrata a Malta, numero di registro C54266, con sede legale presso Spinola Park, Level 2, Triq Mikiel Ang Borg, St Julians SPK 1000, Malta.&nbsp;Licenza nº MGA/B2C/213/2011, rilasciata il 1º agosto 2018. Partita IVA maltese MT24413927.&nbsp;Il gioco online è regolamentato a <a href=\"{cfg.footer_resolver_tag}/mc_rg_malta\">Malta</a> dalla Malta Gaming Authority.</p><p><b>Il gioco può essere dannoso se incontrollato e può causare dipendenza patologica! <u><a href=\"{cfg.footer_resolver_tag}/mc_responsible/#guidance-on-responsible-gaming\">Usa i nostri strumenti online e gioca responsabilmente.</a></u></b></p><p><a href=\"{cfg.footer_resolver_tag}/mc_eula\">Termini generali </a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_privacy\">Informativa sulla privacy</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">Informativa sui cookie</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">Gioco responsabile</a></p></div>",
+      "ja": "<div class=\"copyright\"><p>Copyright © 2001-{cfg.currentYear}, Rational Intellectual Holdings Limited.All rights reserved. <br>マルタで登記された法人 TSG Interactive Gaming Europe Limited (番号 C54266、事務所の登記所在地は Spinola Park, Level 2, Triq Mikiel Ang Borg, St Julians SPK 1000, Malta) が運営しています。ライセンス番号は MGA/B2C/213/2011 で取得日は 2018 年 8 月 1 日です。マルタの VAT-ID は MT24413927 です。オンライン ギャンブルは<a href=\"{cfg.footer_resolver_tag}/mc_rg_malta\">マルタ</a>のゲーミング規制当局の規制下にあります。</p><p><b>ギャンブルは自制しないと害を及ぼし、依存症になる可能性があります! <u><a href=\"{cfg.footer_resolver_tag}/mc_responsible/#guidance-on-responsible-gaming\">当サイトのオンライン ツールを活用して責任と分別をもってプレイしましょう。</a></u></b></p><p><a href=\"{cfg.footer_resolver_tag}/mc_eula\">一般利用規約</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_privacy\">個人情報保護方針</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">クッキー ポリシー</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">責任と分別あるゲームプレイ</a></p></div>",
+      "no": "<div class=\"copyright\"><p>Copyright © 2001-{cfg.currentYear}, Rational Intellectual Holdings Limited.&nbsp;Alle rettigheter forbeholdt.<br>Drives av TSG Interactive Gaming Europe Limited, et selskap registrert på Malta under nr. C54266, med registrerte kontorer ved Spinola Park, Level 2, Triq Mikiel Ang Borg, St Julians SPK 1000, Malta.&nbsp;Lisensnummer MGA/B2C/213/2011, innvilget 1. august 2018. Maltese VAT-ID MT24413927.&nbsp;All spillaktivitet på nett reguleres på <a href=\"{cfg.footer_resolver_tag}/mc_rg_malta\">Malta</a> av Malta Gaming Authority.</p><p><b>Pengespill kan være skadelig hvis det ikke holdes under kontroll, og kan føre til avhengighet!</b></p><p><a href=\"{cfg.footer_resolver_tag}/mc_eula\">Generelle vilkår</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_privacy\">Retningslinjer for personvern</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">Retningslinjer for informasjonskapsler</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">Ansvarlig spilling</a></p></div>",
+      "pt": "<div class=\"copyright\"><p>Copyright © 2001-{cfg.currentYear}, Rational Intellectual Holdings Limited.&nbsp;Todos os direitos reservados.<br> Operado pela TSG  Interactive Gaming Europe Limited, uma empresa inscrita em Malta sob o Nº C54266, com sede em Spinola Park, Level 2, Triq Mikiel Ang Borg, St Julians SPK 1000, Malta.&nbsp;Licença Nº MGA/B2C/213/2011, concedida em 1 de agosto de 2018. Maltese VAT-ID MT24413927.&nbsp;O jogo online é regulado em&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_rg_malta\">Malta</a>&nbsp;pela Malta Gaming Authority.</p><p><b>O jogo pode ser prejudicial se não controlado e pode levar ao vício! <u><a href=\"{cfg.footer_resolver_tag}/mc_responsible/#guidance-on-responsible-gaming\">Use nossas ferramentas online e jogue com responsabilidade.</a></u></b></p><p><a href=\"{cfg.footer_resolver_tag}/mc_eula\">Termos Gerais</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_privacy\">Política de Privacidade</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">Política de Cookies</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">Jogo Responsável</a></p></div>",
+      "ru": "<div class=\"copyright\"><p>Copyright © 2001-{cfg.currentYear}  Rational Intellectual Holdings Limited.&nbsp;Все права защищены.<br>Оператором является компания TSG Interactive Gaming Europe Limited с регистрационным номером C54266, зарегистрированная на Мальте по адресу Спинола Парк, уровень 2, Трик Микиел Анг Борг, Сэнт-Джулианс SPK1000, Мальта (Spinola Park, Level 2, Triq Mikiel Ang Borg, St Julians SPK 1000, Malta).&nbsp;Лицензия № MGA/B2C/213/2011 выдана 1 августа 2018 г. Деятельность по организации игр через Интернет на <a href=\"{cfg.footer_resolver_tag}/mc_rg_malta\">Мальте</a> регулируется Malta Gaming Authority (Управление по азартным играм Мальты).</p><p><b>Бесконтрольное увлечение азартными играми может быть опасным и привести к зависимости! <u><a href=\"{cfg.footer_resolver_tag}/mc_responsible/#guidance-on-responsible-gaming\">Используйте наши онлайн-инструменты и играйте ответственно.</a></u></b></p><p><a href=\"{cfg.footer_resolver_tag}/mc_eula\">Общие условия</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_privacy\">Политика конфиденциальности</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">Политика использования cookies</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">Ответственная игра</a></p></div>",
+      "ua": "<div class=\"copyright\"><p>Copyright © 2001-{cfg.currentYear}. Rational Intellectual Holdings Limited.&nbsp;Усі права захищено. <br>Управляється компанією TSG Interactive Gaming Europe Limited, що зареєстрована на Мальті під №C54266 за адресою Spinola Park, Level 2, Triq Mikiel Ang Borg, St Julians SPK 1000, Malta.&nbsp;Ліцензія №MGA/B2C/213/2011 від 1 серпня 2018 р. № платника ПДВ на Мальті: MT24413927.&nbsp;Гра в Інтернеті регулюється на <a href=\"{cfg.footer_resolver_tag}/mc_rg_malta\">Мальті</a> Департаментом Мальти з регулювання ігор.</p><p><b>Азартні ігри можуть завдати шкоди та призвести до залежності, якщо вийдуть з-під контролю! <u><a href=\"{cfg.footer_resolver_tag}/mc_responsible/#guidance-on-responsible-gaming\">Користуйтеся онлайн-інструментами і грайте відповідально.</a></u></b></p><p><a href=\"{cfg.footer_resolver_tag}/mc_eula\">Загальні умови</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_privacy\">Політика конфіденційності</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">Політика використання Cookie</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">Відповідальна гра</a></p></div>"
+    }
+  },
+  "br": {
+    "logos": [
+      {
+        "icon": "rg_glc",
+        "uri": "https://www.gaminglabs.com/extranetGLI/cmsAdmin/getsplash.asp?i=187"
+      },
+      {
+        "icon": "rg_gamcare",
+        "uri": "https://www.gamcare.org.uk/"
+      },
+      {
+        "icon": "rg_rgcheck_v2",
+        "uri": "https://www.responsiblegambling.org/for-industry/rg-check-accreditation/"
+      },
+      {
+        "icon": "rg_mga",
+        "uri": "https://www.authorisation.mga.org.mt/verification.aspx?lang=en&company=68341bc6-27d7-4a0c-a142-5e5f5526b206&details=1"
+      },
+      {
+        "icon": "rg_affiliates",
+        "uri": {
+          "_KEY_": "{app.language}",
+          "*": "https://www.starsaffiliateclub.com/",
+          "de": "https://www.starsaffiliateclub.com/de",
+          "es": "https://www.starsaffiliateclub.com/es",
+          "fr": "https://www.starsaffiliateclub.com/francais",
+          "ru": "https://www.starsaffiliateclub.com/ru"
+        }
+      },
+      {
+        "icon": "rg_18_flat",
+        "uri": "{cfg.footer_resolver_tag}/mc_responsible"
+      }
+    ],
+    "html": {
+      "_KEY_": "{app.language}",
+      "*": "<div class=\"copyright\"><p>Copyright © 2001-{cfg.currentYear}, Rational Intellectual Holdings Limited.&nbsp;All rights reserved. This website is operated by TSG Interactive Gaming Europe Limited, a company registered in Malta under No. C54266, with registered office at Spinola Park, Level 2, Triq Mikiel Ang Borg, St Julians SPK 1000, Malta.&nbsp;License No. MGA/B2C/213/2011, awarded on August 1, 2018. Maltese VAT-ID MT24413927.&nbsp;Online gambling is regulated in&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_rg_malta\">Malta</a>&nbsp;by the Malta Gaming Authority.</p>\n<p>Gambling can be harmful if not controlled and may lead to addiction!</p>\n<p><a href=\"{cfg.footer_resolver_tag}/mc_eula\">Terms of Service</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_privacy\">Privacy Policy</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">Cookie Policy</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">Responsible Gaming</a></p></div>",
+      "de": "<div class=\"copyright\"><p>Copyright © 2001-{cfg.currentYear}, Rational Intellectual Holdings Limited.&nbsp;Alle Rechte vorbehalten. Diese Website wird von TSG Interactive Gaming Europe Limited betrieben, einem in Malta unter der Firmennummer C54266 registrierten Unternehmen mit dem eingetragenen Firmensitz Spinola Park, Level 2, Triq Mikiel Ang Borg, St Julians SPK 1000, Malta.&nbsp;Die Lizenz mit der Nr. MGA/B2C/213/2011 wurde am 1. August 2018 erteilt. Maltesische Umsatzsteuernummer MT24413927.&nbsp;Online-Glücksspiel in <a href=\"{cfg.footer_resolver_tag}/mc_rg_malta\">Malta</a> ist reguliert durch die Malta Gaming Authority.</p>\n<p>Unkontrolliertes Glücksspiel kann sich nachteilig auswirken und abhängig machen!</p>\n<p><a href=\"{cfg.footer_resolver_tag}/mc_eula\">Allgemeine Geschäftsbedingungen</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_privacy\">Datenschutzrichtlinie</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">Cookie-Erklärung</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">Verantwortungsbewusstes Spielen</a></p></div>",
+      "es": "<div class=\"copyright\"><p>Copyright © 2001-{cfg.currentYear}, Rational Intellectual Holdings Limited.&nbsp;Todos los derechos reservados. Este sitio web es operador por TSG Interactive Gaming Europe Limited, una compañía registrada en Malta bajo el número C54266, con domicilio social en Spinola Park, Level 2, Triq Mikiel Ang Borg, St Julians SPK 1000, Malta.&nbsp;N.º de licencia MGA/B2C/213/2011, otorgada el 1 de agosto de 2018. N.º de IVA maltés MT24413927.&nbsp;El juego online está regulado en&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_rg_malta\">Malta</a>&nbsp;por la Autoridad de Loterías y Juegos de Malta.</p>\n<p>Las apuestas pueden ser perjudiciales si no se controlan y pueden generar adicción.</p>\n<p><a href=\"{cfg.footer_resolver_tag}/mc_eula\">Términos y condiciones</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_privacy\">Política de privacidad</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">Política sobre cookies</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">Juego responsable</a></p></div>",
+      "fr": "<div class=\"copyright\"><p>Copyright © 2001-{cfg.currentYear} Rational Intellectual Holdings Limited&nbsp;Tous droits réservés. Ce site web est géré par TSG Interactive Gaming Europe Limited, une société immatriculée à Malte sous le numéro C54266 ayant son siège social à Spinola Park, Level 2, Triq Mikiel Ang Borg, St Julians SPK 1000, Malta.&nbsp;Licence n° MGA/B2C/213/2011 délivrée le 1er août 2018. Identifiant fiscal maltais&nbsp;: MT24413927.&nbsp;Les jeux d'argent en ligne sont réglementés à <a href=\"{cfg.footer_resolver_tag}/mc_rg_malta\">Malte</a> par la Malta Gaming Authority.</p>\n<p>Non maîtrisés, les jeux peuvent être néfastes et entraîner une dépendance&nbsp;!</p>\n<p><a href=\"{cfg.footer_resolver_tag}/mc_eula\">Modalités</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_privacy\">Politique de confidentialité</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">Politique sur les cookies</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">Jeu responsable</a></p></div>",
+      "it": "<div class=\"copyright\"><p>Copyright © 2001-{cfg.currentYear}, Rational Intellectual Holdings Limited.&nbsp;Tutti i diritti riservati. Questo sito è gestito da TSG Interactive Gaming Europe Limited, società registrata a Malta, numero di registro C54266, con sede legale presso Spinola Park, Level 2, Triq Mikiel Ang Borg, St Julians SPK 1000, Malta.&nbsp;Licenza nº MGA/B2C/213/2011, rilasciata il 1º agosto 2018. Partita IVA maltese MT24413927.&nbsp;Il gioco online è regolamentato a <a href=\"{cfg.footer_resolver_tag}/mc_rg_malta\">Malta</a> dalla Malta Gaming Authority.</p>\n<p>Il gioco può essere dannoso se incontrollato e può causare dipendenza patologica!</p>\n<p><a href=\"{cfg.footer_resolver_tag}/mc_eula\">Termini del Servizio</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_privacy\">Informativa sulla privacy</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">Informativa sui cookie</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">Gioco responsabile</a></p></div>",
+      "ja": "<div class=\"copyright\"><p>Copyright © 2001-{cfg.currentYear}, Rational Intellectual Holdings Limited.All rights reserved.この Web サイトはマルタで登記された法人 TSG Interactive Gaming Europe Limited (番号 C54266、事務所の登記所在地は Spinola Park, Level 2, Triq Mikiel Ang Borg, St Julians SPK 1000, Malta) が運営しています。ライセンス番号は MGA/B2C/213/2011 で取得日は 2018 年 8 月 1 日です。マルタの VAT-ID は MT24413927 です。オンライン ギャンブルは<a href=\"{cfg.footer_resolver_tag}/mc_rg_malta\">マルタ</a>のゲーミング規制当局の規制下にあります。</p>\n<p>ギャンブルは自制しないと害を及ぼし、依存症になる可能性があります!</p>\n<p><a href=\"{cfg.footer_resolver_tag}/mc_eula\">サービス規約</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_privacy\">個人情報保護方針</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">クッキー ポリシー</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">責任と分別あるゲームプレイ</a></p></div>",
+      "no": "<div class=\"copyright\"><p>Copyright © 2001-{cfg.currentYear}, Rational Intellectual Holdings Limited.&nbsp;Alle rettigheter forbeholdt. Denne nettsiden er drevet av TSG Interactive Gaming Europe Limited, et selskap registrert på Malta under nr. C54266, med registrerte kontorer ved Spinola Park, Level 2, Triq Mikiel Ang Borg, St Julians SPK 1000, Malta.&nbsp;Lisensnummer MGA/B2C/213/2011, innvilget 1. august 2018. Maltese VAT-ID MT24413927.&nbsp;All spillaktivitet på nett reguleres på <a href=\"{cfg.footer_resolver_tag}/mc_rg_malta\">Malta</a> av Malta Gaming Authority.</p>\n<p>Pengespill kan være skadelig hvis det ikke holdes under kontroll, og kan føre til avhengighet!</p>\n<p><a href=\"{cfg.footer_resolver_tag}/mc_eula\">Brukervilkår</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_privacy\">Retningslinjer for personvern</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">Retningslinjer for informasjonskapsler</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">Ansvarlig spilling</a></p></div>",
+      "pt": "<div class=\"copyright\"><p>Copyright © 2001-{cfg.currentYear}, Rational Intellectual Holdings Limited.&nbsp;Todos os direitos reservados. Esse website é operado pela TSG Interactive Gaming Europe Limited, uma empresa inscrita em Malta sob o Nº C54266, com sede em Spinola Park, Level 2, Triq Mikiel Ang Borg, St Julians SPK 1000, Malta.&nbsp;Licença Nº MGA/B2C/213/2011, concedida em 1 de agosto de 2018. Maltese VAT-ID MT24413927.&nbsp;O jogo online é regulado em&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_rg_malta\">Malta</a>&nbsp;pela Malta Gaming Authority.</p>\n<p>O jogo pode ser prejudicial se não controlado e pode levar ao vício!</p>\n<p><a href=\"{cfg.footer_resolver_tag}/mc_eula\">Termos de Serviço</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_privacy\">Política de Privacidade</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">Política de Cookies</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">Jogo Responsável</a></p></div>",
+      "ru": "<div class=\"copyright\"><p>Copyright © 2001-{cfg.currentYear}&nbsp;Rational Intellectual Holdings Limited.&nbsp;Все права защищены. Оператором данного веб-сайта является компания TSG Interactive Gaming Europe Limited с регистрационным номером C54266, зарегистрированная на Мальте по адресу Спинола Парк, уровень 2, Трик Микиел Анг Борг, Сэнт-Джулианс SPK1000, Мальта (Spinola Park, Level 2, Triq Mikiel Ang Borg, St Julians SPK 1000, Malta).&nbsp;Лицензия № MGA/B2C/213/2011 выдана 1 августа 2018 г. Деятельность по организации игр через Интернет на <a href=\"{cfg.footer_resolver_tag}/mc_rg_malta\">Мальте</a> регулируется Malta Gaming Authority (Управление по азартным играм Мальты).</p>\n<p>Бесконтрольное увлечение азартными играми может быть опасным и привести к зависимости!<br><a href=\"{cfg.footer_resolver_tag}/mc_eula\">Условия и положения</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_privacy\">Политика конфиденциальности</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">Политика использования cookies</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">Ответственная игра</a></p></div>",
+      "ua": "<div class=\"copyright\"><p>Copyright © 2001-{cfg.currentYear}. Rational Intellectual Holdings Limited.&nbsp;Усі права захищено. Оператором цього веб-сайту є компанія TSG Interactive Gaming Europe Limited, що зареєстрована на Мальті під №C54266 за адресою Spinola Park, Level 2, Triq Mikiel Ang Borg, St Julians SPK 1000, Malta.&nbsp;Ліцензія №MGA/B2C/213/2011 від 1 серпня 2018 р. № платника ПДВ на Мальті: MT24413927.&nbsp;Гра в Інтернеті регулюється на <a href=\"{cfg.footer_resolver_tag}/mc_rg_malta\">Мальті</a> Департаментом Мальти з регулювання ігор.</p>\n<p>Азартні ігри можуть завдати шкоди та призвести до залежності, якщо вийдуть з-під контролю!</p>\n<p><a href=\"{cfg.footer_resolver_tag}/mc_eula\">Умови надання послуг</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_privacy\">Політика конфіденційності</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">Політика використання Cookie</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">Відповідальна гра</a></p></div>"
+    }
+  },
+  "uk": {
+    "logos": [
+      {
+        "icon": "rg_gamstop",
+        "uri": "https://www.gamstop.co.uk/"
+      },
+      {
+        "icon": "rg_gtrpy",
+        "uri": {
+          "_KEY_": "{app.language}",
+          "en": "https://www.gamblingtherapy.org/?ReferrerID=342",
+          "is": "https://www.gamblingtherapy.org/?ReferrerID=342",
+          "sl": "https://www.gamblingtherapy.org/?ReferrerID=342",
+          "pt": {
+            "_KEY_": "{app.languageFull}",
+            "pt": "https://www.gamblingtherapy.org/pt-pt/?ReferrerID=342",
+            "*": "https://www.gamblingtherapy.org/{app.languageFull}/?ReferrerID=342"
+          },
+          "*": "https://www.gamblingtherapy.org/{app.language}/?ReferrerID=342"
+        }
+      },
+      {
+        "icon": "rg_glc",
+        "uri": "https://www.gaminglabs.com/extranetGLI/cmsAdmin/getsplash.asp?i=188"
+      },
+      {
+        "icon": "rg_sgmbng",
+        "uri": "{cfg.footer_resolver_tag}/mc_responsible"
+      },
+      {
+        "icon": "rg_gamcare_uk",
+        "uri": "https://www.gamcare.org.uk/get-support/talk-to-us-now/"
+      },
+      {
+        "icon": "rg_gam_commission",
+        "uri": "https://registers.gamblingcommission.gov.uk/39108"
+      },
+      {
+        "icon": "rg_affiliates",
+        "uri": "https://www.starsaffiliateclub.com/"
+      },
+      {
+        "icon": "rg_18_flat",
+        "uri": "{cfg.footer_resolver_tag}/mc_responsible#verification"
+      },
+      {
+        "icon": "rg_gamble_aware",
+        "uri": "https://www.begambleaware.org/"
+      },
+      {
+        "icon": "rg_ibia",
+        "uri": "https://ibia.bet/"
+      },
+      {
+        "icon": "rg_ibas",
+        "uri": "https://www.ibas-uk.com/"
+      }
+    ],
+    "html": {
+      "_KEY_": "{app.language}",
+      "*": "<div class=\"copyright\"><p>Copyright © 2001-{cfg.currentYear}, Rational Intellectual Holdings Limited. All rights reserved. Stars Interactive Limited, Douglas Bay Complex, King Edward Road, Onchan, Isle of Man, IM3 1DZ. Licensed and regulated by the UK Gambling Commission (license number <a href=\"https://registers.gamblingcommission.gov.uk/39108\" target=\"_blank\">39108</a>).</p>\n<p><strong>18+,&nbsp;</strong><a href=\"https://www.begambleaware.org/\">www.begambleaware.org</a><strong>.&nbsp;Play responsibly.</strong></p>\n<p><a href=\"{cfg.footer_resolver_tag}/mc_eula\">General Terms</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_privacy\">Privacy Policy</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">Cookie Policy</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">Responsible Gaming</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_rg_account_balance_security\">Security of Account Balances</a></p></div>"
+    }
+  },
+  "es": {
+    "logos": [
+      {
+        "icon": "rg_18_flat",
+        "uri": "{cfg.footer_resolver_tag}/mc_responsible"
+      },
+      {
+        "icon": "rg_glc",
+        "uri": "https://access.gaminglabs.com/Certificate/Index?i=427"
+      },
+      {
+        "icon": "rg_autoprohibition_v2",
+        "uri": {
+          "_KEY_": "{app.language}",
+          "*": "https://www.ordenacionjuego.es/en/rgiaj",
+          "es": "https://www.ordenacionjuego.es/es/rgiaj"
+        }
+      },
+      {
+        "icon": "rg_juego_seguro",
+        "uri": "https://www.juegoseguro.es/"
+      },
+      {
+        "icon": "rg_jugar_bien",
+        "uri": "https://www.jugarbien.es/"
+      },
+      {
+        "icon": "rg_fejar",
+        "uri": {
+          "_KEY_": "{app.language}",
+          "*": "https://www.fejar.org/?lang=en",
+          "es": "https://www.fejar.org"
+        }
+      },
+      {
+        "icon": "rg_ibia",
+        "uri": "https://ibia.bet/"
+      },
+      {
+        "icon": "rg_ept",
+        "uri": {
+          "_KEY_": "{app.language}",
+          "*": "https://www.pokerstarslive.com/ept/",
+          "es": "https://www.pokerstarslive.com/es/ept/"
+        }
+      },
+      {
+        "icon": "rg_affiliates",
+        "uri": {
+          "_KEY_": "{app.language}",
+          "*": "https://www.starsaffiliateclub.com/",
+          "es": "https://www.starsaffiliateclub.com/es/"
+        }
+      }
+    ],
+    "html": {
+      "_KEY_": "{app.language}",
+      "*": "<div class=\"copyright\"><p>Copyright © 2001-{cfg.currentYear}, Rational Intellectual Holdings Limited. All rights reserved.&nbsp;</p>\n<p><strong>Authorised Gambling</strong></p>\n<p>This website is operated by TSG Interactive Spain S.A. (TSG), a company registered in Ceuta under No. A16799330, whose registered office is at Paseo de las Palmeras, Number 10, Mezzanine office No. 1, Ceuta 51001, Spain, to which the Directorate General for the Regulation of Gambling (DGOJ) has granted the following licenses: OTHER GAMES No/Ref: 03-11/GO/461241/SGR, POKER No/Ref: 04-11/POQ/46124I/SGR, BLACKJACK No/Ref: BLJ/2014/006, ROULETTE No/Ref: RLT/2014/008, SLOTS No/Ref: MAZ/2014/004, BETS No/Ref: GA/2014/004, OTHER BETS No/Ref: AOC/2017/006, HORSE RACING BETS No/Ref: AHC/2017/004 and FIXED-ODDS SPORTS BETTING No/Ref: ADC/2014/003.</p>\n<p>TSG’s address for notices is Asensi Abogados, Avenida Jaime III, No. 1, Primera Planta, 07012 Palma de Mallorca, Balearic Islands.</p>\n<p>The above information is publicly available via the <a href=\"https://www.ordenacionjuego.es/en/operators/1451/operator\">TSG operator page on the DGOJ website</a>.</p>\n<p><strong>Gambling may lead to addiction.</strong></p>\n<p><a href=\"{cfg.footer_resolver_tag}/mc_eula\">General Terms</a> | <a href=\"{cfg.footer_resolver_tag}/mc_privacy\">Privacy Policy</a> | <a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">Cookie Policy</a>&nbsp;|&nbsp;\n\n<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">Responsible Gaming</a> | <a href=\"{cfg.footer_resolver_tag}/mc_eula#part-A-section17\">Complaints Policy</a></p></div>",
+      "es": "<div class=\"copyright\"><p>Copyright © 2001-{cfg.currentYear}, Rational Intellectual Holdings Limited. Todos los derechos reservados.&nbsp;</p>\n<p><strong>Juego autorizado</strong></p>\n<p>Este sito web está operado por TSG Interactive Spain, S.A. (TSG), compañía registrada en Ceuta con el n.º A16799330, con domicilio fiscal en Paseo de las Palmeras, n.º 10, entreplanta, oficina n.º 1, 51001, Ceuta, España, a la que la Dirección General de Ordenación del juego (DGOJ) ha concedido las siguientes licencias: OTROS JUEGOS N.º/Ref.: 03-11/GO/461241/SGR, POKER N.º/Ref.: 04-11/POQ/46124I/SGR, BLACKJACK N.º/Ref.: BLJ/2014/006, RULETA N.º/Ref.: RLT/2014/008, SLOTS N.º/Ref.: MAZ/2014/004, APUESTAS N.º/Ref.: GA/2014/004, OTRAS APUESTAS N.º/Ref.: AOC/2017/006, APUESTAS DE CARRERAS DE CABALLOS N.º/Ref.: AHC/2017/004 y APUESTAS DEPORTIVAS DE CONTRAPARTIDA N.º/Ref.: ADC/2014/003.</p>\n<p>La dirección de TSG para notificaciones es: Asensi Abogados, Avenida Jaime III, N.º 1, Primera Planta, 07012 Palma de Mallorca, Islas Baleares.</p>\n<p>La información anterior está disponible públicamente mediante la&nbsp;<a href=\"https://www.ordenacionjuego.es/es/operators/1451/operator\">página de operador de TSG del sitio web de la DGOJ</a>.</p>\n<p><strong>El juego puede provocar adicción.</strong></p>\n<p><a href=\"{cfg.footer_resolver_tag}/mc_eula\">Términos generales</a> | <a href=\"{cfg.footer_resolver_tag}/mc_privacy\">Política de privacidad</a> | <a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">Política sobre cookies</a>&nbsp;|&nbsp;\n\n<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">Juego más seguro</a> | <a href=\"{cfg.footer_resolver_tag}/mc_eula#part-A-section17\">Política de quejas</a></p></div></p></div>"
+    }
+  },
+  "it": {
+    "logos": [
+      {
+        "icon": "rg_18_flat",
+        "uri": "{cfg.footer_resolver_tag}/mc_responsible"
+      },
+      {
+        "icon": "rg_adm",
+        "uri": {
+          "_KEY_": "{app.language}",
+          "*": "https://www.agenziadoganemonopoli.gov.it/portale/en/giochi",
+          "it": "https://www.agenziadoganemonopoli.gov.it/portale/giochi"
+        }
+      },
+      {
+        "icon": "rg_adm_logo",
+        "uri": {
+          "_KEY_": "{app.language}",
+          "*": "https://www.agenziadoganemonopoli.gov.it/portale/en/monopoli/giochi/normativa/gioco-legale-e-responsabile",
+          "it": "https://www.agenziadoganemonopoli.gov.it/portale/monopoli/giochi/normativa/gioco-legale-e-responsabile"
+        }
+      },
+      {
+        "icon": "rg_glc",
+        "uri": "https://www.gaminglabs.com/extranetGLI/cmsAdmin/getsplash.asp?i=113"
+      },
+      {
+        "icon": "rg_ibia",
+        "uri": "https://ibia.bet/"
+      }
+    ],
+    "html": {
+      "_KEY_": "{app.language}",
+      "*": "<div class=\"copyright\"><p>Copyright © 2001-{cfg.currentYear},&nbsp;Rational Intellectual Holdings Limited. All rights reserved. REEL Italy Ltd. F.C. 94023030128 - VAT No. MT20174510. Registered office: Spinola Park, Level 2, Triq Mikiel Ang Borg, St Julians SPK 1000, Malta. Conc. No. GAD15023.<br><a href=\"{cfg.footer_resolver_tag}/mc_rg_gaming_terms\">Terms of Service</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_eula\">End User License Agreement</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_privacy\">Privacy Policy</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">Cookie Policy</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">Responsible Gaming</a></p></div>",
+      "it": "<div class=\"copyright\"><p>Copyright © 2001-{cfg.currentYear},&nbsp;Rational Intellectual Holdings Limited. Tutti i diritti riservati. REEL Italy Ltd.&nbsp;C.F. 94023030128, Partita IVA MT20174510. Sede legale: Spinola Park, Level 2, Triq Mikiel Ang Borg, St Julians SPK 1000, Malta. Conc. No. GAD15023.<br><a href=\"{cfg.footer_resolver_tag}/mc_rg_gaming_terms\">Termini del Servizio</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_eula\">Accordo di licenza con l'utente finale</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_privacy\">Informativa sulla privacy</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">Informativa sui cookie</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">Gioco responsabile</a></p></div>"
+    }
+  },
+  "de": {
+    "logos": [
+      {
+        "icon": "rg_18_flat",
+        "uri": "{cfg.footer_resolver_tag}/mc_responsible"
+      },
+      {
+        "icon": "&rg_ggl_vector",
+        "_comment_": "rg_ggl_vector.xml is a vector XML file and should be kept locally. Picasso does not support download of vector drawables.",
+        "uri": "https://www.gluecksspiel-behoerde.de/de/"
+      },
+      {
+        "icon": "rg_glc",
+        "uri": "https://access.gaminglabs.com/Certificate/Index?i=187"
+      },
+      {
+        "icon": "rg_affiliates",
+        "uri": {
+          "_KEY_": "{app.language}",
+          "*": "https://www.starsaffiliateclub.com/",
+          "de": "https://www.starsaffiliateclub.com/de/"
+        }
+      }
+    ],
+    "html": {
+      "_KEY_": "{app.language}",
+      "*": "<div class=\"copyright\"><p>Copyright © 2001-{cfg.currentYear}, Rational Intellectual Holdings Limited. All rights reserved.</p><p>Virtual slot machine games and online poker games are offered by REEL Germany Limited, a company registered in Malta under company number C54851 with registered office at Spinola Park, Level 2, Triq Mikiel Ang Borg, St Julians SPK 1000, Malta. REEL Germany Limited is an officially authorised organiser of online poker and virtual slot machine games and was issued a license by the <a href=\"https://www.gluecksspiel-behoerde.de\">Gemeinsamen Glücksspielbehörde der Länder (GGL)</a> on March 22nd, 2023.</p><a href=\"pokerstars://help-center\">Contact us</a><p><b>Each game result in virtual slot machine gaming is based on random chance and cannot be influenced by the player's experience or skill.<br><br>Participation from 18 years of age. Gambling can be harmful if not controlled and may lead to addiction! More information and help at <a href=\"https://www.buwei.de\">www.buwei.de</a>.</b></p><p><a href=\"{cfg.footer_resolver_tag}/mc_eula\">General Terms</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_privacy\">Privacy Policy</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">Cookie Policy</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">Responsible Gaming</a></p></div>",
+      "de": "<div class=\"copyright\"><p>Copyright © 2001-{cfg.currentYear}, Rational Intellectual Holdings Limited. Alle Rechte vorbehalten.</p><p>Virtuelle Automatenspiele und Online-Pokerspiele werden von REEL Germany Limited angeboten, einem in Malta unter der Firmennummer C54851 registrierten Unternehmen mit Sitz in Spinola Park, Level 2, Triq Mikiel Ang Borg, St Julians SPK 1000, Malta. REEL Germany Limited ist ein behördlich  zugelassener Veranstalter von virtuellen Automatenspielen und  Online-Poker mit Erlaubnissen der <a href=\"https://www.gluecksspiel-behoerde.de\">Gemeinsamen Glücksspielbehörde der Länder (GGL)</a> vom 22. März 2023.</p><a href=\"pokerstars://help-center\">Kontakt</a><p><b>Bei virtuellen Spielautomaten basiert jedes Spielergebnis auf dem Zufallsprinzip und kann nicht durch Erfahrung oder Können des Spielers beeinflusst werden.<br><br>Teilnahme ab 18 Jahre. Unkontrolliertes Glücksspiel kann sich nachteilig auswirken und abhängig machen! Mehr Informationen und Hilfe unter <a href=\"https://www.buwei.de\">www.buwei.de</a>.</b></p><p><a href=\"{cfg.footer_resolver_tag}/mc_eula\">Allgemeine Geschäftsbedingungen</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_privacy\">Datenschutzerklärung</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">Cookie-Richtlinien</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">Verantwortungsbewusstes Spielen</a></p></div>"
+    }
+  },
+  "dk": {
+    "logos": [
+      {
+        "icon": "rg_glc",
+        "uri": "https://www.gaminglabs.com/extranetGLI/cmsAdmin/getsplash.asp?i=116"
+      },
+      {
+        "icon": "rg_gtrpy",
+        "uri": {
+          "_KEY_": "{app.language}",
+          "en": "https://www.gamblingtherapy.org/?ReferrerID=342",
+          "is": "https://www.gamblingtherapy.org/?ReferrerID=342",
+          "sl": "https://www.gamblingtherapy.org/?ReferrerID=342",
+          "pt": {
+            "_KEY_": "{app.languageFull}",
+            "pt": "https://www.gamblingtherapy.org/pt-pt/?ReferrerID=342",
+            "*": "https://www.gamblingtherapy.org/{app.languageFull}/?ReferrerID=342"
+          },
+          "*": "https://www.gamblingtherapy.org/{app.language}/?ReferrerID=342"
+        }
+      },
+      {
+        "icon": "rg_affiliates",
+        "uri": "https://www.starsaffiliateclub.com/"
+      },
+      {
+        "icon": "rg_danish_gambling",
+        "uri": {
+          "_KEY_": "{app.language}",
+          "*": "https://www.spillemyndigheden.dk/en",
+          "da": "https://www.spillemyndigheden.dk"
+        }
+      },
+      {
+        "icon": "rg_18_flat",
+        "uri": "{cfg.footer_resolver_tag}/mc_responsible"
+      },
+      {
+        "icon": "rg_ibia",
+        "uri": "https://ibia.bet/"
+      }
+    ],
+    "html": {
+      "_KEY_": "{app.language}",
+      "*": "<div class=\"copyright\"><p>Copyright © 2001-{cfg.currentYear},&nbsp;Rational Intellectual Holdings Limited. All rights reserved. REEL Denmark Ltd, a company registered in Isle of Man under No. 006130V, whose registered address is Douglas Bay Complex, King Edward Road, Onchan, Isle of Man, IM3 1DZ, is licenced by, and under the supervision of, the&nbsp;<a href=\"https://www.spillemyndigheden.dk/en/\">Danish Gambling Authority</a>&nbsp;(Spillemyndigheden). Payment transactions are processed through the Maltese branch of REEL Denmark Ltd, Spinola Park, Level 2, Triq Mikiel Ang Borg, St Julians SPK 1000, Malta. </p><p>Gambling may lead to addiction.</p>\n<p><a href=\"{cfg.footer_resolver_tag}/mc_eula\">Terms of Service</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_privacy\">Privacy Policy</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">Cookie Policy</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">Responsible Gaming</a></p></div>",
+      "da": "<div class=\"copyright\"><p>Copyright © 2001-{cfg.currentYear},&nbsp;Rational Intellectual Holdings Limited. Alle rettigheder forbeholdes. REEL Denmark Ltd., et selskab registreret på Isle of Man med nr. 006130V, hvis forretningsadresse er Douglas Bay Complex, King Edward Road, Onchan, Isle of Man, IM3 1DZ, har licens fra og drives under tilsyn fra <a href=\"https://www.spillemyndigheden.dk/\">Spillemyndigheden</a>. Betalingstransaktioner behandles via den maltesiske afdeling af REEL Denmark Ltd, Spinola Park, Level 2, Triq Mikiel Ang Borg, St Julians SPK 1000, Malta. </p><p>Spil kan føre til ludomani.</p>\n<p><a href=\"{cfg.footer_resolver_tag}/mc_eula\">Tjenestevilkår</a> | <a href=\"{cfg.footer_resolver_tag}/mc_privacy\">Fortrolighedspolitik</a> | <a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">Cookiepolitik</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">Ansvarligt spil</a></p></div>"
+    }
+  },
+  "ro": {
+    "logos": [
+      {
+        "icon": "rg_glc",
+        "uri": "https://www.gaminglabs.com/extranetGLI/cmsAdmin/getsplash.asp?i=184"
+      },
+      {
+        "icon": "rg_gtrpy",
+        "uri": {
+          "_KEY_": "{app.language}",
+          "en": "https://www.gamblingtherapy.org/?ReferrerID=342",
+          "is": "https://www.gamblingtherapy.org/?ReferrerID=342",
+          "sl": "https://www.gamblingtherapy.org/?ReferrerID=342",
+          "pt": {
+            "_KEY_": "{app.languageFull}",
+            "pt": "https://www.gamblingtherapy.org/pt-pt/?ReferrerID=342",
+            "*": "https://www.gamblingtherapy.org/{app.languageFull}/?ReferrerID=342"
+          },
+          "*": "https://www.gamblingtherapy.org/{app.language}/?ReferrerID=342"
+        }
+      },
+      {
+        "icon": "rg_onjn",
+        "uri": "http://www.onjn.gov.ro/"
+      },
+      {
+        "icon": "rg_18_flat",
+        "uri": "{cfg.footer_resolver_tag}/mc_responsible"
+      },
+      {
+        "icon": "rg_ibia",
+        "uri": "https://ibia.bet/"
+      },
+      {
+        "icon": "rg_anpc",
+        "uri": "https://anpc.ro/ce-este-sal/"
+      },
+      {
+        "icon": "rg_sol",
+        "uri": "https://ec.europa.eu/consumers/odr/"
+      }
+    ],
+    "html": {
+      "_KEY_": "{app.language}",
+      "*": "<div class=\"copyright\"><p>Copyright ©&nbsp;2001-{cfg.currentYear},&nbsp;Rational Intellectual Holdings Limited. All rights reserved.<br><br>TSG Interactive Plc, a company registered in Malta under No. C 53434, with registered office at Spinola Park, Level 2, Triq Mikiel Ang Borg, St Julians SPK 1000, Malta and fiscal identification code No. 35120719 issued by the Fiscal Administration for Non-Residents, operates in Romania pursuant to its license to organize&nbsp;<a href=\"https://onjn.gov.ro/licentiati-clasa-i/\">No. L1160658W000323</a>&nbsp;and its authorization to exploit remote games of chance granted with ONJN decision n. 1694/18.08.2023. Remote games of chance are regulated in Romania by the National Office for Gambling –&nbsp;<a href=\"http://www.onjn.gov.ro/\">www.onjn.gov.ro</a>.<br><br><b>Gambling may lead to addiction.</b></p><a href=\"{cfg.footer_resolver_tag}/mc_eula\">General Terms</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_privacy\">Privacy Policy</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">Cookie Policy</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">Responsible Gaming</a></p></div>",
+      "ro": "<div class=\"copyright\"><p>Copyright © 2001-{cfg.currentYear}, Rational Intellectual Holdings Limited. Toate drepturile rezervate.<br><br>TSG Interactive Plc, o companie înregistrată în Malta sub nr. C 53434, cu sediul social la adresa Spinola Park, Etaj 2, Triq Mikiel Ang Borg, St Julians SPK 1000, Malta, cod de identificare fiscală nr. 35120719 emis de Administraţia Fiscală pentru Contribuabili Nerezidenţi, operează în România în conformitate cu licenţa sa de organizare <a href=\"https://onjn.gov.ro/licentiati-clasa-i/\">nr. L1160658W000323</a> şi cu autorizaţia sa de exploatare a jocurilor de noroc la distanţă acordată prin Decizia ONJN nr. 1694/18.08.2023. Jocurile de noroc la distanţă sunt reglementate în România de către Oficiul Naţional pentru Jocuri de Noroc –&nbsp;<a href=\"http://www.onjn.gov.ro/\">www.onjn.gov.ro</a>.<br><br><b>Jocurile de noroc pot duce la dependenţă.</b></p>\n<p><a href=\"{cfg.footer_resolver_tag}/mc_eula\">Termeni generali</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_privacy\">Politica de confidenţialitate</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">Politica privind cookie-urile</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">Joc responsabil</a></p></div>"
+    }
+  },
+  "pt": {
+    "logos": [
+      {
+        "icon": "rg_srij",
+        "uri": "https://www.srij.turismodeportugal.pt/pt/"
+      },
+      {
+        "icon": "rg_glc",
+        "uri": "https://www.gaminglabs.com/extranetGLI/cmsAdmin/getsplash.asp?i=183"
+      },
+      {
+        "icon": "rg_gtrpy",
+        "uri": {
+          "_KEY_": "{app.language}",
+          "en": "https://www.gamblingtherapy.org/?ReferrerID=342",
+          "is": "https://www.gamblingtherapy.org/?ReferrerID=342",
+          "sl": "https://www.gamblingtherapy.org/?ReferrerID=342",
+          "pt": {
+            "_KEY_": "{app.languageFull}",
+            "pt": "https://www.gamblingtherapy.org/pt-pt/?ReferrerID=342",
+            "*": "https://www.gamblingtherapy.org/{app.languageFull}/?ReferrerID=342"
+          },
+          "*": "https://www.gamblingtherapy.org/{app.language}/?ReferrerID=342"
+        }
+      },
+      {
+        "icon": "rg_sicad",
+        "uri": {
+          "_KEY_": "{app.language}",
+          "*": "https://www.sicad.pt/EN/",
+          "pt": "https://www.sicad.pt/"
+        }
+      },
+      {
+        "icon": "rg_18_flat",
+        "uri": "{cfg.footer_resolver_tag}/mc_responsible"
+      },
+      {
+        "icon": "rg_affiliates",
+        "uri": "https://www.starsaffiliateclub.com/"
+      }
+    ],
+    "html": {
+      "_KEY_": "{app.language}",
+      "*": "<div class=\"copyright\"><p>Copyright © 2001-{cfg.currentYear},&nbsp;Rational Intellectual Holdings Limited. All rights reserved. REEL Europe Ltd is a company registered in Malta with its registered address at Spinola Park, Level 2, Triq Mikiel Ang Borg, St Julians SPK 1000, Malta. License No. 005/2016 awarded by SRIJ, the Portuguese Service for the Regulation and Inspection of Games.</p>\n<p>Gambling may lead to addiction. Play with moderation.</p>\n<p><a href=\"{cfg.footer_resolver_tag}/mc_eula\">Terms of Service</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_privacy\">Privacy Policy</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">Cookie Policy</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">Responsible Gaming</a>&nbsp;|&nbsp;<a href=\"https://www.srij.turismodeportugal.pt/pt/jogo-online/regulamentos-instrucoes-e-orientacoes/\" target=\"_blank\">Online Gaming Regulations</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_eula#complaints\">Complaints Policy</a></p></div>",
+      "pt": "<div class=\"copyright\"><p>Copyright © 2001-{cfg.currentYear},&nbsp;Rational Intellectual Holdings Limited. Todos os direitos reservados. A REEL Europe Ltd é uma companhia registada em Malta com morada registada em Spinola Park, Level 2, Triq Mikiel Ang Borg, St Julians SPK 1000, Malta. Licença nº. 005/2016 atribuída pelo SRIJ,&nbsp; Serviço de Regulação e Inspecção de Jogos.</p>\n<p>O jogo pode causar dependência. Jogue com moderação.</p>\n<p><a href=\"{cfg.footer_resolver_tag}/mc_eula\">Termos de Serviço</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_privacy\">Política de Privacidade</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">Política de Cookies</a>&nbsp;|&nbsp;<a href=\"https://{cfg.footer_resolver_tag}/mc_responsible\">Jogo Responsável</a>&nbsp;|&nbsp;<a href=\"https://www.srij.turismodeportugal.pt/pt/jogo-online/regulamentos-instrucoes-e-orientacoes/\" target=\"_blank\">Regulamentação do Jogo Online</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_eula#complaints\">Política de Reclamações</a></p></div>"
+    }
+  },
+  "se": {
+    "logos": [
+      {
+        "icon": "rg_glc",
+        "uri": "https://www.gaminglabs.com/extranetGLI/cmsAdmin/getsplash.asp?i=184"
+      },
+      {
+        "icon": "rg_gtrpy",
+        "uri": {
+          "_KEY_": "{app.language}",
+          "en": "https://www.gamblingtherapy.org/?ReferrerID=342",
+          "is": "https://www.gamblingtherapy.org/?ReferrerID=342",
+          "sl": "https://www.gamblingtherapy.org/?ReferrerID=342",
+          "pt": {
+            "_KEY_": "{app.languageFull}",
+            "pt": "https://www.gamblingtherapy.org/pt-pt/?ReferrerID=342",
+            "*": "https://www.gamblingtherapy.org/{app.languageFull}/?ReferrerID=342"
+          },
+          "*": "https://www.gamblingtherapy.org/{app.language}/?ReferrerID=342"
+        }
+      },
+      {
+        "icon": "rg_affiliates",
+        "uri": {
+          "_KEY_": "{app.language}",
+          "*": "https://www.starsaffiliateclub.com/",
+          "sv": "https://www.starsaffiliateclub.com/se/"
+        }
+      },
+      {
+        "icon": "rg_spelinspektionen",
+        "uri": {
+          "_KEY_": "{app.language}",
+          "*": "https://www.spelinspektionen.se/en/",
+          "sv": "https://www.spelinspektionen.se/"
+        }
+      },
+      {
+        "icon": "rg_18_flat",
+        "uri": "{cfg.footer_resolver_tag}/mc_responsible"
+      },
+      {
+        "icon": "rg_ibia",
+        "uri": "https://ibia.bet/"
+      }
+    ],
+    "html": {
+      "_KEY_": "{app.language}",
+      "*": "<div class=\"copyright\"><p>Copyright © 2001-{cfg.currentYear}, Rational Intellectual Holdings Limited.&nbsp;All rights reserved. This website is operated by TSG Interactive Plc, a company with registration number C53434 and registered address at Spinola Park, Level 2, Triq Mikiel Ang Borg, St Julians SPK 1000, Malta, to which the Swedish Gambling Authority has awarded the licence No. 20Si2491, valid until further notice during the examination of the application for renewal of the license.</p>\n<p>Contact us<br>Email: <a href=\"mailto:support@starsaccount.se\">support@starsaccount.se</a><a href=\"mailto:support@starsaccount.se\"><br></a>Telephone number: +356 2277 5009</p>\n<p>Online gambling is regulated and supervised in Sweden by the Swedish Gambling Authority. Gambling may lead to addiction! If you or someone you know has a gambling problem and wants help, call Stödlinjen: 020 81 91 00</p>\n<p><a href=\"{cfg.footer_resolver_tag}/mc_eula\">General Terms</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_privacy\">Privacy Policy</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">Cookie Policy</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">Responsible Gaming</a></p></div>",
+      "sv": "<div class=\"copyright\"><p>Copyright © 2001-{cfg.currentYear}, Rational Intellectual Holdings Limited.&nbsp;Med ensamrätt. Denna sajt drivs av TSG Interactive Plc, ett företag med registreringsnummer C53434 och registrerad adress Spinola Park, Level 2, Triq Mikiel Ang Borg, St Julians SPK 1000, Malta, som av svenska Spelinspektionen har tilldelats licens med nummer 20Si2491, giltig tills vidare under granskningen av ansökan om förnyad licens.</p>\n<p>Kontakta oss<br>E-post: <a href=\"mailto:support@starsaccount.se\">support@starsaccount.se<br></a>Telefonnummer: +356 2277 5009</p>\n<p>Onlinespel i Sverige regleras och kontrolleras av Spelinspektionen. Spel kan leda till beroende! Om du eller någon du känner har spelproblem och vill ha hjälp, ring Stödlinjen: 020 81 91 00</p>\n<p><a href=\"{cfg.footer_resolver_tag}/mc_eula\">Allmänna villkor</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_privacy\">Sekretesspolicy</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">Policy för cookies</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">Ansvarsfullt spelande</a></p></div>"
+    }
+  },
+  "fr": {
+    "logos": [
+      {
+        "icon": "rg_gov_fr",
+        "uri": ""
+      },
+      {
+        "icon": "rg_not_18",
+        "uri": "{cfg.footer_resolver_tag}/mc_responsible"
+      },
+      {
+        "icon": "rg_anj",
+        "uri": {
+          "_KEY_": "{app.language}",
+          "*": "https://www.anj.fr/english",
+          "fr": "https://www.anj.fr"
+        }
+      },
+      {
+        "icon": "rg_glc",
+        "uri": "https://www.gaminglabs.com/extranetGLI/cmsAdmin/getsplash.asp?i=186"
+      },
+      {
+        "icon": "rg_adictel",
+        "uri": {
+          "_KEY_": "{app.language}",
+          "*": "{cfg.footer_resolver_tag}/mc_rg_adictel",
+          "fr": "{cfg.footer_resolver_tag}/mc_rg_adictel"
+        }
+      },
+      {
+        "icon": "rg_evalujeu",
+        "uri": "http://www.evalujeu.fr/"
+      },
+      {
+        "icon": "rg_ibia",
+        "uri": "https://ibia.bet/"
+      },
+      {
+        "icon": "rg_affiliates",
+        "uri": {
+          "_KEY_": "{app.language}",
+          "*": "https://www.starsaffiliateclub.com/",
+          "fr": "https://www.starsaffiliateclub.com/francais/"
+        }
+      }
+    ],
+    "html": {
+      "_KEY_": "{app.language}",
+      "*": "<div class=\"copyright\"><p>Copyright © 2001-{cfg.currentYear},&nbsp;Rational Intellectual Holdings Limited. All rights reserved.<p>Operated by REEL Malta Limited with registered office at Spinola Park, Level 2, Triq Mikiel Ang Borg, St Julians SPK 1000, Malta.</p>\n<p>Licensed by the National Gambling Authority (ANJ). License numbers 0006-PO-2010-06-25 and 0006-PS-2016-06-07.</p>\nGambling may lead to addiction.\n<p><a href=\"https://anj.fr/ts/demande-interdiction\">VOLUNTARY BANNING FROM GAMES<br>Anyone can request to be banned from gambling. Such request is made to the National Gaming Authority (ANJ). This ban applies to casinos, gaming clubs, online gaming and betting sites operated by authorized gaming operators in France, the online lottery gaming site operated by La Française des Jeux as well as gaming terminals accessible with a player account operated by operators holding exclusive rights, in particular La Française des Jeux and Pari mutuel Urbain. It is announced for a period which may not be less than three years. It is tacitly renewable.</a></p>\n<a href=\"{cfg.footer_resolver_tag}/mc_eula\">Terms of Service</a> | <a href=\"{cfg.footer_resolver_tag}/mc_privacy\">Privacy Policy</a> | <a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">Cookie Policy</a>&nbsp;|&nbsp;\n<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">Responsible Gaming</a></p>\n</div>\n\n",
+      "fr": "<div class=\"copyright\"><p>Copyright © 2001-{cfg.currentYear} Rational Intellectual Holdings Limited Tous droits réservés.</p><p> Géré par REEL Malta Limited, dont le siège social est enregistré à Spinola Park, Level 2, Triq Mikiel Ang Borg, St Julians SPK 1000, Malte. </p><p>Agréé par l'autorité Nationale des Jeux (ANJ). Numéros d'agrément 0006-PO-2010-06-25 et 0006-PS-2016-06-07.</p><p></p>Jouer peut entraîner une dépendance.</p>\n<p><a href=\"https://anj.fr/ts/demande-interdiction\">INTERDICTION VOLONTAIRE DE JEU<br>Toute personne peut demander à être interdite de jeu. Cette demande est formée auprès de l'Autorité nationale des jeux (ANJ).Cette interdiction est applicable dans les casinos, dans les clubs de jeux, sur les sites de jeux et de paris en ligne exploités par les opérateurs de jeux agréés en France, sur le site de jeux de loterie en ligne exploité par La Française des Jeux ainsi que sur les bornes de jeux accessibles avec un compte joueur exploitées par les opérateurs titulaires de droits exclusifs, notamment La Française des Jeux et le Pari mutuel urbain. Cette interdiction est prononcée pour une durée qui ne peut être inférieure à trois ans. Elle est renouvelable tacitement.</a></p>\n</p><a href=\"{cfg.footer_resolver_tag}/mc_eula\">Modalités</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_privacy\">Politique de confidentialité</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">Politique sur les cookies</a>&nbsp;|&nbsp;\n<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">Jeu responsable</a></p>\n\n</div>"
+    }
+  },
+  "bg": {
+    "logos": [
+      {
+        "icon": "rg_18_flat",
+        "uri": "{cfg.footer_resolver_tag}/mc_responsible#verification"
+      },
+      {
+        "icon": "rg_bg",
+        "uri": "https://nra.bg/wps/portal/nra/gambling"
+      },
+      {
+        "icon": "rg_glc",
+        "uri": "https://www.gaminglabs.com/extranetGLI/cmsAdmin/getsplash.asp?i=184"
+      },
+      {
+        "icon": "rg_gtrpy",
+        "uri": {
+          "_KEY_": "{app.language}",
+          "en": "https://www.gamblingtherapy.org/?ReferrerID=342",
+          "is": "https://www.gamblingtherapy.org/?ReferrerID=342",
+          "sl": "https://www.gamblingtherapy.org/?ReferrerID=342",
+          "pt": {
+            "_KEY_": "{app.languageFull}",
+            "pt": "https://www.gamblingtherapy.org/pt-pt/?ReferrerID=342",
+            "*": "https://www.gamblingtherapy.org/{app.languageFull}/?ReferrerID=342"
+          },
+          "*": "https://www.gamblingtherapy.org/{app.language}/?ReferrerID=342"
+        }
+      },
+      {
+        "icon": "rg_affiliates",
+        "uri": "https://www.starsaffiliateclub.com/"
+      }
+    ],
+    "html": {
+      "_KEY_": "{app.language}",
+      "*": "<div class=\"copyright\"><p>Copyright © 2001-{cfg.currentYear},&nbsp;Rational Intellectual Holdings Limited. All rights reserved.</p><p></p>Operated by TSG Interactive Plc (TSG), a company registered in Malta under No. C53434, with registered address at Spinola Park, Level 2, Triq Mikiel Ang Borg, St Julians SPK 1000, Malta. TSG holds a license No. И-1827 of 18 February 2014 issued by the State Gambling Commission, the term of which was renewed by the decision 000030-1635 of 14 February 2024 of the Executive Director of the National Revenue Agency (license certificate No. 000030-17167 of 16 February 2024).<p>Online gambling is regulated in the Republic of Bulgaria by the National Revenue Agency.</p><p><strong>Gambling may lead to addiction. Play responsibly.</strong></p><p><a href=\"{cfg.footer_resolver_tag}/mc_eula\">General Terms</a> | <a href=\"{cfg.footer_resolver_tag}/mc_privacy\">Privacy Policy</a> | <a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">Cookie Policy</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">Responsible Gaming</a></p></div>",
+      "bg": "<div class=\"copyright\"><p>Copyright © 2001-{cfg.currentYear},&nbsp;Rational Intellectual Holdings Limited. Всички права запазени.</p><p>Този сайт се управлява от TSG Interactive Plc (TSG), дружество, регистрирано в Малта под No C53434, с адрес на управление Spinola Park, Level 2, Triq Mikiel Ang Borg, St Julians SPK 1000, Malta. TSG притежава лиценз No И-1827 от 18 февруари 2014, издаден от Държавната комисия по хазарта, срокът на който е продължен с решение 000030-1635 от 14 февруари 2024 на Изпълнителния директор на Националната агенция по приходите (удостоверение за лиценз No 000030-17167 от 16 февруари 2024).</p><p>Хазартните игри онлайн са регулирани в Република България от Националната агенция по приходите.</p><p><strong>Хазартните игри могат да доведат до пристрастяване. Играйте отговорно.</strong></p>\n<p><a href=\"{cfg.footer_resolver_tag}/mc_eula\">Общи условия</a> | <a href=\"{cfg.footer_resolver_tag}/mc_privacy\">Политика за конфиденциалност</a> | <a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">Политика за бисквитките</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">Отговорно залагане</a></p></div>"
+    }
+  },
+  "cz": {
+    "logos": [
+      {
+        "icon": "rg_glc",
+        "uri": "https://www.gaminglabs.com/extranetGLI/cmsAdmin/getsplash.asp?i=184"
+      },
+      {
+        "icon": "rg_gtrpy",
+        "uri": {
+          "_KEY_": "{app.language}",
+          "en": "https://www.gamblingtherapy.org/?ReferrerID=342",
+          "is": "https://www.gamblingtherapy.org/?ReferrerID=342",
+          "sl": "https://www.gamblingtherapy.org/?ReferrerID=342",
+          "pt": {
+            "_KEY_": "{app.languageFull}",
+            "pt": "https://www.gamblingtherapy.org/pt-pt/?ReferrerID=342",
+            "*": "https://www.gamblingtherapy.org/{app.languageFull}/?ReferrerID=342"
+          },
+          "*": "https://www.gamblingtherapy.org/{app.language}/?ReferrerID=342"
+        }
+      },
+      {
+        "icon": "rg_mfcr",
+        "uri": "https://www.mfcr.cz/"
+      },
+      {
+        "icon": "rg_affiliates",
+        "uri": "https://www.starsaffiliateclub.com/"
+      },
+      {
+        "icon": "rg_18_flat",
+        "uri": "{cfg.footer_resolver_tag}/mc_responsible"
+      }
+    ],
+    "html": {
+      "_KEY_": "{app.language}",
+      "*": "<div class=\"copyright\"><p>Copyright © 2001-{cfg.currentYear},&nbsp;Rational Intellectual Holdings Limited. All rights reserved. </p><p> This website is operated by TSG Interactive Plc (TSG), a company registered in Malta under company number C 53434 with registered office at Spinola Park, Level 2, Triq Mikiel Ang Borg, St Julians SPK 1000, Malta. TSG operates in the Czech Republic pursuant to its license No. MF-30390/2022/73-26 (Live Games License), issued by the Ministry of Finance of the Czech Republic, ID: 00006947, with registered office at Letenská 15 118 10 Praha 1.\n</p>\n<p><b>Warning from the Ministry of Finance: Gambling may lead to addiction!</b></p>\n<p><a href=\"{cfg.footer_resolver_tag}/mc_eula\">General Terms</a> | <a href=\"{cfg.footer_resolver_tag}/mc_privacy\">Privacy Policy</a> | <a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">Cookie Policy</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">Responsible Gaming</a>&nbsp;|&nbsp;<a href=\"https://cms.rationalcdn.com/v3/assets/blteecf9626d9a38b03/blt608177ff955d3f59/live-game-plan_cz-en.pdf\">Game Plan for Live Games</a></p></div>",
+      "cs": "<div class=\"copyright\"><p>Copyright © 2001-{cfg.currentYear},&nbsp;Rational Intellectual Holdings Limited. Všechna práva vyhrazena.  </p><p>  Tuto webovou stránku provozuje společnost TSG Interactive Plc (TSG) zaregistrovaná na Maltě pod číslem C 53434 se sídlem na adrese Spinola Park, Level 2, Triq Mikiel Ang Borg, St Julians SPK 1000, Malta. Společnost TSG provozuje činnost v České republice na základě licence č. MF-30390/2022/73-26 (Licence pro živé hry) vydané Ministerstvem financí České republiky, DIČ: 00006947, se sídlem na adrese Letenská 15, Praha 1, 118 10.\n</p>\n<p><b>Varování Ministerstva financí: Účastí na hazardní hře může vzniknout závislost!</b></p>\n<p><a href=\"{cfg.footer_resolver_tag}/mc_eula\">Všeobecné podmínky</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_privacy\">Ochrana soukromí</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">Zásady pro soubory cookies</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">Zodpovědné hraní</a>&nbsp;|&nbsp;<a href=\"https://cms.rationalcdn.com/v3/assets/blteecf9626d9a38b03/blt06e745779af36f2f/live-game-plan_cz-cz.pdf\">Herní plán pro živé hry</a></p></div>"
+    }
+  },
+  "ee": {
+    "logos": [
+      {
+        "icon": "rg_glc",
+        "uri": "https://www.gaminglabs.com/extranetGLI/cmsAdmin/getsplash.asp?i=117"
+      },
+      {
+        "icon": "rg_affiliates",
+        "uri": {
+          "_KEY_": "{app.language}",
+          "*": "https://www.starsaffiliateclub.com/",
+          "ru": "https://www.starsaffiliateclub.com/ru/"
+        }
+      },
+      {
+        "icon": "rg_21_flat",
+        "uri": "{cfg.footer_resolver_tag}/mc_responsible"
+      }
+    ],
+    "html": {
+      "_KEY_": "{app.language}",
+      "*": "<div class=\"copyright\"><p>Copyright © 2001-{cfg.currentYear}, Rational Intellectual Holdings Limited. All rights reserved</p><p></p>REEL Estonia Ltd, Douglas Bay Complex, King Edward Road, Onchan, Isle of Man, IM3 1DZ.&nbsp;<a href=\"https://www.emta.ee/en/business-client/registration-business/gambling-operators/list-legal-gambling-operators\">Estonian License</a> No. HKT000013, granted September 2010. Payment transactions are processed through the Maltese branch of REEL Estonia Ltd, Spinola Park, Level 2, Triq Mikiel Ang Borg, St Julians SPK 1000, Malta.<br>\n<p>All Game Rules are approved by the Board of: REEL Estonia Ltd, Douglas Bay Complex, King Edward Road, Onchan, Isle of Man, IM31DZ, Incorporation #: 005245V, Estonian Non-Resident code: 60112417</p>\n<p><strong>Conditions and procedures for participation:</strong><br> Players that have downloaded our software client or mobile app, registered an account with PokerStars by meeting the jurisdictional requirements on identity and self-exclusion verification, and have successfully deposited funds to their PokerStars account can participate in our real-money offerings.</p>\n<p><strong>Attention! This site advertises gambling. Gambling is not a suitable means for solving financial problems. Read the rules and act responsibly! Gambling may lead to addiction.</strong></p>\n<a href=\"{cfg.footer_resolver_tag}/mc_eula/\">Terms of Service</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_privacy/\">Privacy Policy</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">Cookie Policy</a>&nbsp;|&nbsp;\n<a href=\"{cfg.footer_resolver_tag}/mc_responsible/\">Responsible Gaming</a></p>\n<p>&nbsp;</p></div>",
+      "et": "<div class=\"copyright\"><p>Autoriõigused © 2001-{cfg.currentYear}, Rational Intellectual Holdings Limited. Kõik õigused on kaitstud.</p><p></p> REEL Estonia Ltd, Douglas Bay Complex, King Edward Road, Onchan, Mani saar, IM3 1DZ.&nbsp;<a href=\"https://www.emta.ee/ariklient/registreerimine-ettevotlus/hasartmangukorraldajale/seaduslike-hasartmangukorraldajate\">Eesti litsents</a> nr HKT000013, väljastati septembris 2010. Maksed töödeldakse läbi ettevõtte REEL Estonia Ltd Malta haru aadressil Spinola Park, Level 2, Triq Mikiel Ang Borg, St Julians SPK 1000, Malta.<br>\n<p>Kõik mängureeglid on kinnitanud: REEL Estonia Ltd juhatus, Douglas Bay Complex, King Edward Road, Onchan, Mani saar, IM3 1DZ. Registrikood: 005245V, Eesti mitteresidendi registrikood: 60112417</p>\n<p><strong>Osalemisega seotud tingimused ja kord</strong><br> pärisrahaga on lubatud meie saidil mängida isikutel, kes on alla laadinud meie tarkvarakliendi või mobiilirakenduse, täitnud isikusamasuse ja hasartmängu mängimise piirangu kontrolliks vajalikud juriidilised nõuded, avanud PokerStarsi konto ja teinud edukalt deposiidi.</p>\n<p><strong>Tähelepanu! Sellel saidil reklaamitakse hasartmänge. Hasartmängudes osalemine ei aita lahendada finantsprobleeme. Tutvu reeglitega ja käitu vastutustundlikult! Hasartmängud võivad tekitada sõltuvust.</strong></p>\n<a href=\"{cfg.footer_resolver_tag}/mc_eula/\">Teenusetingimused</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_privacy/\">Privaatsuspoliitika</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">Küpsiste poliitika</a>&nbsp;|&nbsp;\n<a href=\"{cfg.footer_resolver_tag}/mc_responsible/\">Vastutustundlik mängimine</a></p>\n<p>&nbsp;</p></div>",
+      "ru": "<div class=\"copyright\"><p>Copyright © 2001-{cfg.currentYear}, Rational Intellectual Holdings Limited. Все права защищены. <p/><p>REEL Estonia Ltd, Дуглас Бэй Комплекс, Кинг Эдвард роуд, Онкан, остров Мэн, IM3 1DZ (Douglas Bay Complex, King Edward Road, Onchan, Isle of Man, IM3 1DZ).&nbsp;<a href=\"https://www.emta.ee/ru/biznes-klient/registraciya-predprinimatelstvo/organizatoru-azartnykh-igr/spisok-oficialnykh\">Эстонская лицензия</a> № HKT000013  выдана в сентября 2010 г. Платежные транзакции обрабатываются в мальтийском филиале REEL Estonia Ltd, Spinola Park, Level 2, Triq Mikiel Ang Borg, St Julians SPK 1000, Malta.<br></p>\n<p>Все Правила игры утверждены руководством компании: REEL Estonia Ltd, Douglas Bay Complex, King Edward Road, Onchan, Isle of Man, IM31DZ, регистрационный №: 005245V, код нерезидента Эстонии: 60112417</p>\n<p>&nbsp;<strong>Условия и порядок участия</strong><br> Игроки, которые загрузили и установили нашу клиентскую программу или мобильное приложение, зарегистрировали учетную запись PokerStars, выполнив при этом все требования юрисдикции, касающиеся подтверждения личности и самоисключения, успешно пополнили счет PokerStars, могут участвовать в наших играх на живые деньги.</p>\n<p><strong>Внимание! На этом веб-сайте содержится информация об играх на деньги. Игры на деньги не являются адекватным способом решения финансовых проблем. Ознакомьтесь с правилами и играйте ответственно! Чрезмерное увлечение играми может привести к зависимости.</strong></p>\n<a href=\"{cfg.footer_resolver_tag}/mc_eula/\">Условия предоставления услуг</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_privacy/\">Политика конфиденциальности</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">Политика использования cookies</a>&nbsp;|&nbsp;\n<a href=\"{cfg.footer_resolver_tag}/mc_responsible/\">Ответственная игра</a></p>\n<p>&nbsp;</p></div>"
+    }
+  },
+  "be": {
+    "logos": [
+      {
+        "icon": "rg_glc",
+        "uri": "https://www.gaminglabs.com/extranetGLI/cmsAdmin/getsplash.asp?i=183"
+      },
+      {
+        "icon": {
+          "_KEY_": "{app.language}",
+          "*": "rg_gaming_commission_en",
+          "nl": "rg_gaming_commission_nl",
+          "fr": "rg_gaming_commission_fr",
+          "de": "rg_gaming_commission_de"
+        },
+        "uri": {
+          "_KEY_": "{app.language}",
+          "*": "https://www.gamingcommission.be/en/protection-of-players",
+          "nl": "https://www.gamingcommission.be/nl/bescherming-van-de-spelers",
+          "fr": "https://www.gamingcommission.be/fr/protection-des-joueurs",
+          "de": "https://www.gamingcommission.be/de/schutz-der-spieler"
+        }
+      },
+      {
+        "icon": "rg_affiliates",
+        "uri": {
+          "_KEY_": "{app.language}",
+          "*": "https://www.starsaffiliateclub.com/",
+          "fr": "https://www.starsaffiliateclub.com/francais/",
+          "de": "https://www.starsaffiliateclub.com/de/"
+        }
+      },
+      {
+        "icon": "rg_grand_casino",
+        "uri": "https://www.circus-poker.com"
+      },
+      {
+        "icon": {
+          "_KEY_": "{app.language}",
+          "*": "rg_gambling_help",
+          "nl": "rg_gokhulp",
+          "fr": "rg_aide_jouers",
+          "de": "rg_gluckspiel_hilfe"
+        },
+        "uri": {
+          "_KEY_": "{app.language}",
+          "*": "https://www.gamingcommission.be/en/voluntary-request",
+          "nl": "https://www.gamingcommission.be/nl/bescherming-van-de-spelers/toegangsverbod/vrijwillige-aanvraag",
+          "fr": "https://www.gamingcommission.be/fr/protection-des-joueurs/demande-volontaire",
+          "de": "https://www.gamingcommission.be/de/schutz-der-spieler/freiwilliger-antrag"
+        }
+      },
+      {
+        "icon": "rg_adictel",
+        "uri": "https://www.adictel.com/"
+      },
+      {
+        "icon": "rg_21_flat",
+        "uri": "{cfg.footer_resolver_tag}/mc_responsible"
+      },
+      {
+        "icon": {
+          "_KEY_": "{app.language}",
+          "*": "rg_play_safe",
+          "nl": "rg_play_safe_nl",
+          "fr": "rg_play_safe_fr"
+        },
+        "uri": {
+          "_KEY_": "{app.language}",
+          "*": "https://playsafe.be/",
+          "fr": "https://playsafe.be/fr/"
+        }
+      },
+      {
+        "icon": "rg_apl",
+        "uri": "https://www.alwaysplaylegally.be/"
+      }
+    ],
+    "html": {
+      "_KEY_": "{app.language}",
+      "*": "<div class=\"copyright\"><p>Copyright © 2001–{cfg.currentYear}, Rational Intellectual Holdings Limited. All rights reserved. <br>Online gambling on this site is regulated by the Belgian Gambling Commission under License No. A+ 20635. The licence holder is Gambling Management SA, a Casino Namur group company. This site is operated on the licence holder’s behalf by PokerStars, specifically REEL Europe Ltd, Spinola Park, Level 2, Triq Mikiel Ang Borg, St Julians SPK 1000, Malta, which holds a Belgian Class E licence No. E121495.<br>Gambling can be addictive. Stop in time! More info at <a href=\"https://www.stopoptijd.be\">www.stopoptijd.be</a><br><a href=\"{cfg.footer_resolver_tag}/mc_eula\">General Terms</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_privacy\">Privacy Policy</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">Cookie Policy</a>&nbsp;|&nbsp;\n<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">Responsible Gaming</a></p></div>",
+      "nl": "<div class=\"copyright\"><p>Copyright © 2001-{cfg.currentYear}, Rational Intellectual Holdings Limited. Alle rechten voorbehouden. <br>Online spelen op deze site is gereguleerd door de Belgische Kansspelcommissie onder licentienummer A+ 20635. De licentiehouder is Gambling Management SA, een bedrijf uit de Casino Namur-groep. Deze site wordt namens de licentiehouder geëxploiteerd door PokerStars, specifiek REEL Europe Ltd, Spinola Park, Level 2, Triq Mikiel Ang Borg, St Julians SPK 1000, Malta, dat een Belgische klasse E-licentie met nummer E121495 heeft.<br>Gokken kan verslavend zijn. Stop op tijd! Meer info op <a href=\"https://www.stopoptijd.be\">www.stopoptijd.be</a><br><a href=\"{cfg.footer_resolver_tag}/mc_eula\">Algemene voorwaarden</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_privacy\">Privacybeleid</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">Cookiebeleid</a>&nbsp;|&nbsp;\n<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">Verantwoord spelen</a></p></div>",
+      "fr": "<div class=\"copyright\"><p>Copyright © 2001-{cfg.currentYear}, Rational Intellectual Holdings Limited. Tous droits réservés. <br>Le jeu en ligne sur ce site est soumis à la réglementation de la Commission&nbsp;des&nbsp;jeux&nbsp;de&nbsp;Hasard de Belgique sous la Licence n<sup>o</sup> A+&nbsp;20635. Le détenteur de la licence est Gambling&nbsp;Management&nbsp;SA, une société du groupe Casino&nbsp;Namur. Le site est géré par PokerStars au nom du détenteur de la licence, plus précisément par REEL&nbsp;Europe&nbsp;Ltd, Spinola Park, Level 2, Triq Mikiel Ang Borg, St Julians SPK 1000, Malta, qui détient une licence belge de classe E n<sup>o</sup> E121495.<br>Le jeu peut rendre dépendant. Arrêtez-vous à temps ! Plus d'informations sur <a href=\"https://www.arretezvousatemps.be\">www.arretezvousatemps.be</a><br><a href=\"{cfg.footer_resolver_tag}/mc_eula\">Modalités générales</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_privacy\">Politique de confidentialité</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">Politique sur les cookies</a>&nbsp;|&nbsp;\n<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">Jeu responsable</a></p></div>",
+      "de": "<div class=\"copyright\"><p>Copyright © 2001-{cfg.currentYear}, Rational Intellectual Holdings Limited. Alle Rechte vorbehalten. <br>Online-Glücksspiele auf dieser Site werden geregelt von der Belgischen Kommission für Glücksspiele - Lizenznummer A+ 20635. Lizenznehmer ist Gambling Management SA, ein Unternehmen der Casino Namur Gruppe. Diese Site wird von PokerStars, namentlich REEL Europe Ltd, Spinola Park, Level 2, Triq Mikiel Ang Borg, St Julians SPK 1000, Malta, im Auftrag des Lizenznehmers betrieben. REEL Europe Ltd hält eine belgische Klasse E-Lizenz, Nr. E121495.<br>Glücksspiel kann süchtig machen. Hören Sie rechtzeitig auf! Mehr Infos unter <a href=\"https://www.stopoptijd.be\">www.stopoptijd.be</a><br><a href=\"{cfg.footer_resolver_tag}/mc_eula\">Allgemeine Geschäftsbedingungen</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_privacy\">Datenschutzerklärung</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">Cookie-Erklärung</a>&nbsp;|&nbsp;\n<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">Verantwortungsbewusstes Spielen</a></p></div>"
+    }
+  },
+  "in": {
+    "logos": [
+      {
+        "icon": "rg_sachiko",
+        "uri": "https://www.sachikogaming.com/"
+      },
+      {
+        "icon": "rg_18_flat",
+        "uri": "{cfg.footer_resolver_tag}/mc_responsible"
+      },
+      {
+        "icon": "rg_aigf",
+        "uri": "https://aigf.in/about_aigf/"
+      }
+    ],
+    "html": {
+      "_KEY_": "{app.language}",
+      "*": "<div class=\"copyright\"><p>Copyright © 2001-{cfg.currentYear},&nbsp;Rational Intellectual Holdings Limited (‘RIHL’). All rights reserved. ‘PokerStars’, the ‘Spade logo’ and all other trademarks, service marks and logos used on this website are property of RIHL. The Copyright, trademarks, service marks and logos of RIHL&nbsp;are used by Sachiko Gaming Private Limited under licence.</p>\n<p>This game involves an element of financial risk and may be addictive. Please play responsibly and at your own risk.</p>\n<p><a href=\"{cfg.footer_resolver_tag}/mc_eula\">Terms of Service</a> | <a href=\"{cfg.footer_resolver_tag}/mc_privacy\">Privacy Policy</a> | <a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">Cookie Policy</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">Responsible Gaming</a></p></div>"
+    }
+  },
+  "ch": {
+    "logos": [
+      {
+        "icon": "rg_18_flat",
+        "uri": "{cfg.footer_resolver_tag}/mc_responsible"
+      },
+      {
+        "icon": "rg_777ch",
+        "uri": {
+          "_KEY_": "{app.language}",
+          "*": "https://www.casino777.ch/en/",
+          "fr": "https://www.casino777.ch/fr/",
+          "de": "https://www.casino777.ch",
+          "it": "https://www.casino777.ch/it/"
+        }
+      },
+      {
+        "icon": "rg_glc",
+        "uri": "https://access.gaminglabs.com/Certificate/Index?i=187"
+      }
+    ],
+    "html": {
+      "_KEY_": "{app.language}",
+      "*": "<div class=\"copyright\"><p>Casino Davos AG (Casino Davos) operates the website&nbsp;<a href=\"https://www.casino777.ch/en/\">www.casino777.ch</a> under the terms of license number 516-008-01 issued by the Swiss Federal Gaming Board (SFGB). Casino Davos AG has entered into an agreement with PokerStars to offer online poker games.</p>\n<p>The PokerStars.ch website is operated in cooperation with the concessionaire Casino Davos AG by TSG Interactive Gaming Europe Limited, a company registered in Malta under company number C54266 with its registered office at Spinola Park, Level 2, Triq Mikiel Ang Borg, St Julians SPK 1000, Malta.</p>\n<p>Copyright © 2001-{cfg.currentYear}, Rational Intellectual Holdings Limited. All rights reserved.</p>\n<p>Gambling can be harmful if not controlled and may lead to addiction!</p>\n<p><a href=\"{cfg.footer_resolver_tag}/mc_eula\">General Terms</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_privacy\">Privacy Policy</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">Cookie Policy</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">Responsible Gaming</a></p></div>",
+      "fr": "<div class=\"copyright\"><p>Casino Davos AG (Casino Davos) exploite la plateforme de casino&nbsp;<a href=\"https://www.casino777.ch/fr/\">www.casino777.ch</a> conformément aux termes et conditions de l'extension de la concession no 516-008-01 délivrée par la Commission fédérale des maisons de jeu (CFMJ). Casino Davos AG a conclu un partenariat avec PokerStars dans le but de proposer des jeux de poker en ligne.</p>\n<p>Le site PokerStars.ch est exploité en coopération avec Casino Davos AG, titulaire d'une concession d'exploitation officielle, par TSG Interactive Gaming Europe Limited, une société immatriculée à Malte sous le numéro de société C54266 et dont le siège social est sis à Spinola Park, Level 2, Triq Mikiel Ang Borg, St Julians SPK 1000, Malta.</p>\n<p>Copyright © 2001-{cfg.currentYear}, Rational Intellectual Holdings Limited. Tous droits réservés.</p>\n<p>Non maîtrisés, les jeux peuvent être néfastes et entraîner une dépendance&nbsp;!</p>\n<p><a href=\"{cfg.footer_resolver_tag}/mc_eula\">Modalités générales</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_privacy\">Politique de confidentialité</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">Politique sur les cookies</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">Jeu responsable</a></p></div>",
+      "de": "<div class=\"copyright\"><p>Die Casino Davos AG (Casino Davos) betreibt die Website&nbsp;<a href=\"https://www.casino777.ch/\">www.casino777.ch</a> gemäß den Bedingungen der Lizenz Nummer 516-008-01, ausgestellt von der Eidgenössischen Spielbankenkommission (ESBK). Die Casino Davos AG hat mit PokerStars eine Vereinbarung zum Angebot von Online-Pokerspielen getroffen.</p>\n<p>Die Website PokerStars.ch wird in Zusammenarbeit mit der Konzessionärin Casino Davos AG von TSG Interactive Gaming Europe Limited betrieben, einem in Malta unter der Firmennummer C54266 registrierten Unternehmen mit dem eingetragenen Firmensitz Spinola Park, Level 2, Triq Mikiel Ang Borg, St Julians SPK 1000, Malta.</p>\n<p>Copyright © 2001-{cfg.currentYear}, Rational Intellectual Holdings Limited. Alle Rechte vorbehalten.</p>\n<p>Wird es nicht kontrolliert, kann Glücksspiel sich nachteilig auswirken und abhängig machen!</p>\n<p><a href=\"{cfg.footer_resolver_tag}/mc_eula\">AGB</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_privacy\">Datenschutz</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">Cookie-Erklärung</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">Verantwortungsbewusstes Spielen</a></p></div>",
+      "it": "<div class=\"copyright\"><p>Casino Davos AG (Casino Davos) gestisce il sito web&nbsp;<a href=\"https://www.casino777.ch/it/\">www.casino777.ch</a> in conformità con i termini e le condizioni della licenza numero 516-008-01 rilasciata dalla Commissione federale delle case da gioco (CFCG). Casino Davos AG ha concluso un accordo con PokerStars per offrire giochi di poker online.</p>\n<p>Il sito web PokerStars.ch è gestito in collaborazione con il concessionario Casino Davos AG da TSG Interactive Gaming Europe Limited, una società registrata a Malta con il numero di società C54266 con sede legale a Spinola Park, Level 2, Triq Mikiel Ang Borg, St Julians SPK 1000, Malta.</p>\n<p>Copyright © 2001-{cfg.currentYear}, Rational Intellectual Holdings Limited. Tutti i diritti sono riservati.</p>\n<p><a href=\"{cfg.footer_resolver_tag}/mc_eula\">Termini generali</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_privacy\">Informativa sulla privacy</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">Informativa sui cookie</a>&nbsp;|&nbsp;\n<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">Gioco responsabile</a></p></div>"
+    }
+  },
+  "gr": {
+    "logos": [
+      {
+        "icon": "rg_21_flat",
+        "uri": "{cfg.footer_resolver_tag}/mc_responsible"
+      },
+      {
+        "icon": "rg_glc",
+        "uri": "https://access.gaminglabs.com/certificate/index?i=404"
+      },
+      {
+        "icon": "rg_kethea",
+        "uri": "https://www.kethea.gr/"
+      },
+      {
+        "icon": "rg_hgc_gr",
+        "uri": "https://certifications.gamingcommission.gov.gr/publicRecordsOnline/Lists/KatoxoiAdeias/AllItems.aspx?mobile=1"
+      }
+    ],
+    "html": {
+      "_KEY_": "{app.language}",
+      "*": "<div class=\"copyright\"><p>Copyright © 2001-{cfg.currentYear}, Rational Intellectual Holdings Limited. All rights reserved.\n</p>\n<p>\nOperated by Diamond Link Limited, a company organised under the laws of Malta with company registration number C53883 and registered address at Spinola Park, Level 2, Triq Mikiel Ang Borg, St Julians SPK 1000, Malta.</p>\n<p>Diamond Link Limited is licensed by the Hellenic Gaming Commission (HGC) to offer online gambling (License No. HGC-029-LH) within Greece to players located in Greece according to Regulation 79835/05.08.2020.</p>\n<p><a href=\"pokerstars://help-center\">Contact us</a></p>\n<p>Online gambling is regulated in Greece by the Hellenic Gaming Commission (HGC).</p>\n<p>Play responsibly and safely. There is risk of addiction and loss of fortune. Helpline KETHEA: 1114 or 210 9237777. </p>\n<p><a href=\"{cfg.footer_resolver_tag}/mc_eula\">General Terms</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_privacy\">Privacy Policy</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">Cookie Policy</a>&nbsp;|&nbsp;\n<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">Responsible Gaming</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_eula#complaints\">Complaints Policy</a></p></div>",
+      "el": "<div class=\"copyright\"><p>Copyright © 2001-{cfg.currentYear}, Rational Intellectual Holdings Limited. Με επιφύλαξη παντός νομίμου δικαιώματος.</p>\n<p>Λειτουργεί υπό την άδεια της Diamond Link Limited, μια εταιρεία που λειτουργεί σύμφωνα με το δίκαιο της Μάλτας, με αριθμό μητρώου C53883 και καταχωρημένη διεύθυνση Spinola Park, Level 2, Triq Mikiel Ang Borg, St Julians SPK 1000, Μάλτα.\n</p>\n<p>Η Diamond Link Limited είναι αδειοδοτημένη από την Ελληνική Επιτροπή Εποπτείας & Ελέγχου Παιγνίων (Ε.Ε.Ε.Π.) για να προσφέρει διαδικτυακά τυχερά παιχνίδια (Αρ. Άδειας HGC-029-LH) εντός της Ελλάδας σε παίκτες που βρίσκονται στην Ελλάδα σύμφωνα με τον Κανονισμό 79835/05.08.2020.</p>\n<p><a href=\"pokerstars://help-center\">Επικοινωνία</a></p>\n<p>Τα διαδικτυακά τυχερά παιχνίδια ρυθμίζονται στην Ελλάδα από την Επιτροπή Εποπτείας & Ελέγχου Παιγνίων (Ε.Ε.Ε.Π.)</p>\n<p>Παίξε υπεύθυνα και με ασφάλεια. Κίνδυνος εθισμού και απώλειας περιουσίας. Γραμμή βοήθειας ΚΕΘΕΑ: 1114 ή 210 9237777. </p>\n<p><a href=\"{cfg.footer_resolver_tag}/mc_eula\">Γενικοί όροι</a> | <a href=\"{cfg.footer_resolver_tag}/mc_privacy\">Πολιτική Απορρήτου</a> | <a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">Πολιτική cookie</a>&nbsp;|&nbsp;\n<a href=\"{cfg.footer_resolver_tag}/mc_responsible\"> Πολιτική Υπεύθυνου Παιχνιδιού</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_eula#complaints\">Πολιτική παραπόνων</a></p></div>"
+    }
+  },
+  "ruso": {
+    "logos": [
+      {
+        "icon": "rg_gamcare",
+        "uri": "https://www.gamcare.org.uk/"
+      },
+      {
+        "icon": "rg_mga",
+        "uri": "https://www.authorisation.mga.org.mt/verification.aspx?lang=EN&company=c400501c-efd7-48ad-88e0-591c0b791666&details=1"
+      },
+      {
+        "icon": "rg_18_flat",
+        "uri": "{cfg.footer_resolver_tag}/mc_responsible"
+      }
+    ],
+    "html": {
+      "_KEY_": "{app.language}",
+      "*": "<div id=\"copyright\">\n<p>Copyright © {cfg.currentYear}, PokerStars. All rights reserved. Rational Live Events (Malta) Limited, Spinola Park, Level 2, Triq Mikiel Ang Borg, St Julians SPK 1000, Malta. Company registration number C56850. License No. MGA/B2C/583/2018, awarded on October 18, 2018.</p>\n<p>Gaming can be harmful if not controlled and may lead to addiction.</p>\n<p><a href=\"{cfg.footer_resolver_tag}/mc_eula\">Terms of Service</a>&nbsp;|&nbsp;<a href=\"{cfg.base_footer_link_url}.com/en/poker/live-tournament/terms/\">Qualification Rules</a>&nbsp;|&nbsp;<a href=\"{cfg.base_footer_link_url}.com/en/poker/games/rules/\">Poker Rules</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">Responsible Gaming</a>&nbsp;|&nbsp;<a href=\"mailto:support@pokerstarsinsochi.com\">Support</a></p></div>",
+      "ru": "<div id=\"copyright\">\n<p>Copyright © {cfg.currentYear}, PokerStars. Все права защищены. Rational Live Events (Malta) Limited, Spinola Park, Level 2, Triq Mikiel Ang Borg, St Julians SPK 1000, Malta (Рашионал Лайв Ивентс (Мальта) Лимитед, Спинола Парк, уровень 2, Трик Микиел Анг Борг, Сэнт-Джулианс SPK1000, Мальта). Регистрационный номер компании C56850. Лицензия № MGA/B2C/583/2018 выдана 18 октября 2018 г.</p>\n<p>Бесконтрольное увлечение играми может быть опасным и привести к зависимости!</p>\n<p><a href=\"{cfg.base_footer_link_url}.com/poker/live-tournament/terms/\">Условия отборов</a>&nbsp;|&nbsp;<a href=\"mailto:support@pokerstarsinsochi.com\">Справка</a></p></div>"
+    }
+  },
+  "uspa": {
+    "logos": [
+      {
+        "icon": "rg_21_flat",
+        "uri": "{cfg.footer_resolver_tag}/mc_responsible"
+      },
+      {
+        "icon": "rg_800_gambler",
+        "uri": "https://www.pacouncil.com/"
+      },
+      {
+        "icon": "rg_pgcb",
+        "uri": "https://gamingcontrolboard.pa.gov/?p=144"
+      },
+      {
+        "icon": "rg_parg",
+        "uri": "{cfg.footer_resolver_tag}/mc_responsible"
+      }
+    ],
+    "html": {
+      "_KEY_": "{app.language}",
+      "*": "<div class=\"copyright\"><p>“Bet with your head, not over it.”&nbsp;If you or someone you know has a gambling problem and wants help, call 1-800-Gambler.&nbsp;</p>\n<p>Copyright&nbsp;© 2001-{cfg.currentYear} Rational Intellectual Holdings Limited.&nbsp;All rights reserved.</p><p></p> TSG Interactive US Services Limited is the internet gaming operator of Mount Airy Casino Resort, 312 Woodland Road, Mt. Pocono, PA 18344, authorized and regulated by the Pennsylvania Gaming Control Board. iGaming license number: IG-109344-1.</p>\n<p>It is a Federal offense for persons physically located outside of Pennsylvania to engage in Internet wagering through this website.</p>\n<p><a href=\"{cfg.footer_resolver_tag}/mc_eula\">Terms of Service</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_privacy\">Privacy Policy</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">Responsible Gaming</a></p></div>"
+    }
+  },
+  "usmi": {
+    "logos": [
+      {
+        "icon": "rg_21_flat",
+        "uri": "{cfg.footer_resolver_tag}/mc_responsible"
+      },
+      {
+        "icon": "rg_usrg",
+        "uri": "{cfg.footer_resolver_tag}/mc_responsible"
+      }
+    ],
+    "html": {
+      "_KEY_": "{app.language}",
+      "*": "<div class=\"copyright\"><p>“Bet with your head, not over it.” If you or someone you know has a gambling problem and wants help, call the&nbsp;Michigan Department of Health and Human Services Gambling Disorder Help-line at: 1-800-GAMBLER.</p>\n<p>Copyright © 2001-{cfg.currentYear} Rational Intellectual Holdings Limited. All rights reserved.</p><p> TSG Interactive US Services Limited is the internet gaming operator of Odawa Online GSP, LLC 1760 Lears Road, Petoskey, MI 49770, authorized and regulated by the Michigan Gaming Control Board. iGaming license number: IGSL007434-20-001.</p>\n<p>It is a Federal offense for persons physically located outside of Michigan to engage in Internet wagering through this website.</p>\n<p><a href=\"{cfg.footer_resolver_tag}/mc_eula\">Terms of Service</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_privacy\">Privacy Policy</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">Responsible Gaming</a></p></div>"
+    }
+  },
+  "usnj": {
+    "logos": [
+      {
+        "icon": "rg_njdge",
+        "uri": "https://www.nj.gov/lps/ge/internetgaming.html"
+      },
+      {
+        "icon": "rg_21_flat",
+        "uri": "{cfg.footer_resolver_tag}/mc_responsible"
+      },
+      {
+        "icon": "rg_800_gambler",
+        "uri": "https://www.800gambler.org/"
+      },
+      {
+        "icon": "rg_resortsac",
+        "uri": "https://resortsac.com/"
+      },
+      {
+        "icon": "rg_usrg",
+        "uri": "{cfg.footer_resolver_tag}/mc_responsible"
+      }
+    ],
+    "html": {
+      "_KEY_": "{app.language}",
+      "*": "<div class=\"copyright\"><p>“Bet with your head, not over it.”&nbsp;&nbsp;If you or someone you know has a gambling problem and wants help, call 1-800-Gambler.&nbsp;Copyright&nbsp;© 2001-{cfg.currentYear} Rational Intellectual Holdings Limited.&nbsp;&nbsp;All rights reserved. TSG Interactive US Services Limited is the internet gaming operator of Resorts Digital Gaming LLC (d/b/a \"Resorts\"), authorized and regulated by the New Jersey Division of Gaming Enforcement. NJ Permit No. NJIGP 19-008. It is a Federal offense for persons physically located outside of New Jersey to engage in Internet wagering through this website.<br><a href=\"{cfg.footer_resolver_tag}/mc_eula\">Terms of Service</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_privacy\">Privacy Policy</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">Responsible Gaming</a></p></div>"
+    }
+  },
+  "nl": {
+    "logos": [
+      {
+        "icon": "rg_18_flat",
+        "uri": "{cfg.footer_resolver_tag}/mc_responsible"
+      }
+    ],
+    "html": {
+      "_KEY_": "{app.language}",
+      "*": "<div class=\"copyright\"><p><a href=\"https://kansspelautoriteit.nl\">kansspelautoriteit.nl</a></p></div>"
+    }
+  },
+  "net": {
+    "logos": [
+      {
+        "icon": "rg_18_flat",
+        "uri": "{cfg.footer_resolver_tag}/mc_responsible"
+      },
+      {
+        "icon": "rg_rgcheck_v2",
+        "uri": "https://www.responsiblegambling.org/for-industry/rg-check-accreditation/"
+      }
+    ],
+    "html": {
+      "_KEY_": "{app.language}",
+      "*": "<div class=\"copyright\"><p>Our games are intended for individuals aged 18 and above for amusement purposes only. These games do not offer real money gambling or an opportunity to win real money. Practice or success at social games does not imply future success at real money gambling.</p><p>Copyright © 2001-{cfg.currentYear}, Rational Intellectual Holdings Limited. All Rights Reserved.</p><p>Rational Poker School Limited, Douglas Bay Complex, King Edward Road, Onchan, Isle of Man, IM3 1DZ.</p><p><a href=\"{cfg.footer_resolver_tag}/mc_eula\">General Terms</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_privacy\">Privacy Policy</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">Cookie Policy</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">Responsible Gaming</a></p></div>",
+      "cs": "<div class=\"copyright\"><p>Naše hry jsou určeny pro osoby starší 18 let a pouze pro účely zábavy. Tyto hry nenabízejí hazard o reálné peníze ani příležitosti vyhrát reálné peníze. Trénink nebo úspěch ve společenských hrách není indikátorem budoucího úspěchu v hazardních hrách o reálné peníze.</p><p>Copyright © 2001-{cfg.currentYear}, Rational Intellectual Holdings Limited. Všechna práva vyhrazena.</p><p>Rational Poker School Limited, Douglas Bay Complex, King Edward Road, Onchan, Isle of Man, IM3 1DZ.</p><p><a href=\"{cfg.footer_resolver_tag}/mc_eula\">Všeobecné podmínky </a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_privacy\">Ochrana soukromí</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">Zásady pro cookies </a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">Zodpovědné hraní</a></p></div>",
+      "de": "<div class=\"copyright\"><p>Unsere Spiele richten sich an Personen, die mindestens 18 Jahre alt sind, und sind ausschließlich zu Unterhaltungszwecken bestimmt. Diese Spiele verlangen weder einen Echtgeldeinsatz noch bieten sie die Möglichkeit, echtes Geld zu gewinnen. Übung oder Erfolg auf Social Media-Sites heißt nicht automatisch, dass man auch erfolgreich um Echtgeld spielen wird.</p><p>Copyright © 2001-{cfg.currentYear}, Rational Intellectual Holdings Limited. Alle Rechte vorbehalten.</p><p>Rational Poker School Limited, Douglas Bay Complex, King Edward Road, Onchan, Isle of Man, IM3 1DZ.</p><p><a href=\"{cfg.footer_resolver_tag}/mc_eula\">Allgemeine Geschäftsbedingungen</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_privacy\">Datenschutzerklärung</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">Cookie-Richtlinien</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">Verantwortungsbewusstes Spielen</a></p></div>",
+      "el": "<div class=\"copyright\"><p>Τα παιχνίδια μας προορίζονται για άτομα ηλικίας 18 ετών και άνω και μόνο για διασκέδαση. Αυτά τα παιχνίδια δεν προσφέρουν στοιχηματισμό με πραγματικά χρήματα ή την ευκαιρία να κερδίσεις πραγματικά χρήματα. Η εξάσκηση ή η επιτυχία στα social παιχνίδια δεν συνεπάγεται μελλοντική επιτυχία στον στοιχηματισμό με πραγματικά χρήματα</p><p>Copyright © 2001-{cfg.currentYear}, Rational Intellectual Holdings Limited. Με επιφύλαξη παντός νομίμου δικαιώματος. </p><p>Rational Poker School Limited, Douglas Bay Complex, King Edward Road, Onchan, Isle of Man, IM3 1DZ.</p><p><a href=\"{cfg.footer_resolver_tag}/mc_eula\">Γενικοί όροι</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_privacy\">Πολιτική απορρήτου </a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\"> Πολιτική cookie</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">Υπεύθυνο παιχνίδιg</a></p></div>",
+      "es": "<div class=\"copyright\"><p>Nuestros juegos están destinados a personas mayores de 18 años para fines de entretenimiento exclusivamente. Estos juegos no ofrecen apuestas de dinero real ni la oportunidad de ganar dinero real. El hecho de practicar o ganar en los juegos sociales no implica ganar en las apuestas de dinero real en el futuro.</p><p>Copyright © 2001-{cfg.currentYear}, Rational Intellectual Holdings Limited. Todos los derechos reservados.</p><p>Rational Poker School Limited, Douglas Bay Complex, King Edward Road, Onchan, Isla de Man, IM3 1DZ.</p><p><a href=\"{cfg.footer_resolver_tag}/mc_eula\">Términos generales</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_privacy\">Política de privacidad</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">| Política de cookies</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">Juego responsable</a></p></div>",
+      "et": "<div class=\"copyright\"><p>Meie mängud on mõeldud isikutele, kes on vanemad kui 18 ning vaid meelelahutuseks. Nendes laudades ei ole võimalik mängida raha peale ega võita rahalise väärtusega auhindu. Edu või harjutamine sotsiaalsetes mängudes ei tähenda, et sind saadab edu ka pärisrahaga mängides.</p><p>Autoriõigused © 2001-{cfg.currentYear}, Rational Intellectual Holdings Limited. Kõik õigused on kaitstud.</p><p>Rational Poker School Limited, Douglas Bay Complex, King Edward Road, Onchan, Mani saar, IM3 1DZ.</p><p><a href=\"{cfg.footer_resolver_tag}/mc_eula\">Üldised tingimused</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_privacy\">Privaatsuspoliitika</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">Küpsiste poliitika</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">Vastutustundlik mängimine</a></p></div>",
+      "fi": "<div class=\"copyright\"><p>Meidän pelimme on tarkoitettu vähintään 18-vuotiaille ja vain viihdekäyttöön. Nämä pelit eivät tarjoa oikean rahan uhkapelaamista tai mahdollisuutta voittaa oikeaa rahaa. Harjoittelu tai menestyminen sosiaalisissa peleissä ei merkitse menestymistä oikean rahan peleissä.</p><p>Copyright © 2001-{cfg.currentYear}, Rational Intellectual Holdings Limited. Kaikki oikeudet pidätetään.</p><p>Rational Poker School Limited, Douglas Bay Complex, King Edward Road, Onchan, Isle of Man, IM3 1DZ.</p><p><a href=\"{cfg.footer_resolver_tag}/mc_eula\">Yleiset ehdot</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_privacy\">Tietosuojakäytäntö</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">Evästekäytäntö</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">Vastuullinen pelaaminen</a></p></div>",
+      "fr": "<div class=\"copyright\"><p>Nos jeux sont conçus pour des personnes âgées d’au moins 18 ans, et ce, uniquement à des fins de divertissement. Ces jeux ne permettent pas de jouer en argent réel, ni ne donnent l’opportunité de gagner de l’argent réel. L'entraînement et les victoires lors de jeux sociaux ne garantissent aucun succès futur à des jeux en argent réel.</p><p>Copyright © 2001-{cfg.currentYear}, Rational Intellectual Holdings Limited. Tous droits réservés.</p><p>Rational Poker School Limited, Douglas Bay Complex, King Edward Road, Onchan, Isle of Man, IM3 1DZ.</p><p><a href=\"{cfg.footer_resolver_tag}/mc_eula\">Modalités générales</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_privacy\">Politique de confidentialité </a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">Politique sur les cookies</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">Jeu responsable</a></p></div>",
+      "hr": "<div class=\"copyright\"><p>Naše igre namijenjene su pojedincima koji imaju barem 18 godina samo u svrhu zabave. Ove igre ne nude igranje na sreću za stvarni novac ili mogućnost osvajanja stvarnog novca. Iskustvo ili uspjeh u društvenim igrama ne znače budući uspjeh u igranju na sreću za stvarni novac.</p><p>Copyright © 2001-{cfg.currentYear}, Rational Intellectual Holdings Limited. Sva prava pridržana.</p><p>Rational Poker School Limited, Douglas Bay Complex, King Edward Road, Onchan, Otok Man, IM3 1DZ.</p><p><a href=\"{cfg.footer_resolver_tag}/mc_eula\">Opći uvjeti</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_privacy\">Pravila o zaštiti privatnosti</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">Pravila o kolačićima</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">Odgovorno igranje</a></p></div>",
+      "hu": "<div class=\"copyright\"><p>Játékaink 18 éven felüli személyeknek szólnak, és kizárólag szórakoztatási célt szolgálnak. Ezek a játékok nem kínálnak valódi pénzes szerencsejátékot, illetve lehetőséget valódi pénz megnyerésére. A közösségi játékokban szerzett gyakorlat vagy ott aratott siker nem jelzi a valódi pénzes játékokban elért jövőbeni sikert.</p><p>Copyright © 2001-{cfg.currentYear}, Rational Intellectual Holdings Limited. Minden jog fenntartva.</p><p>Rational Poker School Limited, IM3 1DZ Man-sziget, Onchan, King Edward Road, Douglas Bay Complex.</p><p><a href=\"{cfg.footer_resolver_tag}/mc_eula\">Általános Feltételek</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_privacy\">Adatvédelmi Szabályzat</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">Sütiszabályzat </a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">Felelősségteljes szerencsejáték</a></p></div>",
+      "ja": "<div class=\"copyright\"><p>当サイトのゲームは 18 歳以上の個人が対象であり、娯楽のみを目的としています。これらのゲームはリアルマネーのギャンブルやリアルマネーを獲得する機会を提供しません。ソーシャル ゲームでの練習や成功は、リアルマネーのギャンブルでの将来的成功を約束するものではありません。</p><p>Copyright © 2001-{cfg.currentYear}, Rational Intellectual Holdings Limited. All rights reserved.</p><p>Rational Poker School Limited, Douglas Bay Complex, King Edward Road, Onchan, Isle of Man, IM3 1DZ.</p><p><a href=\"{cfg.footer_resolver_tag}/mc_eula\">一般利用規約 </a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_privacy\"> プライバシー ポリシー</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">クッキー ポリシー</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">責任と分別あるゲーミング</a></p></div>",
+      "lt": "<div class=\"copyright\"><p>Mūsų žaidimai skirti ne jaunesniems nei 18 metų asmenims ir turėtų būti žaidžiami tik dėl malonumo. Šie žaidimai nesuteikia galimybės žaisti iš tikrų pinigų arba juos laimėti. Socialiniuose žaidimuose įgyta patirtis arba lydėjusi sėkmė nereiškia, kad lygiai taip pat seksis žaisti ir tikrų pinigų žaidimus.</p><p>Autorių teisės © 2001-{cfg.currentYear},  Rational Intellectual Holdings Limited. Visos teisės saugomos.</p><p>Rational Poker School Limited, Douglas Bay Complex, King Edward Road, Onchan, Isle of Man, IM3 1DZ.</p><p><a href=\"{cfg.footer_resolver_tag}/mc_eula\">Bendrosios sąlygos</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_privacy\">Privatumo politika</a>&nbsp;|&nbsp;<a href=\\\"{cfg.footer_resolver_tag}/mc_cookie_policy\">Slapukų politika</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">Atsakingas žaidimas</a></p></div>",
+      "nl": "<div class=\"copyright\"><p>Onze spellen zijn bedoeld voor personen van 18 jaar en ouder en alleen voor amusement. Deze spellen kunnen niet om echt geld gespeeld worden en ze bieden geen kans om echt geld te winnen. Het oefenen van of hebben van succes in sociale spellen zegt niets over toekomstig succes in kansspellen om echt geld.</p><p>Copyright © 2001-{cfg.currentYear}, Rational Intellectual Holdings Limited. Alle rechten voorbehouden.</p><p>Rational Poker School Limited, Douglas Bay Complex, King Edward Road, Onchan, eiland Man, IM3 1DZ.</p><p><a href=\"{cfg.footer_resolver_tag}/mc_eula\">Algemene voorwaarden</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_privacy\">Privacybeleid</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">Cookiebeleid</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">Verantwoord spelen</a></p></div>",
+      "no": "<div class=\"copyright\"><p>Våre spill er ment for personer i alderen 18 år og oppover, og de er kun ment å spilles for underholdning. Spillene tilbyr ikke spill med ekte penger eller muligheten til å vinne ekte penger. Øving eller suksess i sosiale spill betyr ikke nødvendigvis fremtidig suksess ved spill med ekte penger.</p><p>Copyright © 2001-{cfg.currentYear}, Rational Intellectual Holdings Limited. Alle rettigheter forbeholdt.</p><p>Rational Poker School Limited, Douglas Bay Complex, King Edward Road, Onchan, Isle of Man, IM3 1DZ.</p><p><a href=\"{cfg.footer_resolver_tag}/mc_eula\">Generelle vilkår</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_privacy\">Retningslinjer for personvern </a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">Retningslinjer for informasjonskapsler</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">Ansvarlig spilling</a></p></div>",
+      "pl": "<div class=\"copyright\"><p>Nasze gry są przeznaczone dla osób, które ukończyły 18 lat, i służą jedynie do celów rozrywkowych. Nie można w nich postawić ani wygrać prawdziwych pieniędzy. Doświadczenie lub dobre wyniki w grach rozrywkowych nie są gwarancją sukcesów w grach hazardowych na pieniądze.</p><p>Copyright © 2001-{cfg.currentYear}, Rational Intellectual Holdings Limited. Wszelkie prawa zastrzeżone.</p><p>Rational Poker School Limited, Douglas Bay Complex, King Edward Road, Onchan, Isle of Man, IM3 1DZ.</p><p><a href=\"{cfg.footer_resolver_tag}/mc_eula\">Ogólne warunki</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_privacy\">Prywatność – zasady</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">Informacje o plikach cookie</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">Odpowiedzialna gra</a></p></div>",
+      "pt": "<div class=\"copyright\"><p>Os nossos jogos destinam-se a indivíduos maiores de 18 anos e exclusivamente para fins de diversão. Estes jogos não oferecem variantes a dinheiro ou oportunidades de ganhar dinheiro. A prática ou o sucesso nos jogos sociais não implicam que o jogador venha a ter sucesso nos jogos a dinheiro.</p><p>Copyright © 2001-{cfg.currentYear}, Rational Intellectual Holdings Limited. Todos os direitos reservados.</p><p>Rational Poker School Limited, Douglas Bay Complex, King Edward Road, Onchan, Isle of Man, IM3 1DZ.</p><p><a href=\"{cfg.footer_resolver_tag}/mc_eula\">Termos Gerais</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_privacy\"> Política de Privacidade</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">Política de Cookies</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">Jogo Responsável</a></p></div>",
+      "ro": "<div class=\"copyright\"><p>Jocurile noastre se adresează persoanelor care au minimum 18 ani, doar în scopuri recreaţionale. Aceste jocuri nu oferă jocuri de noroc pe bani reali sau o oportunitate de a câştiga bani reali. Practicarea sau succesul avut în jocuri sociale nu implică un succes viitor în practicarea jocurilor pe bani reali.</p><p>Copyright © 2001-{cfg.currentYear}, Rational Intellectual Holdings Limited. Toate drepturile rezervate.</p><p>Rational Poker School Limited, Douglas Bay Complex, King Edward Road, Onchan, Isle of Man, IM3 1DZ.</p><p><a href=\"{cfg.footer_resolver_tag}/mc_eula\">Termeni generali</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_privacy\">Politica de confidenţialitate </a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">Politica privind cookie-urile</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">Joc responsabil</a></p></div>",
+      "ru": "<div class=\"copyright\"><p>Наши игры предназначены для лиц, достигших 18 лет, исключительно с целью развлечения. В играх не используются деньги и не предлагается возможность выиграть деньги. Тренировки и успешная игра в социальных играх не подразумевают последующий успех при \"игре на деньги\".</p><p>Copyright © 2001-{cfg.currentYear}, Rational Intellectual Holdings Limited. Все права защищены.</p><p>Rational Poker School Limited, Douglas Bay Complex, King Edward Road, Onchan, Isle of Man, IM3 1DZ.</p><p><a href=\"{cfg.footer_resolver_tag}/mc_eula\">Общие условия</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_privacy\">Политика конфиденциальности </a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\"> Правила использования файлов cookie</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">Ответственная игра</a></p></div>",
+      "sl": "<div class=\"copyright\"><p>Naše igre so namenjene polnoletnim osebam in samo za zabavo. Te igre ne omogočajo igranje za denar ali osvojitve denarne nagrade. Vadba ali uspeh v družabnih igrah ne pomeni tudi uspeha pri igranju za denar.</p><p>Copyright © 2001-{cfg.currentYear}, Rational Intellectual Holdings Limited. Vse pravice pridržane.</p><p>Rational Poker School Limited, Douglas Bay Complex, King Edward Road, Onchan, Isle of Man, IM3 1DZ.</p><p><a href=\"{cfg.footer_resolver_tag}/mc_eula\">Splošni pogoji</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_privacy\">Pravila o varovanju zasebnosti</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">Pravila o rabi piškotkov</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">Odgovorno igranje</a></p></div>",
+      "uk": "<div class=\"copyright\"><p>Наші ігри призначено для осіб, які досягли 18 років, і суто заради розваги. У цих іграх не пропонується гра на гроші чи можливість виграти гроші. Практика або успіх у соціальних іграх не означає майбутнього успіху в \"іграх на гроші\"</p><p>Copyright © 2001-{cfg.currentYear}, Rational Intellectual Holdings Limited. Усі права захищено.</p><p>Rational Poker School Limited, Douglas Bay Complex, King Edward Road, Onchan, Isle of Man, IM3 1DZ.</p><p><a href=\"{cfg.footer_resolver_tag}/mc_eula\">Загальні умови</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_privacy\">Політика конфіденційності</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">Політика використання Cookie</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">Відповідальна гра</a></p></div>"
+    }
+  },
+  "caon": {
+    "logos": [
+      {
+        "icon": {
+          "_KEY_": "{app.language}",
+          "*": "rg_igaming_en",
+          "fr": "rg_igaming_fr"
+        },
+        "uri": {
+          "_KEY_": "{app.language}",
+          "*": "https://www.igamingontario.ca/en/",
+          "fr": "https://www.igamingontario.ca/fr/"
+        }
+      },
+      {
+        "icon": "rg_19_caon",
+        "uri": "{cfg.footer_resolver_tag}/mc_responsible"
+      },
+      {
+        "icon": "rg_rgcheck_v2",
+        "uri": {
+          "_KEY_": "{app.language}",
+          "*": "https://www.responsiblegambling.org/for-industry/rg-check-accreditation/",
+          "fr": "https://www.responsiblegambling.org/fr/pour-l-industrie/obtenir-laccreditation/"
+        }
+      },
+      {
+        "icon": "rg_gtrpy",
+        "uri": {
+          "_KEY_": "{app.language}",
+          "en": "https://www.gamblingtherapy.org/?ReferrerID=342",
+          "is": "https://www.gamblingtherapy.org/?ReferrerID=342",
+          "sl": "https://www.gamblingtherapy.org/?ReferrerID=342",
+          "pt": {
+            "_KEY_": "{app.languageFull}",
+            "pt": "https://www.gamblingtherapy.org/pt-pt/?ReferrerID=342",
+            "*": "https://www.gamblingtherapy.org/{app.languageFull}/?ReferrerID=342"
+          },
+          "*": "https://www.gamblingtherapy.org/{app.language}/?ReferrerID=342"
+        }
+      },
+      {
+        "icon": "rg_glc",
+        "uri": "https://access.gaminglabs.com/Certificate/Index?i=439"
+      },
+      {
+        "icon": "rg_affiliates",
+        "uri": {
+          "_KEY_": "{app.language}",
+          "*": "https://www.starsaffiliateclub.com/",
+          "fr": "https://www.starsaffiliateclub.com/fr/"
+        }
+      },
+      {
+        "icon": "rg_ibia",
+        "uri": "https://ibia.bet/"
+      }
+    ],
+    "html": {
+      "_KEY_": "{app.language}",
+      "*": "<div><p>Copyright © 2001-{cfg.currentYear}, Rational Intellectual Holdings Limited. All rights reserved.&nbsp;</p>\n<p>Operated by TSG Interactive Canada Inc, an entity registered in Ontario, Canada under No. 1000044052 with registered office within the province. TSG Interactive Canada Inc is an agent of iGaming Ontario as of June 7th, 2022, licensed and regulated by the Alcohol and Gaming Commission of Ontario under license No. OPIG1232716. </p>\n<p>Ontario only. Customers must be physically located in Ontario, Canada to engage in Internet wagering through this website. </p>\n<p>Gamble safely. Play well. </p>\n<p><a href=\"{cfg.footer_resolver_tag}/mc_eula\">General Terms</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_privacy\">Privacy Policy</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">Cookie Policy</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">Responsible Gaming</a></p></div>",
+      "fr": "<div><p>Copyright © 2001-{cfg.currentYear},&nbsp;Rational Intellectual Holdings Limited. Tous droits réservés. </p>\n<p>Géré par TSG Interactive Canada Inc, une entité enregistrée en Ontario, au Canada, sous le numéro 1000044052 et ayant un siège social au sein de la province. TSG Interactive Canada Inc est un mandataire de iGaming Ontario à partir du 7 juin 2022, autorisé et réglementé par la Commission des alcools et des jeux de l'Ontario sous le numéro de licence OPIG1232716. </p>\n<p>Ontario uniquement. Les clients doivent être physiquement situés dans la province de l’Ontario, au Canada, pour s'engager dans des paris sur Internet par le biais de ce site web. </p>\n<p>Jouez la sécurité. Jouez bien. </p>\n<p><a href=\"{cfg.footer_resolver_tag}/mc_eula\">Modalités générales</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_privacy\">Politique de confidentialité</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_cookie_policy\">Politique sur les cookies</a>&nbsp;|&nbsp;<a href=\"{cfg.footer_resolver_tag}/mc_responsible\">Jeu responsable</a></p></div>"
+    }
+  }
+}

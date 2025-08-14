@@ -1,0 +1,5926 @@
+{
+  "@starsRed-color": "#D70022",
+  "@starsRedLight-color": "#FCF5F6",
+  "@starsRedDark-color": "#2A0207",
+  "@starsBlack-color": "#000000",
+  "@starsDark-color": "#212121",
+  "@starsGrey-color": "#666666",
+  "@starsGreyLight-color": "#999999",
+  "@starsBorders-color": {
+    "_KEY_": "{player.theme}",
+    "darkTheme": "#727272",
+    "*": "#DDDDDD"
+  },
+  "@starsNeutral-color": "#E0E0E0",
+  "@starsBackground-color": "#F2F2F2",
+  "@starsGreen-color": "#02BD9C",
+  "@starsButtonTap-color": "#089B80",
+  "@starsButtonGreen-color": "@starsGreen-color",
+  "@starsButtonHover-color": "#05D6AE",
+  "@starsTextTap-color": "#15B799",
+  "@starsButtonText-color": "#36E7C7",
+  "@starsTextHover-color": "#91F2E0",
+  "@starsWhite-color": "#FFFFFF",
+  "@starsSilver-color": "#BEBEBE",
+  "@default-color": {
+    "_KEY_": "{player.theme}",
+    "darkTheme": "@default-color-white",
+    "*": "#555555"
+  },
+  "@default-icon-color": {
+    "_KEY_": "{player.theme}",
+    "darkTheme": "@default-color-white",
+    "*": "@starsGrey-color"
+  },
+  "@description-font-color": {
+    "_KEY_": "{player.theme}",
+    "darkTheme": "#727272",
+    "*": "@starsGrey-color"
+  },
+  "@default-color-blue-hilight": "#007aff",
+  "@default-call2action-color": "@starsButtonGreen-color",
+  "@default-call2action-pressed-color": "@starsButtonTap-color",
+  "@default-color-pressed": "@default-call2action-pressed-color",
+  "@default-color-transparent": "#00000000",
+  "@default-color-white": "@starsWhite-color",
+  "@default-color-white-92-alpha": "#E6FFFFFF",
+  "@default-color-white-60-alpha": "#99FFFFFF",
+  "@default-color-white-50-alpha": "#60FFFFFF",
+  "@default-color-navbar-white": "@starsBlack-color",
+  "@default-color-white-30-alpha": "#4DFFFFFF",
+  "@default-color-white-20-alpha": "#33FFFFFF",
+  "@default-color-white-10-alpha": "#1AFFFFFF",
+  "@default-color-black-30-alpha": "#4D000000",
+  "@default-color-black-40-alpha": "#66000000",
+  "@default-color-black-60-alpha": "#99000000",
+  "@default-color-black-80-alpha": "#CC000000",
+  "@default-color-black": "@starsBlack-color",
+  "@default-color-black-50-alpha": "#60000000",
+  "@default-color-black-75-alpha": "#BF000000",
+  "@default-color-dark-gray": "@starsDark-color",
+  "@default-color-green": "@starsGreen-color",
+  "@default-color-red": "@starsRed-color",
+  "@default-color-blue-green": "#00819F",
+  "@default-color-toggle-switch": "@starsGreen-color",
+  "@default-font-size": "14",
+  "@default-font-size-xxl": "28",
+  "@default-font-size-xtra-large": "18",
+  "@default-font-size-xtra": "17",
+  "@default-font-size-large": "16",
+  "@default-font-size-large-small": "15",
+  "@default-font-size-extra-large": "23",
+  "@default-font-size-medium-large": "13",
+  "@default-font-size-medium-larger": "14",
+  "@default-font-size-medium": "12",
+  "@default-font-size-medium-small": "11",
+  "@default-font-size-small": "10",
+  "@default-font-size-small-small": "9",
+  "@default-font-size-tiny": "8",
+  "@default-font-size-extra-tiny": "6",
+  "@default-font-size-system": "13",
+  "@default-font-size-button": "17",
+  "@default-font-size-small-small-phone": "9",
+  "@default-font-size-small-small-tablet": "14",
+  "@default-font": "app_default",
+  "@default-font-medium": "app_default_medium",
+  "@default-font-bold": "app_default_bold",
+  "@font-size-medium-large-phone": "@default-font-size-medium-large",
+  "@font-size-medium-large-tablet": "18",
+  "@font-size-medium-phone": "@default-font-size-medium",
+  "@font-size-medium-tablet": "16",
+  "@font-size-large-phone": "@default-font-size-large",
+  "@font-size-large-tablet": "22",
+  "@casino-default-font": "casino",
+  "@casino-default-font-medium": "casino_medium",
+  "@casino-default-font-bold": "casino_bold",
+  "@poker-default-font": "poker",
+  "@poker-default-font-medium": "poker_medium",
+  "@poker-default-font-bold": "poker_bold",
+  "@poker-default-font-bold-condensed": "poker_bold_condensed",
+  "@default-title-bar-font": "@default-font",
+  "@regulatory_font_size_small": "9",
+  "@regulatory_font_size_medium": "9.5",
+  "@regulatory_font_size_large": "9.5",
+  "@default-divider-indent": "0 0 0 0",
+  "@default-cell-padding": "4 16 4 16",
+  "@burger-cell-padding": "10 16 10 16",
+  "@burger-header-cell-padding": "0 16 0 0",
+  "@account-detail-cell-padding": "8 16 8 16",
+  "@default-hairline-width": "1px",
+  "@default-version-font": {
+    "base": "@burger-top-cell-default-font-style",
+    "font": "@default-font",
+    "fontSize": "@default-font-size-tiny",
+    "color": "@default-color-white-50-alpha"
+  },
+  "@casino-lobby-bgnd-color": {
+    "_KEY_": "{player.theme}",
+    "darkTheme": "#161616",
+    "*": "#eaeaea"
+  },
+  "@text_input_default_color": {
+    "_KEY_": "{player.theme}",
+    "darkTheme": "@default-color-white",
+    "*": "@starsGrey-color"
+  },
+  "@text_input_input_color": {
+    "_KEY_": "{player.theme}",
+    "darkTheme": "@default-color-white",
+    "*": "@default-color-black"
+  },
+  "@icon_layout_container_color": {
+    "_KEY_": "{player.theme}",
+    "darkTheme": "@default-color-black",
+    "*": "@default-color-white"
+  },
+  "@icon_tint_color": {
+    "_KEY_": "{player.theme}",
+    "darkTheme": "@default-color-white",
+    "*": "@account-detail-color-lightTheme"
+  },
+  "@casino-card-icon-color": "#FF5d5d5d",
+  "@casino-card-radius": "8dp",
+  "@menu-btn-font-size": "@default-font-size-small",
+  "@account-icon-color": "@starsGreen-color",
+  "@settings-icon-color": "@default-icon-color",
+  "@logout-icon-color": "@starsRed-color",
+  "@account-title-color": "#000000",
+  "@account-detail-color-lightTheme": "#2e2e2e",
+  "@account-detail-bgnd-color": "@default-color-white",
+  "@navigation-bar-bgnd-color": "@starsDark-color",
+  "@pin-login-button-width-phone": "match_parent",
+  "@pin-login-button-width-tablet": "300dp",
+  "@freespin_wiget_text_size_phone": "12",
+  "@freespin_wiget_text_size_tablet": "14",
+  "@navbar_btn_margin_phone": "0 8 0 0",
+  "@navbar_btn_margin_tablet": "0 10 0 10",
+  "@fullscreen-login-central-guide-width_tablet": "350dp",
+  "@fullscreen-login-central-guide-width_phone": "match_parent",
+  "@default-visible-line-divider-color": "#757575",
+  "@navbar-element-color": {
+    "_KEY_": "{app.shortlicense}",
+    "uspa": "@default-color-white",
+    "usnj": "@default-color-white",
+    "usmi": "@default-color-white",
+    "*": "@icon_tint_color"
+  },
+  "@navbar_logo_phone": {
+    "_KEY_": "{app.shortlicense}",
+    "uspa": "&logo_combined_mountairy_white",
+    "usmi": "&{dyn.vip:app}logo_combined_odawa",
+    "usnj": "&{dyn.vip:app}navbar_logo_psc_compacted_white",
+    "*": "&{dyn.vip:app}navbar_logo_psc_compacted"
+  },
+  "@navbar_logo_tablet": {
+    "_KEY_": "{app.shortlicense}",
+    "uspa": "&logo_combined_mountairy_white",
+    "usmi": "&{dyn.vip:app}logo_combined_odawa",
+    "usnj": "&{dyn.vip:app}navbar_logo_psc_compacted_white",
+    "*": "&{dyn.vip:app}navbar_logo_psc_compacted"
+  },
+  "@casino_races_logo_width_phone": "170dp",
+  "@casino_races_logo_width_tablet": "wrap_content",
+  "@navbar-text-maxLines-phone": "3",
+  "@navbar-text-maxLines-tablet": "2",
+  "@navbar-text-w-phone": "50",
+  "@navbar-text-w-tablet": "60",
+  "@navbar-text-h-phone": "44",
+  "@navbar-text-h-tablet": "48",
+  "@navbar-text-max-w-phone": "38dp",
+  "@navbar-text-max-w-tablet": "48dp",
+  "@navbar-text-max-h-phone": "42dp",
+  "@navbar-text-max-h-tablet": "48dp",
+  "@navbar_buttons_h": "match_parent",
+  "@navbar_buttons_h_phone": "32",
+  "@navbar_buttons_h_tablet": "40",
+  "@navbar_smaller_buttons_h_phone": "42",
+  "@navbar_smaller_buttons_h_tablet": "46",
+  "@navbar_smaller_buttons_w_phone": "42",
+  "@navbar_smaller_buttons_w_tablet": "46",
+  "@navbar-badge-style": {
+    "uri-normal": "&badge_circle",
+    "size": {
+      "w": "15",
+      "h": "15"
+    },
+    "margin": "5"
+  },
+  "@casino-lobby-style": {
+    "backgroundFrame": {
+      "bgnd": "@casino-lobby-bgnd-color"
+    },
+    "bodyLayout": {
+      "gap": "0 0 0 0"
+    },
+    "sessionTimer": "@session-timer-style"
+  },
+  "@poker-lobby-style": {
+    "backgroundFrame": {
+      "bgnd": "@lobby-default-background-color"
+    },
+    "bodyLayout": {
+      "gap": "0 0 0 0"
+    },
+    "sessionTimer": "@session-timer-style"
+  },
+  "@icons-container": {
+    "bgnd": "@default-color-blue-green",
+    "padding": "0 2"
+  },
+  "@session-timer-style": {
+    "bgnd": "&session_timer_background",
+    "fontSize": "@default-font-size-large",
+    "color": "@default-color-white"
+  },
+  "@game-variant-main-padding-horizontal_phone": "16",
+  "@game-variant-main-padding-horizontal_tablet": "24",
+  "@game-variant-main-padding-vertical_phone": "11",
+  "@game-variant-main-padding-vertical_tablet": "19",
+  "@game-variant-item-bet-style": {
+    "fontSize": "14"
+  },
+  "@game-variant-item-bet-label-style": {
+    "base": "@game-variant-item-bet-style",
+    "color": "@starsGreyLight-color"
+  },
+  "@game-variant-item-bet-value-style": {
+    "base": "@game-variant-item-bet-style",
+    "color": "@default-color-black",
+    "textStyle": "bold"
+  },
+  "@game-variant-item-button-margin-left_phone": "0",
+  "@game-variant-item-button-margin-left_tablet": "62",
+  "@game-variant-item-style": {
+    "game_variant_main": {
+      "padding": "0 @game-variant-main-padding-horizontal_{app.device}",
+      "vertical-gravity": "center",
+      "size": {
+        "w": "match_parent",
+        "h": "50"
+      }
+    },
+    "game_variant_min_bet_label": {
+      "base": "@game-variant-item-bet-label-style"
+    },
+    "game_variant_min_bet_value": {
+      "base": "@game-variant-item-bet-value-style"
+    },
+    "game_variant_max_bet_label": {
+      "base": "@game-variant-item-bet-label-style"
+    },
+    "game_variant_max_bet_value": {
+      "base": "@game-variant-item-bet-value-style"
+    },
+    "game_variant_play_button": {
+      "color": "@default-color-white",
+      "fontSize": "10.5",
+      "bgnd": "&btn_menu_green_rounded",
+      "textAllCaps": "true",
+      "min-w": "70",
+      "min-h": "27",
+      "margin": "0 0 0 @game-variant-item-button-margin-left_{app.device}",
+      "size": {
+        "w": "wrap_content",
+        "h": "wrap_content"
+      }
+    }
+  },
+  "@overlay-searchgames-search-icon-style": {
+    "padding": "10"
+  },
+  "@overlay-searchgames-columnCount_tablet": "2",
+  "@overlay-searchgames-columnCount_phone": "1",
+  "@overlay-searchgames-search-games-games-count-red": "@starsRed-color",
+  "@overlay-searchgames-search-games-games-count-green": "@starsGreen-color",
+  "@overlay-searchgames-style": {
+    "topPadding": "16",
+    "groupBottomPadding": "16",
+    "search_games_main": {
+      "bgnd": "#E6000000"
+    },
+    "search_games_constraint_layout": {
+      "maxWidth": "800"
+    },
+    "search_games_header": {
+      "margin": "10 15"
+    },
+    "search_games_search_edit_text": {
+      "color": "@default-color-white",
+      "color-hint": "@default-color-white-50-alpha",
+      "fontSize": "@default-font-size-large"
+    },
+    "search_games_games_title": {
+      "color": "@default-color-white-50-alpha",
+      "fontSize": "14",
+      "text": "TXTMOB_GamesX",
+      "vertical-gravity": "center",
+      "margin": "0 4 0 0"
+    },
+    "search_games_games_count": {
+      "vertical-gravity": "center",
+      "fontSize": "15",
+      "color": "@overlay-searchgames-search-games-games-count-green"
+    },
+    "search_games_magnifying_glass_icon": "@overlay-searchgames-search-icon-style",
+    "search_games_search_clear": "@overlay-searchgames-search-icon-style",
+    "columnCount": "@overlay-searchgames-columnCount_{app.device}"
+  },
+  "@search-result-item-bet-style": {
+    "fontSize": "@default-font-size"
+  },
+  "@search-result-item-bet-label-style": {
+    "color": "@starsGreyLight-color",
+    "fontSize": "@default-font-size"
+  },
+  "@search-result-item-bet-value-style": {
+    "color": "@default-color-white",
+    "fontSize": "@default-font-size-medium-large"
+  },
+  "@search-result-tag": {
+    "fontSize": "@default-font-size-medium",
+    "padding": "0 2",
+    "textAllCaps": "true",
+    "textStyle": "bold"
+  },
+  "@jackpot-style": {
+    "bgnd": "&game_icon_jackpot_base",
+    "color": "@default-color-white",
+    "font": "@casino-default-font",
+    "fontSize": "@default-font-size-large-small",
+    "padding": "0 2"
+  },
+  "@search-result-item-style": {
+    "search_result_main": {
+      "margin": "5 15",
+      "padding": "6",
+      "bgnd": "#303435",
+      "radius": "@casino-card-radius",
+      "elevation": "3"
+    },
+    "search_result_image": {
+      "radius": "@casino-card-radius",
+      "size": {
+        "w": "86",
+        "h": "86"
+      }
+    },
+    "search_result_jackpot": {
+      "base": "@jackpot-style"
+    },
+    "search_result_name": {
+      "color": "@default-color-white",
+      "fontSize": "@default-font-size-xtra-large",
+      "margin": "20 0 0 10"
+    },
+    "search_result_tag_1": {
+      "base": "@search-result-tag",
+      "margin": "0 0 0 8"
+    },
+    "search_result_tag_2": {
+      "base": "@search-result-tag"
+    },
+    "search_result_min_bet_label": {
+      "base": "@search-result-item-bet-label-style",
+      "margin": "0 0 0 10"
+    },
+    "search_result_min_bet_value": {
+      "base": "@search-result-item-bet-value-style"
+    },
+    "search_result_max_bet_label": {
+      "base": "@search-result-item-bet-label-style",
+      "margin": "0 0 0 84"
+    },
+    "search_result_max_bet_value": {
+      "base": "@search-result-item-bet-value-style"
+    },
+    "search_result_lines_label": {
+      "base": "@search-result-item-bet-label-style",
+      "margin": "0 0 0 172"
+    },
+    "search_result_lines_value": {
+      "base": "@search-result-item-bet-value-style"
+    },
+    "search_result_description": {
+      "color": "#9b9b9b",
+      "fontSize": "@default-font-size-small",
+      "margin": "0 0 0 10",
+      "maxLines": "3"
+    },
+    "freeSpinsIcon": {
+      "uri-normal": "&ic_freespins_available",
+      "size": {
+        "w": "24dp",
+        "h": "24dp"
+      }
+    },
+    "marketingIcon": {
+      "uri-normal": "&ic_marketing_exclusive",
+      "size": {
+        "w": "26dp",
+        "h": "26dp"
+      }
+    }
+  },
+  "@search-result-item-freespins-style": {
+    "search_result_main": {
+      "bgnd": "#DDDFDFDF"
+    },
+    "search_result_name": {
+      "color": "@default-color-black"
+    },
+    "search_result_min_bet_value": {
+      "color": "@default-color-black"
+    },
+    "search_result_max_bet_value": {
+      "color": "@default-color-black"
+    },
+    "search_result_lines_value": {
+      "color": "@default-color-black"
+    }
+  },
+  "@search-result-item-header-text-style": {
+    "color": "@default-color-white",
+    "fontSize": "@default-font-size",
+    "textAllCaps": "true"
+  },
+  "@search-result-item-header-style": {
+    "search_result_header_main": {
+      "padding": "3 15"
+    },
+    "search_result_header_title": "@search-result-item-header-text-style",
+    "search_result_header_count": "@search-result-item-header-text-style",
+    "search_result_header_divider": {
+      "bgnd": "@default-color-white",
+      "size": {
+        "h": "1px"
+      }
+    }
+  },
+  "@default-color-noti-bgnd-red": "@starsRed-color",
+  "@default-color-noti-bgnd-green": "@starsGreen-color",
+  "@default-color-noti-bgnd-gold": "#DBC57F",
+  "@default-color-gold": "#FEDD00",
+  "@defaut-font-notification": {
+    "color": "@default-color-white",
+    "fontSize": "@default-font-size-medium"
+  },
+  "@defaut-font-notification-red": {
+    "base": "@defaut-font-notification",
+    "color": "@default-color-white"
+  },
+  "@defaut-font-notification-gold": {
+    "base": "@defaut-font-notification",
+    "color": "@default-color-gold"
+  },
+  "@default-web-game-name-font-style": {
+    "color": "@burger-default-line-divider-color",
+    "fontSize": "18"
+  },
+  "@label": {
+    "color": "@default-color",
+    "font": "@default-font",
+    "fontSize": "@default-font-size"
+  },
+  "@label-medium": {
+    "base": "@label",
+    "fontSize": "@default-font-size-medium"
+  },
+  "@label-small": {
+    "base": "@label",
+    "fontSize": "@default-font-size-small"
+  },
+  "@label-table-small": {
+    "base": "@label-small",
+    "fontSize": "@default-font-size-tiny"
+  },
+  "@button-enabled": {
+    "base": "@label"
+  },
+  "@button-disabled": {
+    "base": "@label",
+    "color": "@starsDark-color"
+  },
+  "@button": {
+    "enabled": "@button-enabled",
+    "disabled": "@button-disabled"
+  },
+  "@default-tabbar-font-style": {
+    "fontSize": "@default-font-size-medium-small",
+    "color": "@starsDark-color"
+  },
+  "@default-tabbar-selected-font-style": {
+    "base": "@default-tabbar-font-style",
+    "color": "@default-call2action-color"
+  },
+  "@freespin_dlg_width_tablet": "350",
+  "@freespin_dlg_width_phone": "wrap_content",
+  "@freespin_dlg_width": "@freespin_dlg_width_{app.device}",
+  "@burger-default-bgnd-color": "@lobby-default-background-color",
+  "@default-bgnd-image-color": "@burger-default-bgnd-color",
+  "@lobby-default-bgnd-image-color": "@default-bgnd-image-color",
+  "@burger-default-bgnd-image-color": "@burger-default-bgnd-color",
+  "@burger-default-color": "@lobby-default-font-color",
+  "@burger-default-font-size": "@default-font-size",
+  "@burger-default-font-size-medium": "@default-font-size-medium",
+  "@burger-default-font-size-small": "@default-font-size-small",
+  "@burger-default-font-size-tiny": "@default-font-size-tiny",
+  "@burger-default-line-divider-color": "#000000",
+  "@burger-default-indent-line-divider-color": "#40000000",
+  "@burger-default-divider-background-color": "@burger-default-bgnd-color",
+  "@account-primary-indent-line-divider-color": {
+    "_KEY_": "{player.theme}",
+    "darkTheme": "#00000000",
+    "*": "#DDDDDD"
+  },
+  "@account-default-indent-line-divider-color": {
+    "_KEY_": "{player.theme}",
+    "darkTheme": "#626262",
+    "*": "#DDDDDD"
+  },
+  "@table-cell-default-font-size": "16",
+  "@table-cell-header-font-size": "18",
+  "@table-cell-default-cell-height": "40",
+  "@burger-default-header-height": "12",
+  "@burger-top-cell-icon-style": {
+    "size": {
+      "w": "68",
+      "h": "68"
+    },
+    "bgnd": "&bg_avatar_base"
+  },
+  "@burger-top-cell-default-font-style": {
+    "base": "@lobby-category-name-style",
+    "fontSize": "@default-font-size-small",
+    "color": "@default-color-white"
+  },
+  "@burger-top-cell-bonus-font-style": {
+    "base": "@burger-top-cell-default-font-style",
+    "fontSize": "@default-font-size-medium-small"
+  },
+  "@burger-topCell-coin-font": {
+    "base": "@burger-top-cell-default-font-style",
+    "fontSize": "@default-font-size-small",
+    "color": "@default-color-white"
+  },
+  "@burger-top-cell-vip-button-style": {
+    "base": "@navbar-signUp-btn-style",
+    "color-pressed": "@burger-default-color",
+    "bgnd": "&btn_vip_store",
+    "bgnd-pressed": "&btn_vip_store_pressed",
+    "fontSize": "@default-font-size-medium",
+    "resizePadding": "6",
+    "padding": "0"
+  },
+  "@burger-top-cell-title-style": {
+    "base": "@lobby-default-lbl-style",
+    "fontSize": "@default-font-size-medium",
+    "color": "@default-color-white"
+  },
+  "@burger-top-cell-vertical-none-style": {
+    "base": "@burger-top-cell-vertical-bronze-style",
+    "bgnd": "&bg_burger_top_bg.jpg",
+    "buttonSignUp": "@burger-top-signup-button-style",
+    "buttonLogin": "@burger-top-login-button-style"
+  },
+  "@burger-top-login-button-style": {
+    "base": "@navbar-signUp-btn-style",
+    "bgnd": "&btn_vip_store",
+    "bgnd-pressed": "&btn_vip_store_pressed",
+    "color-pressed": "@burger-default-color",
+    "resizePadding": "6"
+  },
+  "@burger-top-signup-button-style": {
+    "base": "@burger-top-login-button-style",
+    "bgnd": "&btn_generic_primary_normal",
+    "bgnd-pressed": "&btn_generic_primary_pressed",
+    "color-pressed": "@default-color-white"
+  },
+  "@burger-top-cell-horizontal-none-style": {
+    "base": "@burger-top-cell-vertical-none-style"
+  },
+  "@burger-top-cell-vertical-bronze-style": {
+    "height": "104",
+    "title": "@burger-top-cell-title-style",
+    "bgnd": "&bg_burger_top_bg.jpg",
+    "star": "&ic_bronze_star",
+    "meterBg": "&meter_coin_bed",
+    "meter": "&meter_coin",
+    "coin": "&ic_coin",
+    "chevron": "&ic_my_bonus_chevron",
+    "meterFont": "@burger-top-cell-default-font-style",
+    "bonusFont": "@burger-top-cell-bonus-font-style",
+    "coinFont": "@burger-topCell-coin-font",
+    "icon": "@burger-top-cell-icon-style",
+    "padding": "12 0 2 0",
+    "button": "@burger-top-cell-vip-button-style",
+    "gap-inside": "5"
+  },
+  "@burger-top-cell-vertical-chrome-style": {
+    "base": "@burger-top-cell-vertical-bronze-style",
+    "star": "&ic_chrome_star"
+  },
+  "@burger-top-cell-vertical-gold-style": {
+    "base": "@burger-top-cell-vertical-bronze-style",
+    "star": "&ic_gold_star"
+  },
+  "@burger-top-cell-vertical-silver-style": {
+    "base": "@burger-top-cell-vertical-bronze-style",
+    "star": "&ic_silver_star"
+  },
+  "@burger-top-cell-vertical-platinum-style": {
+    "base": "@burger-top-cell-vertical-bronze-style",
+    "star": "&ic_platinum_star"
+  },
+  "@burger-top-cell-vertical-supernova-style": {
+    "base": "@burger-top-cell-vertical-bronze-style",
+    "bgnd": "&bg_burger_top_supernova_bg.jpg",
+    "star": "&ic_supernova_star"
+  },
+  "@burger-top-cell-icon-horizontal-style": {
+    "size": {
+      "w": "71",
+      "h": "71"
+    },
+    "bgnd": "&bg_avatar_base"
+  },
+  "@burger-top-cell-horizontal-bronze-style": {
+    "base": "@burger-top-cell-vertical-bronze-style",
+    "icon": "@burger-top-cell-icon-horizontal-style"
+  },
+  "@burger-top-cell-horizontal-chrome-style": {
+    "base": "@burger-top-cell-vertical-chrome-style",
+    "icon": "@burger-top-cell-icon-horizontal-style"
+  },
+  "@burger-top-cell-horizontal-silver-style": {
+    "base": "@burger-top-cell-vertical-silver-style",
+    "icon": "@burger-top-cell-icon-horizontal-style"
+  },
+  "@burger-top-cell-horizontal-gold-style": {
+    "base": "@burger-top-cell-vertical-gold-style",
+    "icon": "@burger-top-cell-icon-horizontal-style"
+  },
+  "@burger-top-cell-horizontal-platinum-style": {
+    "base": "@burger-top-cell-vertical-platinum-style",
+    "icon": "@burger-top-cell-icon-horizontal-style"
+  },
+  "@burger-top-cell-horizontal-supernova-style": {
+    "base": "@burger-top-cell-vertical-supernova-style",
+    "icon": "@burger-top-cell-icon-horizontal-style"
+  },
+  "@burger-default-hdr-style": {
+    "mainLayout": {
+      "height": "wrap_content",
+      "bgnd": "@lobby-default-background-color",
+      "padding": "8 0 8 16"
+    }
+  },
+  "@burger-no-header-style": {
+    "base": "@burger-default-hdr-style",
+    "height": "0"
+  },
+  "@burger-default-cell-title-style": {
+    "base": "@default-cell-title-style",
+    "color": "@burger-default-color"
+  },
+  "@default-cell-title-style": {
+    "base": "@label",
+    "fontSize": "@table-cell-default-font-size"
+  },
+  "@burger-header-cell-title-style": {
+    "base": "@label",
+    "fontSize": "@table-cell-header-font-size",
+    "color": "@burger-default-color"
+  },
+  "@burger-default-cell-bgnd-style": "@default-cell-bgnd-style",
+  "@default-cell-bgnd-style": "@lobby-default-background-color",
+  "@burger-default-footer-style": {
+    "base": "@burger-default-hdr-style",
+    "bgnd": "@lobby-default-background-color",
+    "height": "0"
+  },
+  "@burger-default-cell-icon-style": {
+    "base": "@default-cell-icon-style"
+  },
+  "@default-cell-icon-style": {
+    "hidden": "false",
+    "gap": "10",
+    "tint": "@account-icon-color",
+    "size": {
+      "w": "44",
+      "h": "44"
+    }
+  },
+  "@logout-cell-icon-style": {
+    "hidden": "false",
+    "gap": "10",
+    "tint": "@logout-icon-color",
+    "size": {
+      "w": "44",
+      "h": "44"
+    }
+  },
+  "@settings-cell-icon-style": {
+    "hidden": "false",
+    "gap": "10",
+    "tint": "@settings-icon-color",
+    "size": {
+      "w": "44",
+      "h": "44"
+    }
+  },
+  "@burger-cell-icon-style": {
+    "hidden": "false",
+    "gap": "26dp",
+    "tint": "@default-color-transparent",
+    "size": {
+      "w": "30dp",
+      "h": "30dp"
+    }
+  },
+  "@burger-header-cell-icon-style": {
+    "hidden": "false",
+    "gap": "26",
+    "tint": "@default-color-transparent",
+    "size": {
+      "w": "2dp",
+      "h": "50dp"
+    }
+  },
+  "@burger-default-cell-detail-style": {
+    "base": "@default-cell-detail-style"
+  },
+  "@default-cell-detail-style": {
+    "hidden": "false",
+    "gap": "10"
+  },
+  "@burger-default-cell-style": {
+    "mainLayout": {
+      "bgnd": "@burger-default-cell-bgnd-style",
+      "bgnd-pressed": "@default-call2action-color"
+    },
+    "title": "@burger-default-cell-title-style"
+  },
+  "@default-cell-mainLayout-style": {
+    "bgnd": "@default-cell-bgnd-style",
+    "bgnd-pressed": "@default-call2action-color",
+    "min-h": "@table-cell-default-cell-height"
+  },
+  "@default-cell-style": {
+    "mainLayout": "@default-cell-mainLayout-style",
+    "title": "@default-cell-title-style"
+  },
+  "@burger-account-wgt-style": {
+    "base": "@burger-default-cell-style",
+    "icon": "@burger-account-icon-style",
+    "gap": "6"
+  },
+  "@burger-account-logout-wgt-style": {
+    "base": "@logout-icon-wgt-style",
+    "detail": "@burger-default-cell-detail-style",
+    "min-h": "50",
+    "padding": "0 10"
+  },
+  "@burger-account-icon-style": {
+    "size": {
+      "w": "24",
+      "h": "24"
+    },
+    "gap": "5",
+    "tint": "@account-icon-color"
+  },
+  "@burger-account-logout-icon-style": {
+    "size": {
+      "w": "44",
+      "h": "44"
+    },
+    "gap": "5",
+    "tint": "@logout-icon-color"
+  },
+  "@burger-default-compact-hdr-style": {
+    "base": "@burger-default-hdr-style",
+    "bgnd": "@default-color-transparent",
+    "height": "10"
+  },
+  "@burger-default-logout-hdr-style": {
+    "base": "@burger-default-compact-hdr-style",
+    "height": "20"
+  },
+  "@burger-default-crosssell-hdr-style": {
+    "base": "@burger-default-hdr-style",
+    "bgnd": "@default-color-transparent"
+  },
+  "@burger-crosssell-cell-style": {
+    "mainLayout": {
+      "padding": "16 8 16 8",
+      "bgnd": "#e9e9e9",
+      "height": "wrap_content"
+    },
+    "title": "@burger-crosssell-title-hdr-style",
+    "stepHeight": "0",
+    "columnCount": "3",
+    "gap": "0 8"
+  },
+  "@burger-crosssell-item-style": {
+    "base": "@burger-casino-compact-item-style",
+    "title": "@burger-crosssell-title-style",
+    "icon": {
+      "size": {
+        "w": "80",
+        "h": "80"
+      }
+    }
+  },
+  "@burger-casino-compact-cell-style": {
+    "base": "@burger-default-cell-style",
+    "bgnd": "@default-color-transparent",
+    "height": "62",
+    "stepHeight": "42",
+    "dividerBgnd": "#A3A3A3",
+    "dividerHeight": "@default-hairline-width",
+    "title": "@burger-casino-compact-title-style",
+    "padding": "0 8",
+    "verticalGap": "10"
+  },
+  "@burger-casino-compact-title-style": {
+    "base": "@lobby-default-lbl-style",
+    "color": "@default-color-black",
+    "fontSize": "@default-font-size-medium"
+  },
+  "@burger-crosssell-title-hdr-style": {
+    "base": "@burger-casino-compact-title-style",
+    "fontSize": "@default-font-size-large",
+    "padding": "0 0 5 8"
+  },
+  "@burger-crosssell-title-style": {
+    "base": "@burger-casino-compact-title-style",
+    "fontSize": "@default-font-size-medium"
+  },
+  "@burger-casino-compact-item-width_tablet": "114",
+  "@burger-casino-compact-item-width_phone": "114",
+  "@burger-casino-compact-item-width": "@burger-casino-compact-item-width_{app.device}",
+  "@burger-casino-compact-item-style": {
+    "bgnd": "@default-color-transparent",
+    "btnAction": "@burger-casino-compact-btn-style"
+  },
+  "@burger-casino-compact-btn-style": {
+    "base": "@navbar-signUp-btn-style",
+    "bgnd": "&burger_menu_btn_normal",
+    "bgnd-pressed": "&burger_menu_btn_pressed",
+    "padding": "0",
+    "color": "@default-color-black",
+    "fontSize": "@default-font-size-medium",
+    "resizePadding": "8"
+  },
+  "@burger-vegas-compact-cell-style": {
+    "base": "@burger-casino-compact-cell-style",
+    "title": "@burger-vegas-compact-title-style"
+  },
+  "@burger-vegas-compact-title-style": {
+    "base": "@burger-casino-compact-title-style"
+  },
+  "@burger-vegas-compact-item-style": {
+    "base": "@burger-casino-compact-item-style",
+    "btnAction": "@burger-vegas-compact-btn-style",
+    "size": {
+      "w": "@burger-casino-compact-item-width",
+      "h": "32"
+    }
+  },
+  "@burger-vegas-compact-btn-style": {
+    "base": "@burger-casino-compact-btn-style"
+  },
+  "@burger-icon-wgt-style": {
+    "base": "@burger-default-cell-style",
+    "icon": "@burger-default-cell-icon-style",
+    "padding": "@default-cell-padding"
+  },
+  "@burger-partner-logo-wgt-style": {
+    "base": "@burger-default-cell-style",
+    "mainLayout": {},
+    "title": "@default-cell-title-style",
+    "icon": {
+      "size": {
+        "w": "100",
+        "h": "wrap_content"
+      }
+    }
+  },
+  "@default-icon-wgt-style": {
+    "base": "@default-cell-style",
+    "mainLayout": {
+      "base": "@default-cell-mainLayout-style",
+      "padding": "@default-cell-padding"
+    },
+    "icon": "@default-cell-icon-style"
+  },
+  "@default-icon-wgt-style-responsible": {
+    "base": "@default-icon-wgt-style",
+    "icon": {
+      "margin": "0 10 0 0"
+    }
+  },
+  "@logout-icon-wgt-style": {
+    "base": "@default-cell-style",
+    "icon": "@logout-cell-icon-style",
+    "padding": "@default-cell-padding"
+  },
+  "@settings-icon-wgt-style": {
+    "mainLayout": {
+      "base": "@default-cell-mainLayout-style",
+      "padding": "@default-cell-padding"
+    },
+    "title": "@default-cell-title-style",
+    "icon": "@settings-cell-icon-style"
+  },
+  "@account-cell-style": {
+    "base": "@settings-icon-wgt-style",
+    "title": {
+      "base": "@default-cell-title-style",
+      "textStyle": "bold"
+    }
+  },
+  "@account-cell-style-no-tint": {
+    "base": "@account-cell-style",
+    "icon": {
+      "gap": "10"
+    }
+  },
+  "@burger-detail-cell-style": {
+    "mainLayout": {
+      "padding": "@burger-cell-padding",
+      "bgnd": "@burger-default-cell-bgnd-style",
+      "bgnd-pressed": "@default-call2action-color"
+    },
+    "title": "@burger-default-cell-title-style",
+    "icon": "@burger-cell-icon-style",
+    "detail": "@burger-default-cell-detail-style"
+  },
+  "@default-detail-cell-style": {
+    "base": "@default-cell-style",
+    "mainLayout": {
+      "base": "@default-cell-mainLayout-style",
+      "padding": "@default-cell-padding",
+      "min-h": "50"
+    },
+    "icon": "@default-cell-icon-style",
+    "detail": "@default-cell-detail-style"
+  },
+  "@burger-header-cell-style": {
+    "base": "@burger-detail-cell-style",
+    "padding": "@burger-header-cell-padding",
+    "bgnd": "@default-color-gray",
+    "icon": "@burger-header-cell-icon-style",
+    "title": "@burger-header-cell-title-style"
+  },
+  "@burger-icon-detail-cell-style": {
+    "base": "@burger-icon-wgt-style",
+    "detail": "@burger-default-cell-detail-style"
+  },
+  "@default-icon-detail-cell-style": {
+    "base": "@default-icon-wgt-style",
+    "detail": "@default-cell-detail-style"
+  },
+  "@burger-line-style": {
+    "bgnd": "@burger-default-line-divider-color",
+    "height": "@default-hairline-width",
+    "hidden": "false",
+    "indent": "0"
+  },
+  "@burger-line-indent-style": {
+    "base": "@burger-line-style",
+    "bgnd": "@burger-default-indent-line-divider-color",
+    "indent": "@default-divider-indent"
+  },
+  "@more-line-indent-style": {
+    "base": "@burger-line-style",
+    "bgnd": "@burger-default-indent-line-divider-color",
+    "indent": "@default-divider-indent",
+    "height": "0"
+  },
+  "@burger-line-divider-widget-style": "@hide-line-divider-widget-style",
+  "@default-line-divider-widget-style": "@hide-line-divider-widget-style",
+  "@visible-line-divider-widget-style": {
+    "base": "@burger-default-cell-style",
+    "mainLayout": {
+      "height": "1dp",
+      "color": "@default-color-transparent"
+    },
+    "line": {
+      "base": "@burger-line-style",
+      "bgnd": "@default-visible-line-divider-color",
+      "height": "1dp"
+    }
+  },
+  "@hide-line-divider-widget-style": {
+    "base": "@burger-default-cell-style",
+    "mainLayout": {
+      "height": "0",
+      "color": "@default-color-transparent"
+    },
+    "line": {
+      "base": "@burger-line-style",
+      "height": "0px"
+    }
+  },
+  "@burger-line-divider-indent-widget-style": {
+    "base": "@burger-default-cell-style",
+    "color": "#ffffff",
+    "height": "@default-hairline-width",
+    "line": "@burger-line-indent-style"
+  },
+  "@more-line-divider-indent-widget-style": {
+    "base": "@default-cell-style",
+    "color": "#ffffff",
+    "height": "@default-hairline-width",
+    "line": "@more-line-indent-style"
+  },
+  "@burger-plain-icons-widget-style": {
+    "base": "@lobby-icons-widget-style",
+    "collection": "@burger-plain-icons-collection-style",
+    "icon": "@burger-plain-icons-icon-widget-style",
+    "height": "100",
+    "padding": "7 0 0 0",
+    "bgnd": "@burger-default-cell-bgnd-style"
+  },
+  "@burger-plain-icons-icon-widget-style": {
+    "base": "@lobby-icons-item-widget-style",
+    "title": "@burger-category-app-name-style",
+    "size": {
+      "w": "60",
+      "h": "75"
+    },
+    "size-game": {
+      "w": "60",
+      "h": "60"
+    },
+    "size-label": {
+      "w": "60",
+      "h": "15"
+    },
+    "padding-label": "3 3 0 3"
+  },
+  "@burger-plain-icons-collection-style": {
+    "height": "75",
+    "padding": "0 8",
+    "gap": "10"
+  },
+  "@burger-category-app-name-style": {
+    "base": "@lobby-category-name-style",
+    "fontSize": "9",
+    "color": "@lobby-default-font-darker-color"
+  },
+  "@burger-web-title-widget-height": "80dp",
+  "@burger-web-title-casino-widget-uri": "&burger_menu_header",
+  "@burger-web-title-vegas-widget-uri": "&burger_menu_header",
+  "@burger-web-title-casino-widget-style": {
+    "base": "@burger-default-cell-style",
+    "mainLayout": {
+      "height": "@burger-web-title-widget-height"
+    },
+    "backgroundView": {
+      "uri-normal": "@burger-web-title-casino-widget-uri"
+    },
+    "title": "@burger-web-title-style",
+    "titleShadow": "@burger-web-title-shadow-style",
+    "appVersion": {
+      "base": "@default-version-font",
+      "color": "@default-color-black"
+    }
+  },
+  "@burger-web-title-vegas-widget-style": {
+    "base": "@burger-web-title-casino-widget-style",
+    "bgnd": "@burger-web-title-vegas-widget-uri"
+  },
+  "@burger-web-title-style": {
+    "base": "@lobby-category-name-style",
+    "fontSize": "@default-font-size-xxl",
+    "color": "@default-color-white",
+    "margin": "10 10 10 10"
+  },
+  "@burger-web-title-shadow-style": {
+    "base": "@burger-web-title-style",
+    "color": "@default-color-black"
+  },
+  "@burger-ingame-title-widget-style": {
+    "backgroundView": {
+      "bgnd": "@default-color-black",
+      "uri-normal": "&{dyn.vip:app}logo_psc_compacted",
+      "scaleType": "FIT_CENTER",
+      "size": {
+        "w": "match_parent",
+        "h": "40dp"
+      },
+      "padding": "3 0"
+    }
+  },
+  "@lobby-image-widget-style": {
+    "mainLayout": {
+      "size": {
+        "w": "match_parent",
+        "h": "wrap_content"
+      }
+    },
+    "backgroundView": {
+      "size": {
+        "w": "match_parent",
+        "h": "wrap_content"
+      }
+    },
+    "title": {
+      "padding": "16dp 20dp 16dp 20dp",
+      "fontSize": "@default-font-size-large",
+      "fontSize-min": "@default-font-size-large",
+      "fontSize-max": "150",
+      "textStyle": "bold",
+      "color": "@default-color-gold",
+      "vertical-gravity": "center",
+      "horizontal-gravity": "center"
+    }
+  },
+  "@lobby-default-font-size": "13",
+  "@lobby-default-font-color": {
+    "_KEY_": "{player.theme}",
+    "darkTheme": "@default-color-white",
+    "*": "@default-color-black"
+  },
+  "@lobby-secondary-font-color": {
+    "_KEY_": "{player.theme}",
+    "darkTheme": "@default-color-white",
+    "*": "@account-detail-color-lightTheme"
+  },
+  "@lobby-default-font-darker-color": "#333333",
+  "@lobby-default-font-light-color": "#666666",
+  "@lobby-default-text-alignment": "left",
+  "@lobby-default-background-color-darkTheme": "#161616",
+  "@lobby-default-background-color-lightTheme": "@default-color-white",
+  "@lobby-default-background-color": {
+    "_KEY_": "{player.theme}",
+    "darkTheme": "@lobby-default-background-color-darkTheme",
+    "*": "@lobby-default-background-color-lightTheme"
+  },
+  "@lobby-default-pff-background-color_01": "#CAF2FF",
+  "@lobby-default-pff-background-color_02": "#47B3FF",
+  "@lobby-default-pff-background-color_03": "#FFEfCA",
+  "@lobby-default-pff-background-color": "@lobby-default-pff-background-color_01",
+  "@lobby-default-pff-background-kind": "01",
+  "@lobby-default-pff-height_tablet": "82",
+  "@lobby-default-pff-height_phone": "82",
+  "@lobby-default-pff-height": "@lobby-default-pff-height_{app.device}",
+  "@lobby-vegas-pff-background-color_01": "#D6D0B4",
+  "@lobby-vegas-pff-background-color_02": "#47B3FF",
+  "@lobby-vegas-pff-background-color_03": "#FFEfCA",
+  "@lobby-vegas-pff-background-color": "@lobby-vegas-pff-background-color_01",
+  "@lobby-vegas-pff-background-kind": "01",
+  "@lobby-vegas-pff-height_tablet": "82",
+  "@lobby-vegas-pff-height_phone": "82",
+  "@lobby-vegas-pff-height": "@lobby-vegas-pff-height_{app.device}",
+  "@lobby-default-freespin-color": "@lobby-default-background-color",
+  "@lobby-default-divider-background-color": "@default-color-transparent",
+  "@lobby-default-line-divider-color": "#D9D9D9",
+  "@promo-web-widget-height_tablet": "236",
+  "@promo-web-widget-height_phone": "140",
+  "@promo-web-widget-height": "@promo-web-widget-height_{app.device}",
+  "@promo-seasonal-widget-height_tablet": "450",
+  "@promo-seasonal-widget-height_phone": "140",
+  "@promo-seasonal-widget-height": "@promo-seasonal-widget-height_{app.device}",
+  "@lobby-screen-default-style": {
+    "list": {
+      "bgnd": "@lobby-default-bgnd-image-color"
+    }
+  },
+  "@lobby-default-lbl-style": {
+    "color": "@lobby-default-font-color",
+    "font": "@default-font",
+    "fontSize": "@lobby-default-font-size"
+  },
+  "@lobby-default-cell-style": {
+    "webView": {
+      "height": "@table-cell-default-cell-height",
+      "bgnd": "@lobby-default-background-color"
+    }
+  },
+  "@lobby-category-name-style": {
+    "base": "@lobby-default-lbl-style",
+    "color": "@lobby-default-font-color",
+    "fontSize": "@default-font-size-medium"
+  },
+  "@lobby-category-game-name-style": {
+    "base": "@lobby-category-name-style",
+    "font": "@casino-default-font",
+    "fontSize": "8",
+    "color": "@lobby-default-font-color",
+    "padding": "4 4 4 4"
+  },
+  "@lobby-category-game-buyin-style": {
+    "base": "@lobby-category-name-style",
+    "fontSize": "9",
+    "color": "@lobby-default-font-color"
+  },
+  "@lobby-category-detail-style": {
+    "base": "@lobby-default-lbl-style",
+    "color": "@default-color-black",
+    "font": "@casino-default-font-medium",
+    "fontSize": "@default-font-size-large"
+  },
+  "@lobby-default-divider-wgt-style": {
+    "color": "#dcdcdc",
+    "size": {
+      "h": "1px"
+    },
+    "hidden": "true"
+  },
+  "@lobby-vertical-category-item-tag-style": {
+    "margin": "6 0 0 0",
+    "padding": "0 2"
+  },
+  "@lobby-top-cell-tag-style": {
+    "margin": "6 0 0 0",
+    "padding": "0 2"
+  },
+  "@label-betLimits-style": {
+    "bgnd": "&bg_bet_limits",
+    "color": "@default-color-white",
+    "fontSize": "@default-font-size-medium-small",
+    "margin": "4",
+    "padding": "4"
+  },
+  "@lobby-vertical-category-style": {
+    "list": {
+      "bgnd": "@casino-lobby-bgnd-color",
+      "padding": "8 0 0 0"
+    },
+    "emptyCategoryLayout": {
+      "bgnd": "@casino-lobby-bgnd-color"
+    },
+    "collection": {
+      "gap": "8"
+    },
+    "header": {
+      "title": {
+        "fontSize": "@default-font-size-large",
+        "textAllCaps": "true",
+        "color": "#2d5d6e",
+        "padding": "0 0 8 24"
+      }
+    },
+    "topCell": {
+      "ar": "2",
+      "aspectRatio": "1",
+      "card": {
+        "bgnd": "@default-color-white",
+        "elevation": "3",
+        "radius": "@casino-card-radius"
+      },
+      "icon": {
+        "width": "match_parent",
+        "height": "wrap_content"
+      },
+      "tag1": "@lobby-top-cell-tag-style",
+      "tag2": "@lobby-top-cell-tag-style",
+      "tag3": "@lobby-top-cell-tag-style",
+      "jackpot": "@lobby-icon-jackpot-style2x1",
+      "jackpotOverlay": "@lobby-icon-jackpot-style2x1",
+      "betLimits": "@label-betLimits-style",
+      "title": {
+        "hidden": "true"
+      },
+      "detail": {
+        "hidden": "true"
+      },
+      "variantCount": {
+        "hidden": "true"
+      },
+      "multiplayerIcon": {
+        "hidden": "true"
+      }
+    },
+    "item": {
+      "aspectRatio": "1",
+      "card": {
+        "bgnd": "@default-color-white",
+        "elevation": "3",
+        "radius": "@casino-card-radius"
+      },
+      "tag1": "@lobby-vertical-category-item-tag-style",
+      "tag2": "@lobby-vertical-category-item-tag-style",
+      "tag3": "@lobby-vertical-category-item-tag-style",
+      "betLimits": "@label-betLimits-style",
+      "icon": {
+        "radius": "@casino-card-radius"
+      },
+      "jackpot": {
+        "base": "@jackpot-style"
+      },
+      "freeSpinsIcon": {
+        "uri-normal": "&ic_freespins_available",
+        "margin": "4",
+        "size": {
+          "w": "24dp",
+          "h": "24dp"
+        }
+      },
+      "marketingIcon": {
+        "uri-normal": "&ic_marketing_exclusive",
+        "size": {
+          "w": "wrap_content",
+          "h": "0"
+        }
+      },
+      "multiplayerIcon": {
+        "margin": "6",
+        "size": {
+          "w": "20",
+          "h": "20"
+        }
+      },
+      "casinoGameTitle": "@widget-icons-no-image-title-style"
+    }
+  },
+  "@lobby-vertical-category-style-live-casino": {
+    "list": {
+      "bgnd": "@casino-lobby-bgnd-color",
+      "padding": "8 0 0 0"
+    },
+    "emptyCategoryLayout": {
+      "bgnd": "@casino-lobby-bgnd-color"
+    },
+    "emptyCategoryImage": {
+      "uri-normal": "&ic_casino",
+      "size": {
+        "w": "100dp",
+        "h": "100dp"
+      }
+    },
+    "collection": {
+      "gap": "8"
+    },
+    "header": {
+      "title": {
+        "fontSize": "@default-font-size-large",
+        "textAllCaps": "true",
+        "color": "#2d5d6e",
+        "padding": "0 0 8 24"
+      }
+    },
+    "topCell": "@live-casino-topCell-style",
+    "item": "@live-casino-item-style"
+  },
+  "@live-casino-topCell-style": {
+    "multiplierBadge": "@live-casino-multiplier-badge-style",
+    "additionalInfo": "@live-casino-additional-info-style",
+    "tableOpensCountdown": "@live-casino-table-opens-countdown-overlay-style",
+    "multiplayerText": {
+      "padding": "4",
+      "color": "@default-color-white",
+      "fontSize": "@default-font-size"
+    },
+    "multiplayerIcon": {
+      "margin": "4",
+      "size": {
+        "w": "16dp",
+        "h": "16dp"
+      }
+    },
+    "betLimits": {
+      "color": "@default-color-white",
+      "fontSize": "@default-font-size",
+      "margin": "4",
+      "padding": "4"
+    },
+    "topBanner": {
+      "bgnd": "#262626",
+      "visibility": "true"
+    },
+    "containerShadow": {
+      "bgnd": "default-color-black-75-alpha"
+    },
+    "rouletteBannerView": {
+      "maxRouletteNumbers": 9,
+      "rouletteMultiplierTextSize": "@default-font-size-medium",
+      "rouletteNumbersTextSize": "@default-font-size",
+      "containerHeight": 36,
+      "containerStartEndPadding": 20
+    },
+    "ar": "3",
+    "aspectRatio": "0.6",
+    "card": {
+      "bgnd": "@default-color-white",
+      "elevation": "3",
+      "radius": "@casino-card-radius"
+    },
+    "icon": {
+      "picassoCenterCrop": "false"
+    },
+    "tag1": "@lobby-vertical-category-item-tag-style",
+    "tag2": "@lobby-vertical-category-item-tag-style",
+    "tag3": "@lobby-vertical-category-item-tag-style",
+    "jackpot": "@lobby-icon-jackpot-style2x1",
+    "jackpotOverlay": "@lobby-icon-jackpot-style2x1",
+    "casinoGameTitle": {
+      "base": "@widget-icons-live-casino-title-style",
+      "fontSize": "@default-font-size"
+    }
+  },
+  "@live-casino-item-style": {
+    "multiplierBadge": "@live-casino-multiplier-badge-style",
+    "additionalInfo": "@live-casino-additional-info-style",
+    "tableOpensCountdown": "@live-casino-table-opens-countdown-overlay-style",
+    "multiplayerText": {
+      "padding": "4",
+      "color": "@default-color-white",
+      "fontSize": "@default-font-size-medium"
+    },
+    "topBanner": {
+      "bgnd": "#262626",
+      "visibility": "true"
+    },
+    "containerShadow": {
+      "bgnd": "default-color-black-75-alpha"
+    },
+    "rouletteBannerView": {
+      "maxRouletteNumbers": 5,
+      "rouletteMultiplierTextSize": "@default-font-size-small",
+      "rouletteNumbersTextSize": "@default-font-size-medium-small",
+      "containerHeight": 34,
+      "containerStartEndPadding": 15
+    },
+    "aspectRatio": "1.21",
+    "ar": "3",
+    "card": {
+      "bgnd": "@default-color-white",
+      "elevation": "3",
+      "radius": "@casino-card-radius"
+    },
+    "betLimits": {
+      "color": "@default-color-white",
+      "fontSize": "@default-font-size-medium",
+      "margin": "4",
+      "padding": "4"
+    },
+    "icon": {
+      "picassoCenterCrop": "false"
+    },
+    "tag1": "@lobby-vertical-category-item-tag-style",
+    "tag2": "@lobby-vertical-category-item-tag-style",
+    "tag3": "@lobby-vertical-category-item-tag-style",
+    "jackpot": {
+      "base": "@jackpot-style"
+    },
+    "multiplayerIcon": {
+      "margin": "4",
+      "size": {
+        "w": "14dp",
+        "h": "14dp"
+      }
+    },
+    "casinoGameTitle": {
+      "base": "@widget-icons-live-casino-title-style",
+      "fontSize": "@default-font-size-medium"
+    }
+  },
+  "@live-casino-multiplier-badge-style": {
+    "padding": "5",
+    "color": "@default-color-white",
+    "fontSize": "@default-font-size-medium"
+  },
+  "@live-casino-additional-info-style": {
+    "bgnd": "@default-color-black-75-alpha",
+    "padding": "0 2",
+    "vertical-gravity": "center",
+    "horizontal-gravity": "center",
+    "maxLines": "1",
+    "ellipsize": "end"
+  },
+  "@live-casino-table-opens-countdown-overlay-style": {
+    "bgnd": "@default-color-black-75-alpha",
+    "vertical-gravity": "center",
+    "horizontal-gravity": "center",
+    "color": "#BFFFFFFF",
+    "fontSize": "@default-font-size-medium-large"
+  },
+  "@lobby-icons-mosaic-square-narrow-style-live-casino": {
+    "base": "@lobby-vertical-category-style-live-casino",
+    "title": {
+      "base": "@widget-icons-title-style",
+      "margin": "@lobby-title-margin"
+    }
+  },
+  "@lobby-icons-widget-style": {
+    "title": "@widget-icons-title-style",
+    "collection": "@widget-icons-collection-style",
+    "list": "@widget-icons-list-style",
+    "item": "@lobby-icons-item-widget-style",
+    "album": "@lobby-icons-album-widget-style",
+    "detail": "@widget-icons-detail-style",
+    "mainLayout": {
+      "bgnd": "@default-color-transparent"
+    },
+    "gameCount": {
+      "base": "@widget-icons-title-style",
+      "margin": "0 0 0 4"
+    }
+  },
+  "@lobby-title-margin": "@lobby-title-margin_{app.device}",
+  "@lobby-title-margin_tablet": "0 0 0 26",
+  "@lobby-title-margin_phone": "0 0 0 10",
+  "@lobby-icons-mosaic-widget-style": {
+    "title": {
+      "base": "@widget-icons-title-style",
+      "margin": "@lobby-title-margin"
+    },
+    "list": "@widget-icons-list-style",
+    "item": "@lobby-icons-item-widget-style",
+    "album": "@lobby-icons-album-widget-style",
+    "detail": "@widget-icons-detail-style",
+    "mainLayout": {
+      "bgnd": "@default-color-transparent",
+      "margin": "16 0 0"
+    },
+    "gameCount": {
+      "base": "@widget-icons-title-style",
+      "margin": "0 0 0 4"
+    }
+  },
+  "@lobby-icons-item-icon-size2x1_phone": {
+    "w": "268",
+    "h": "134"
+  },
+  "@lobby-icons-item-icon-size2x1_tablet": {
+    "w": "396",
+    "h": "198"
+  },
+  "@lobby-icons-item-widget-style2x1": {
+    "base": "@lobby-icons-item-widget-style",
+    "ar": "2",
+    "icon": {
+      "size": "@lobby-icons-item-icon-size2x1_{app.device}"
+    },
+    "jackpot": "@lobby-icon-jackpot-style2x1",
+    "jackpotOverlay": "@lobby-icon-jackpot-style2x1",
+    "title": {
+      "hidden": "true"
+    },
+    "detail": {
+      "hidden": "true"
+    },
+    "variantCount": {
+      "hidden": "true"
+    },
+    "tag1": {
+      "base": "@lobby-vertical-category-item-tag-style",
+      "margin": "6 0 0 6"
+    },
+    "tag2": "@lobby-vertical-category-item-tag-style",
+    "tag3": "@lobby-vertical-category-item-tag-style",
+    "jackpotAsOverlay": "true",
+    "casinoGameTitle": "@widget-icons-no-image-title-style"
+  },
+  "@lobby-icons-album-icon-size2x1_phone": {
+    "w": "134",
+    "h": "134"
+  },
+  "@lobby-icons-album-icon-size2x1_tablet": {
+    "w": "198",
+    "h": "198"
+  },
+  "@lobby-icons-album-widget-style2x1": {
+    "base": "@lobby-icons-item-widget-style2x1",
+    "ar": "1",
+    "icon": {
+      "size": "@lobby-icons-album-icon-size2x1_{app.device}"
+    }
+  },
+  "@widget-icons-collection-style2x1": {
+    "base": "@widget-icons-collection-style"
+  },
+  "@lobby-icon-jackpot-height2x1_phone": "30",
+  "@lobby-icon-jackpot-height2x1_tablet": "38",
+  "@lobby-icon-jackpot-height2x1": "@lobby-icon-jackpot-height2x1_{app.device}",
+  "@lobby-icon-jackpot-size2x1": {
+    "w": "0",
+    "h": "@lobby-icon-jackpot-height2x1"
+  },
+  "@lobby-icon-jackpot-style2x1": {
+    "base": "@lobby-icon-jackpot-style",
+    "size": "@lobby-icon-jackpot-size2x1",
+    "fontSize": "@default-font-size-large-small",
+    "fontSize-min": "@default-font-size-medium-large",
+    "fontSize-max": "@default-font-size-extra-large",
+    "vertical-gravity": "center",
+    "dy": "0"
+  },
+  "@lobby-icon-mosaic-jackpot-style": {
+    "base": "@lobby-icon-jackpot-style",
+    "size": {
+      "w": "0",
+      "h": "0"
+    },
+    "layout_constraintHeight_percent": "0.17f",
+    "fontSize": "@default-font-size-medium-large",
+    "fontSize-min": "@default-font-size-medium-small",
+    "fontSize-max": "@default-font-size-extra-large",
+    "padding": "0 6",
+    "vertical-gravity": "center",
+    "dy": "0"
+  },
+  "@lobby-icons-widget-style2x1": {
+    "base": "@lobby-icons-widget-style",
+    "collection": "@widget-icons-collection-style2x1",
+    "item": "@lobby-icons-item-widget-style2x1",
+    "album": "@lobby-icons-album-widget-style2x1"
+  },
+  "@widget-icons-collection-style": {
+    "gap": "4 7 10"
+  },
+  "@widget-icons-list-style": "@widget-icons-list-style_{app.device}",
+  "@widget-icons-list-style_tablet": {
+    "margin": "6 0 0",
+    "padding": "0 32 2 20"
+  },
+  "@widget-icons-list-style_phone": {
+    "margin": "6 0 0",
+    "padding": "0 2 4 4"
+  },
+  "@lobby-icons-widget-16x9-margin": "@lobby-icons-widget-16x9-margin_{app.device}",
+  "@lobby-icons-widget-16x9-margin_tablet": "16 0 0 26",
+  "@lobby-icons-widget-16x9-margin_phone": "16 0 0 10",
+  "@lobby-icons-widget-16x9-details-padding": "@lobby-icons-widget-16x9-details-padding_{app.device}",
+  "@lobby-icons-widget-16x9-details-padding_tablet": "0 19 2 8",
+  "@lobby-icons-widget-16x9-details-padding_phone": "0 16 2 8",
+  "@lobby-icons-widget-16x9-details-padding-small": "@lobby-icons-widget-16x9-details-padding-small_{app.device}",
+  "@lobby-icons-widget-16x9-details-padding-small_tablet": "0 11 2 8",
+  "@lobby-icons-widget-16x9-details-padding-small_phone": "0 8 2 8",
+  "@widget-icons-title-style": {
+    "base": "@lobby-category-name-style",
+    "margin": "@lobby-icons-widget-16x9-margin",
+    "font": "@casino-default-font",
+    "fontSize": "@default-font-size-xtra-large",
+    "textAllCaps": "false",
+    "textStyle": "bold",
+    "color": {
+      "_KEY_": "{player.theme}",
+      "darkTheme": "#e8e8e8",
+      "*": "#b3000000"
+    }
+  },
+  "@widget-icons-detail-style": {
+    "base": "@lobby-category-detail-style",
+    "padding": "@lobby-icons-widget-16x9-details-padding",
+    "fontSize": "@default-font-size",
+    "color": "@starsButtonGreen-color"
+  },
+  "@widget-icons-no-image-title-style": {
+    "base": "@casino-badge",
+    "bgnd": "&bg_rounded_red",
+    "vertical-gravity": "center",
+    "horizontal-gravity": "center",
+    "maxLines": "1",
+    "ellipsize": "end"
+  },
+  "@widget-icons-live-casino-title-style": {
+    "base": "@casino-badge",
+    "bgnd": "#262626",
+    "padding": "6",
+    "vertical-gravity": "center",
+    "horizontal-gravity": "center",
+    "maxLines": "2",
+    "ellipsize": "end",
+    "fontSize": "@default-font-size-large-small"
+  },
+  "@lobby-icons-large-widget-no-label-style": {
+    "base": "@lobby-icons-widget-style",
+    "item": {
+      "base": "@lobby-icons-item-widget-style",
+      "title": {
+        "hidden": "true"
+      },
+      "detail": {
+        "hidden": "true"
+      },
+      "variantCount": {
+        "hidden": "true"
+      }
+    },
+    "album": {
+      "base": "@lobby-icons-album-widget-style",
+      "title": {
+        "hidden": "true"
+      },
+      "detail": {
+        "hidden": "true"
+      },
+      "variantCount": {
+        "hidden": "true"
+      }
+    },
+    "detail": "@widget-icons-detail-style",
+    "mainLayout": {
+      "bgnd": "@default-color-transparent"
+    }
+  },
+  "@lobby-icons-item-icon-size_phone": {
+    "w": "120",
+    "h": "80"
+  },
+  "@lobby-icons-item-icon-size_tablet": {
+    "w": "240",
+    "h": "160"
+  },
+  "@lobby-icons-item-title-size": {
+    "h": "30dp"
+  },
+  "@lobby-icons-item-title-style": {
+    "base": "@lobby-category-game-name-style",
+    "fontSize": "@default-font-size-medium-small",
+    "size": "@lobby-icons-item-title-size",
+    "fontSize-max": "@default-font-size-medium",
+    "fontSize-min": "@default-font-size-medium-small"
+  },
+  "@lobby-icons-item-mosaic-title-style": {
+    "hidden": "true"
+  },
+  "@lobby-icons-item-mosaic-widget-style": {
+    "positionLabel": {
+      "fontSize": "75",
+      "color": "@lobby-default-font-darker-color"
+    },
+    "positionShadow": {
+      "uri-normal": "&game_shadow"
+    },
+    "card": {
+      "bgnd": "@default-color-white",
+      "radius": "@casino-card-radius",
+      "elevation": "3"
+    },
+    "title": "@lobby-icons-item-mosaic-title-style",
+    "variantCount": {
+      "base": "@lobby-category-game-name-style",
+      "fontSize": "@default-font-size",
+      "size": "@lobby-icons-item-title-size"
+    },
+    "tag": {
+      "margin": "6"
+    },
+    "multiplayerIcon": {
+      "margin": "6",
+      "size": {
+        "w": "20",
+        "h": "20"
+      }
+    },
+    "freeSpinsIcon": {
+      "margin": "6",
+      "size": {
+        "w": "20",
+        "h": "20"
+      }
+    },
+    "marketingIcon": {
+      "uri-normal": "&ic_marketing_exclusive",
+      "size": {
+        "w": "wrap_content",
+        "h": "0"
+      }
+    },
+    "detail": "@lobby-category-game-buyin-style",
+    "betLimits": "@label-betLimits-style",
+    "jackpotOverlay": "@lobby-icon-mosaic-jackpot-style",
+    "jackpotAsOverlay": "true",
+    "tag1": "@lobby-vertical-category-item-tag-style",
+    "tag2": "@lobby-vertical-category-item-tag-style",
+    "tag3": "@lobby-vertical-category-item-tag-style",
+    "casinoGameTitle": "@widget-icons-no-image-title-style"
+  },
+  "@lobby-icons-item-widget-style": {
+    "card": {
+      "bgnd": "@default-color-white",
+      "radius": "@casino-card-radius",
+      "elevation": "3"
+    },
+    "icon": {
+      "size": "@lobby-icons-item-icon-size_{app.device}"
+    },
+    "title": "@lobby-icons-item-title-style",
+    "variantCount": {
+      "base": "@lobby-category-game-name-style",
+      "fontSize": "@default-font-size",
+      "size": "@lobby-icons-item-title-size"
+    },
+    "multiplayerIcon": {
+      "margin": "4"
+    },
+    "freeSpinsIcon": {
+      "margin": "4",
+      "size": {
+        "w": "24dp",
+        "h": "24dp"
+      }
+    },
+    "marketingIcon": {
+      "uri-normal": "&ic_marketing_exclusive",
+      "size": {
+        "w": "24dp",
+        "h": "24dp"
+      }
+    },
+    "detail": "@lobby-category-game-buyin-style",
+    "jackpot": {
+      "base": "@lobby-icon-jackpot-style",
+      "size": "@lobby-icons-item-title-size"
+    },
+    "jackpotAsOverlay": "false",
+    "tag1": "@lobby-vertical-category-item-tag-style",
+    "tag2": "@lobby-vertical-category-item-tag-style",
+    "tag3": "@lobby-vertical-category-item-tag-style",
+    "casinoGameTitle": "@widget-icons-no-image-title-style"
+  },
+  "@lobby-icons-album-icon-size_phone": {
+    "w": "108",
+    "h": "108"
+  },
+  "@lobby-icons-album-icon-size_tablet": {
+    "w": "162",
+    "h": "162"
+  },
+  "@lobby-icons-album-widget-style": {
+    "base": "@lobby-icons-item-widget-style",
+    "ar": "1",
+    "icon": {
+      "size": "@lobby-icons-album-icon-size_{app.device}"
+    }
+  },
+  "@lobby-icon-jackpot-bgnd": "&game_icon_jackpot_base",
+  "@lobby-icon-jackpot-font-title-style": {
+    "color": "@default-color-white",
+    "font": "@casino-default-font-bold",
+    "fontSize": "@default-font-size-tiny"
+  },
+  "@lobby-icon-jackpot-font-detail-style": {
+    "color": "@default-color-gold",
+    "fontSize": "@default-font-size-medium-large"
+  },
+  "@lobby-icon-jackpot-style": {
+    "base": "@lobby-icons-item-title-style",
+    "bgnd": "@lobby-icon-jackpot-bgnd",
+    "color": "@default-color-white",
+    "fontSize": "@default-font-size-medium-large",
+    "horizontal-gravity": "center"
+  },
+  "@widget-icons-vegas-title-style": {
+    "base": "@widget-icons-title-style",
+    "color": "@default-color-white"
+  },
+  "@widget-icons-vegas-detail-style": {
+    "base": "@widget-icons-detail-style",
+    "color": "@default-color-white"
+  },
+  "@widget-icons-vegas-pff-title-style": {
+    "base": "@widget-icons-title-style",
+    "color": "@default-color-black"
+  },
+  "@widget-icons-vegas-pff-detail-style": {
+    "base": "@widget-icons-detail-style",
+    "color": "@default-color-black"
+  },
+  "@lobby-icons-vegas-widget-style2x1": {
+    "base": "@lobby-icons-widget-style2x1",
+    "title": "@widget-icons-vegas-title-style",
+    "detail": "@widget-icons-vegas-detail-style",
+    "chevron": "&ic_chevron_light"
+  },
+  "@lobby-icons-vegas-pff-widget-style16x9": {
+    "base": "@lobby-icons-vegas-widget-style16x9",
+    "bgnd": "@lobby-vegas-pff-background-color",
+    "title": "@widget-icons-vegas-pff-title-style",
+    "detail": "@widget-icons-vegas-pff-detail-style",
+    "chevron": "&ic_chevron"
+  },
+  "@lobby-icons-vegas-widget-style16x9": {
+    "base": "@lobby-icons-widget-style16x9",
+    "title": "@widget-icons-vegas-title-style",
+    "detail": "@widget-icons-vegas-detail-style",
+    "chevron": "&ic_chevron_light"
+  },
+  "@lobby-icons-widget-style16x9": {
+    "base": "@lobby-icons-widget-style",
+    "collection": "@widget-icons-collection-style16x9",
+    "item": "@lobby-icons-item-widget-style16x9",
+    "album": "@lobby-icons-album-widget-style16x9"
+  },
+  "@lobby-icons-pff-widget-style16x9": {
+    "base": "@lobby-icons-widget-style16x9",
+    "bgnd": "@lobby-default-pff-background-color"
+  },
+  "@lobby-icons-item-icon-size16x9_phone": {
+    "w": "128",
+    "h": "72"
+  },
+  "@lobby-icons-item-icon-size16x9_tablet": {
+    "w": "192",
+    "h": "108"
+  },
+  "@lobby-icons-item-widget-style16x9": {
+    "base": "@lobby-icons-item-widget-style",
+    "icon": {
+      "size": "@lobby-icons-item-icon-size16x9_{app.device}"
+    },
+    "jackpot": "@lobby-icon-jackpot-style"
+  },
+  "@lobby-icons-album-icon-size16x9_phone": {
+    "w": "72",
+    "h": "72"
+  },
+  "@lobby-icons-album-icon-size16x9_tablet": {
+    "w": "108",
+    "h": "108"
+  },
+  "@lobby-icons-album-widget-style16x9": {
+    "base": "@lobby-icons-item-widget-style16x9",
+    "ar": "1",
+    "icon": {
+      "size": "@lobby-icons-album-icon-size16x9_{app.device}"
+    },
+    "variantCount": {
+      "base": "@lobby-category-game-name-style",
+      "fontSize": "14",
+      "size": {
+        "h": "30dp"
+      }
+    }
+  },
+  "@lobby-icons-widget-mosaic-style": {
+    "base": "@lobby-icons-mosaic-widget-style",
+    "collection": "@widget-icons-collection-style16x9",
+    "item": "@lobby-icons-item-mosaic-widget-style",
+    "album": "@lobby-icons-mosaic-widget-style"
+  },
+  "@lobby-icons-mosaic-square-style": {
+    "base": "@lobby-icons-widget-mosaic-style"
+  },
+  "@lobby-icons-mosaic-square-live-casino-style": {
+    "base": "@lobby-icons-widget-mosaic-style",
+    "item": "@live-casino-item-style",
+    "mosaicSpanSize": "50"
+  },
+  "@lobby-icons-mosaic-square-vertical-style": {
+    "base": "@lobby-icons-mosaic-square-style",
+    "verticalLayout": "true"
+  },
+  "@lobby-icons-mosaic-square-no-game-count-style": {
+    "base": "@lobby-icons-mosaic-square-style",
+    "gameCount": {
+      "hidden": "true"
+    }
+  },
+  "@lobby-icons-mosaic-square-vertical-no-count-style": {
+    "base": "@lobby-icons-mosaic-square-style",
+    "verticalLayout": "true",
+    "gameCount": {
+      "hidden": "true"
+    }
+  },
+  "@lobby-icons-mosaic-square-jackpot-must-go-style": {
+    "base": "@lobby-icons-item-mosaic-widget-style",
+    "jackpotAsOverlay": "false"
+  },
+  "@lobby-jackpot-must-go-span-size_phone": "50",
+  "@lobby-jackpot-must-go-span-size_tablet": "60",
+  "@lobby-jackpot-must-go-amount-text-size_phone": "@default-font-size-xtra-large",
+  "@lobby-jackpot-must-go-amount-text-size_tablet": "22",
+  "@lobby-jackpot-must-go-image-h-size_phone": "16dp",
+  "@lobby-jackpot-must-go-image-h-size_tablet": "20dp",
+  "@lobby-jackpot-must-go-star-w-es-size_phone": "match_parent",
+  "@lobby-jackpot-must-go-star-w-es-size_tablet": "140dp",
+  "@lobby-jackpot-must-go-star-w-all-size_phone": "140dp",
+  "@lobby-jackpot-must-go-star-w-all-size_tablet": "140dp",
+  "@lobby-jackpot-must-go-third-jackpot-weight-es_phone": "1",
+  "@lobby-jackpot-must-go-third-jackpot-weight-es_tablet": "1",
+  "@lobby-jackpot-must-go-third-jackpot-weight-all_phone": "0",
+  "@lobby-jackpot-must-go-third-jackpot-weight-all_tablet": "1",
+  "@lobby-jackpot-must-go-third-jackpot-w-es_phone": "0dp",
+  "@lobby-jackpot-must-go-third-jackpot-w-es_tablet": "0dp",
+  "@lobby-jackpot-must-go-third-jackpot-w-all_phone": "140dp",
+  "@lobby-jackpot-must-go-third-jackpot-w-all_tablet": "0dp",
+  "@lobby-jackpot-must-go-second-jackpot-w-all": "0dp",
+  "@lobby-jackpot-must-go-title-text-size_phone": "@default-font-size-medium-small",
+  "@lobby-jackpot-must-go-title-text-size_tablet": "@default-font-size-medium",
+  "@lobby-jackpot-must-go-small-info-text-size_phone": "@default-font-size-tiny",
+  "@lobby-jackpot-must-go-small-info-text-size_tablet": "@default-font-size-small",
+  "@lobby-widget-jackpot-must-go-style": {
+    "base": "@lobby-icons-mosaic-square-narrow-style",
+    "item": "@lobby-icons-mosaic-square-jackpot-must-go-style",
+    "mosaicSpanSize": "@lobby-jackpot-must-go-span-size_{app.device}",
+    "gameCount": {
+      "hidden": "true"
+    },
+    "mainLayout": {
+      "margin": "0dp"
+    },
+    "title": {
+      "margin": "3dp 0dp",
+      "lblHidden": "true"
+    },
+    "detail": {
+      "base": "@widget-icons-title-style",
+      "fontSize": "@default-font-size-large",
+      "textAllCaps": "false",
+      "padding": "@lobby-icons-widget-16x9-details-padding",
+      "margin": "3dp 0dp",
+      "color": "@default-color-white"
+    },
+    "backgroundView": {
+      "margin": "20dp 0dp 0dp 0dp",
+      "bgnd": "#1D1D1D"
+    },
+    "jackpots_guarantee": {
+      "color": "@default-color-white",
+      "horizontal-gravity": "center",
+      "text": "TXTMOB_Jackpots_guaranteed_to_hit_eve_ELL"
+    },
+    "must_go_star": {
+      "size": {
+        "w": {
+          "_KEY_": "{app.shortlicense}",
+          "es": "@lobby-jackpot-must-go-star-w-es-size_{app.device}",
+          "*": "@lobby-jackpot-must-go-star-w-all-size_{app.device}"
+        }
+      }
+    },
+    "third_jackpot_holder": {
+      "layout_constraintHorizontal_weight": {
+        "_KEY_": "{app.shortlicense}",
+        "es": "@lobby-jackpot-must-go-third-jackpot-weight-es_{app.device}",
+        "*": "@lobby-jackpot-must-go-third-jackpot-weight-all_{app.device}"
+      },
+      "size": {
+        "w": {
+          "_KEY_": "{app.shortlicense}",
+          "es": "@lobby-jackpot-must-go-third-jackpot-w-es_{app.device}",
+          "*": "@lobby-jackpot-must-go-third-jackpot-w-all_{app.device}"
+        }
+      }
+    },
+    "second_jackpot_holder": {
+      "layout_constraintHorizontal_weight": {
+        "_KEY_": "{app.shortlicense}",
+        "es": "@lobby-jackpot-must-go-third-jackpot-weight-es_{app.device}",
+        "*": "@lobby-jackpot-must-go-third-jackpot-weight-all_{app.device}"
+      },
+      "size": {
+        "w": "@lobby-jackpot-must-go-second-jackpot-w-all"
+      }
+    }
+  },
+  "@lobby-icons-mosaic-2x1-style": {
+    "base": "@lobby-icons-widget-mosaic-style",
+    "mosaicSpanSize": "150"
+  },
+  "@widget-icons-collection-style16x9": {
+    "base": "@widget-icons-collection-style"
+  },
+  "@lobby-icons-large-widget-style": {
+    "ar": "1",
+    "base": "@lobby-icons-widget-style16x9",
+    "collection": "@widget-icons-collection-large-style",
+    "item": "@lobby-icons-large-icon-widget-style"
+  },
+  "@widget-icons-collection-large-style": {
+    "gap": "1"
+  },
+  "@lobby-icons-large-item-size_phone": {
+    "w": "192",
+    "h": "108"
+  },
+  "@lobby-icons-large-item-size_tablet": {
+    "w": "288",
+    "h": "162"
+  },
+  "@lobby-icons-large-icon-widget-style": {
+    "base": "@lobby-icons-item-widget-style",
+    "icon": {
+      "size": "@lobby-icons-large-item-size_{app.device}"
+    }
+  },
+  "@lobby-icons-widget-16x9-padding": "0 8",
+  "@widget-icons-album-collection-style": {
+    "padding": "@lobby-icons-widget-16x9-padding",
+    "gap": "3"
+  },
+  "@lobby-icon-album-lbl-style": {
+    "color": "@lobby-default-font-color",
+    "font": "@casino-default-font-medium",
+    "fontSize": "@default-font-size-small"
+  },
+  "@lobby-legal-web-widget-style": {
+    "webView": {
+      "height": "wrap_content",
+      "bgnd": "@lobby-default-background-color"
+    }
+  },
+  "@burger-legal-web-widget-style": {
+    "webView": {
+      "height": "wrap_content"
+    }
+  },
+  "@lobby-pff-web-widget-style": {
+    "base": "@lobby-default-cell-style",
+    "height": "@lobby-default-pff-height"
+  },
+  "@detailed-game-web-style": {
+    "base": "@lobby-legal-web-widget-style",
+    "height": "400"
+  },
+  "@lobby-line-style": {
+    "color": "#BBBBBB",
+    "size": {
+      "h": "1px"
+    },
+    "hidden": "false",
+    "indent": "0 0 0 8"
+  },
+  "@lobby-line-noindent-style": {
+    "base": "@lobby-line-style",
+    "indent": "0"
+  },
+  "@lobby-noindent-line-divider-widget-style": {
+    "base": "@lobby-line-divider-widget-style",
+    "line": "@lobby-line-noindent-style"
+  },
+  "@lobby-noindent-line-divider-pff-widget-style": {
+    "base": "@lobby-line-divider-widget-style",
+    "color": "@lobby-default-pff-background-color",
+    "line": "@lobby-line-noindent-style"
+  },
+  "@lobby-noindent-line-divider-vegas-widget-style": {
+    "base": "@lobby-noindent-line-divider-vegas-pff-widget-style"
+  },
+  "@lobby-noindent-line-divider-vegas-pff-widget-style": {
+    "base": "@lobby-line-divider-widget-style",
+    "color": "@lobby-vegas-pff-background-color",
+    "line": "@lobby-line-noindent-style"
+  },
+  "@lobby-line-divider-widget-style": {
+    "base": "@lobby-default-cell-style",
+    "color": "@lobby-default-divider-background-color",
+    "height": "2",
+    "line": "@lobby-line-style"
+  },
+  "@lobby-noline-divider-widget-style": {
+    "base": "@lobby-line-divider-widget-style",
+    "height": "10",
+    "hidden": "true"
+  },
+  "@poker-lobby-noline-divider-widget-style": {
+    "color": "@lobby-default-divider-background-color",
+    "hidden": "false",
+    "mainLayout": {
+      "height": "25dp"
+    }
+  },
+  "@lobby-line-divider-pff-widget-style": {
+    "base": "@lobby-noline-divider-pff-widget-style"
+  },
+  "@lobby-line-divider-vegas-pff-widget-style": {
+    "base": "@lobby-noline-divider-vegas-pff-widget-style"
+  },
+  "@lobby-noline-divider-pff-widget-style": {
+    "base": "@lobby-noline-divider-widget-style",
+    "color": "@lobby-default-pff-background-color",
+    "hidden": "false"
+  },
+  "@lobby-noline-divider-vegas-pff-widget-style": {
+    "base": "@lobby-noline-divider-widget-style",
+    "color": "@lobby-vegas-pff-background-color",
+    "hidden": "false"
+  },
+  "@cashier-default-bgnd-color": "@lobby-default-bgnd-image-color",
+  "@cashier-default-hdr-style": {
+    "base": "@burger-default-hdr-style"
+  },
+  "@cashier-selector-wgt-style": {
+    "base": "@burger-icon-wgt-style",
+    "btn-currency": "@cashier-selector-currency-btn-style",
+    "lbl-currency": "@cashier-selector-currency-lbl-style"
+  },
+  "@cashier-balanceReduced-wgt-style": {
+    "base": "@burger-icon-wgt-style",
+    "height": "50",
+    "bgnd": "#90FFFFFF",
+    "lbl-balance": "@cashier-balanceReduced-balance-lbl-style",
+    "lbl-title": "@cashier-balanceReduced-title-lbl-style"
+  },
+  "@cashier-balanceSecondary-wgt-style": {
+    "base": "@burger-icon-wgt-style",
+    "height": "70",
+    "chevron": "&ic_chevron_green",
+    "lbl-value": "@cashier-balanceSecondary-value-lbl-style",
+    "lbl-title": "@cashier-balanceSecondary-title-lbl-style"
+  },
+  "@cashier-deposit-wgt-style": {
+    "base": "@burger-icon-wgt-style",
+    "height": "170",
+    "btn-deposit": "@cashier-deposit-deposit-btn-style",
+    "btn-withdraw": "@cashier-withdraw-withdraw-btn-style"
+  },
+  "@cashier-deposit-deposit-btn-style": {
+    "base": "@navbar-signUp-btn-style",
+    "bgnd": "&btn_generic_primary_normal",
+    "bgnd-pressed": "&btn_generic_primary_pressed",
+    "font": "@default-font-bold",
+    "fontSize": "@default-font-size-extra-large",
+    "resizePadding": "6",
+    "padding": "0"
+  },
+  "@cashier-withdraw-withdraw-btn-style": {
+    "base": "@navbar-signUp-btn-style",
+    "bgnd": "&btn_generic_secondary_normal",
+    "bgnd-pressed": "&btn_generic_secondary_pressed",
+    "color": "@default-call2action-color",
+    "fontSize": "@default-font-size-xtra",
+    "resizePadding": "6",
+    "padding": "2"
+  },
+  "@cashier-selector-currency-btn-style": {
+    "base": "@cashier-withdraw-withdraw-btn-style",
+    "fontSize": "@default-font-size-medium"
+  },
+  "@cashier-balanceReduced-title-lbl-style": {
+    "base": "@lobby-default-lbl-style",
+    "color": "#737373",
+    "fontSize": "@default-font-size-system"
+  },
+  "@cashier-balanceReduced-balance-lbl-style": {
+    "base": "@lobby-default-lbl-style",
+    "fontSize": "@default-font-size-xtra-large"
+  },
+  "@cashier-selector-currency-lbl-style": {
+    "base": "@lobby-default-lbl-style",
+    "color": "#737373",
+    "fontSize": "@default-font-size-medium"
+  },
+  "@cashier-balance-title-lbl-style": {
+    "base": "@lobby-default-lbl-style",
+    "color": "#737373",
+    "fontSize": "@default-font-size-xtra"
+  },
+  "@cashier-balance-balance-lbl-style": {
+    "base": "@lobby-default-lbl-style",
+    "color": "@burger-default-color",
+    "fontSize": "@default-font-size-xxl"
+  },
+  "@cashier-balance-inPlay-lbl-style": {
+    "base": "@lobby-default-lbl-style",
+    "color": "#A3A3A3",
+    "fontSize": "@default-font-size-medium"
+  },
+  "@cashier-balanceSecondary-title-lbl-style": {
+    "base": "@lobby-default-lbl-style",
+    "color": "#737373",
+    "fontSize": "@default-font-size-medium"
+  },
+  "@cashier-balanceSecondary-value-lbl-style": {
+    "base": "@lobby-default-lbl-style",
+    "color": "@burger-default-color",
+    "fontSize": "@default-font-size-large"
+  },
+  "@cashier-lineDivider-wgt-bothIndent-style": {
+    "base": "@default-cell-style",
+    "color": "@burger-default-cell-bgnd-style",
+    "height": "@default-hairline-width",
+    "line": "@cashier-line-both-indent-style"
+  },
+  "@cashier-line-both-indent-style": {
+    "base": "@burger-line-style",
+    "indent": "0 12 0 12"
+  },
+  "@account-title-default-color": "@default-color-white",
+  "@account-big-header-style": {},
+  "@account-multiline-cell-title-style": {
+    "base": "@lobby-category-name-style",
+    "fontSize": "@default-font-size",
+    "color": "@account-title-color"
+  },
+  "@account-multiline-cell-detail-style": {
+    "margin": "6 0 0 0",
+    "base": "@lobby-category-name-style",
+    "fontSize": "@default-font-size-medium",
+    "color": "@lobby-secondary-font-color"
+  },
+  "@account-multiline-cell-style": {
+    "base": "@default-cell-style",
+    "mainLayout": {
+      "base": "@default-cell-mainLayout-style",
+      "bgnd": "@account-detail-bgnd-color",
+      "padding": "@account-detail-cell-padding"
+    },
+    "title": "@account-multiline-cell-title-style",
+    "detail": "@account-multiline-cell-detail-style"
+  },
+  "@account-detail-cell-style": {
+    "base": "@default-detail-cell-style",
+    "icon": {
+      "tint": "@account-icon-color"
+    }
+  },
+  "@account-line-indent-style": {
+    "base": "@burger-line-style",
+    "color": "#525252",
+    "indent": "@default-divider-indent"
+  },
+  "@account-detail-divider-widget-style": {
+    "bgnd": "@account-detail-bgnd-color",
+    "height": "16"
+  },
+  "@account-header-with-title-style": {
+    "base": "@burger-default-hdr-style",
+    "title": "@account-title-for-header-style"
+  },
+  "@account-plain-header-style": {
+    "base": "@cashier-default-hdr-style"
+  },
+  "@account-no-header-style": {
+    "base": "@cashier-default-hdr-style",
+    "height": "0"
+  },
+  "@account-default-header-style": {
+    "base": "@burger-default-hdr-style",
+    "title": {
+      "fontSize": "@default-font-size"
+    }
+  },
+  "@account-title-for-header-style": {
+    "base": "@lobby-category-name-style",
+    "fontSize": "@default-font-size",
+    "color": "@account-title-color"
+  },
+  "@seeall-title-for-header-vegas-style": {
+    "base": "@account-title-for-header-style",
+    "color": "@default-color-white"
+  },
+  "@account-top-cell-bgnd": "&account_header_6plus.jpg",
+  "@account-balances-top-cell-padding_tablet": "0 0 0 0",
+  "@account-balances-top-cell-padding_phone": "14 0 0 0",
+  "@account-balances-top-cell-padding": "@account-balances-top-cell-padding_{app.device}",
+  "@account-top-cell-icon-size_tablet": "100",
+  "@account-top-cell-icon-size_phone": "100",
+  "@account-top-cell-icon-size": "@account-top-cell-icon-size_{app.device}",
+  "@account-top-cell-title-margin_tablet": "0 0 16 0",
+  "@account-top-cell-title-margin_phone": "0 0 6 0",
+  "@account-top-cell-title-margin": "@account-top-cell-title-margin_{app.device}",
+  "@account-top-cell-icon-margin_tablet": "16 0 8 0",
+  "@account-top-cell-icon-margin_phone": "8 0 8 0",
+  "@account-top-cell-icon-margin": "@account-top-cell-icon-margin_{app.device}",
+  "@account-top-cell-icon-gap": "20",
+  "@account-top-cell-backgroundView-scaleType": "CENTER_CROP",
+  "@account-top-cell-style": {
+    "backgroundView": {
+      "uri-normal": "@account-top-cell-bgnd",
+      "scaleType": "@account-top-cell-backgroundView-scaleType"
+    },
+    "title": {
+      "base": "@account-top-cell-title-style",
+      "padding": "8 0 16 0"
+    },
+    "icon": "@account-top-cell-icon-style",
+    "iconOverlay": {
+      "uri-normal": "&avatar_overlay"
+    },
+    "btnAddAvatar": {
+      "size": {
+        "w": "32",
+        "h": "32"
+      },
+      "uri-normal": "&ic_add_circle"
+    }
+  },
+  "@account-top-cell-icon-style": {
+    "base": "@burger-top-cell-icon-style",
+    "uri-normal": "&profile_default_icon",
+    "size": {
+      "w": "@account-top-cell-icon-size",
+      "h": "@account-top-cell-icon-size"
+    }
+  },
+  "@account-top-cell-vertical-none-style": {
+    "base": "@burger-top-cell-vertical-none-style",
+    "gap-inside": "35"
+  },
+  "@account-top-cell-title-style": {
+    "base": "@burger-top-cell-title-style",
+    "fontSize": "@default-font-size-large"
+  },
+  "@account-top-cell-vertical-bronze-style": {
+    "base": "@burger-top-cell-vertical-bronze-style",
+    "gap-inside": "35"
+  },
+  "@account-top-cell-vertical-chrome-style": {
+    "base": "@burger-top-cell-vertical-chrome-style",
+    "gap-inside": "35"
+  },
+  "@account-top-cell-vertical-gold-style": {
+    "base": "@burger-top-cell-vertical-gold-style",
+    "gap-inside": "35"
+  },
+  "@account-top-cell-vertical-silver-style": {
+    "base": "@burger-top-cell-vertical-silver-style",
+    "gap-inside": "35"
+  },
+  "@account-top-cell-vertical-platinum-style": {
+    "base": "@burger-top-cell-vertical-platinum-style",
+    "gap-inside": "35"
+  },
+  "@account-top-cell-vertical-supernova-style": {
+    "base": "@burger-top-cell-vertical-supernova-style",
+    "gap-inside": "35"
+  },
+  "@account-balances-top-cell-style": {
+    "baseLayout": {
+      "padding": "@account-balances-top-cell-padding"
+    },
+    "backgroundView": {
+      "uri-normal": {
+        "_KEY_": "{player.theme}",
+        "darkTheme": "@lobby_tile_background",
+        "*": "@default-color-white"
+      }
+    },
+    "icon": {
+      "base": "@account-top-cell-icon-style",
+      "margin": "16dp 0dp 16dp 0dp"
+    },
+    "iconOverlay": {
+      "uri-normal": "&avatar_overlay",
+      "margin": "14dp 0dp 14dp 0dp"
+    },
+    "btnAddAvatar": {
+      "size": {
+        "w": "32",
+        "h": "32"
+      },
+      "uri-normal": "&ic_add_circle"
+    },
+    "back": {
+      "size": {
+        "w": "48dp",
+        "h": "48dp"
+      },
+      "uri-normal": "&ic_arrow_forward",
+      "tint": "@default-color-black",
+      "padding": "12dp",
+      "bgnd": "#00000000",
+      "bgnd-pressed": "#c5c5c5",
+      "bgnd-ripple-uri": "&ripple_outside_bounds"
+    }
+  },
+  "@account-top-cell-title-gray-style": {
+    "base": "@account-top-cell-title-style",
+    "color": "@text_input_input_color",
+    "font": "@default-font",
+    "fontSize": "16"
+  },
+  "@account-top-cell-username-title-style": {
+    "base": "@account-top-cell-title-gray-style",
+    "color": {
+      "_KEY_": "{player.theme}",
+      "darkTheme": "#BBBBBB",
+      "*": "#555555"
+    },
+    "fontSize": "20",
+    "textStyle": "bold"
+  },
+  "@auxburger-balance-lbl-style": {
+    "font": "@default-font-bold",
+    "fontSize": "20",
+    "textStyle": "bold",
+    "color": "@text_input_input_color"
+  },
+  "@pkr-balance-lbl-style": {
+    "base": "@auxburger-balance-lbl-style",
+    "fontSize": "23",
+    "textStyle": "bold",
+    "color": "@default-color-black"
+  },
+  "@pkr-account-card-widget-balance-style": {
+    "base": "@account-top-cell-title-style",
+    "color": "@default-call2action-color",
+    "fontSize": "16"
+  },
+  "@account-deposit-grid-item-style": {
+    "base": "@base-action-pill-button",
+    "font": "@default-font",
+    "fontSize": "@default-font-size-xtra-large",
+    "fontSize-min": "@default-font-size-medium",
+    "textAllCaps": "false",
+    "padding": "3 6",
+    "size": {
+      "w": "0dp",
+      "h": "48dp"
+    },
+    "layout-gravity": "center",
+    "horizontal-gravity": "center",
+    "vertical-gravity": "center",
+    "margin": "8dp"
+  },
+  "@account-countDown-btn-style": {
+    "base": "@cashier-withdraw-withdraw-btn-style",
+    "bgnd": "&btn_menu",
+    "fontSize": "@default-font-size-medium-small"
+  },
+  "@account-reloadChips-btn-style": {
+    "base": "@navbar-signUp-btn-style",
+    "bgnd": "&btn_menu_green_rounded",
+    "padding": "4",
+    "fontSize": "@default-font-size-small"
+  },
+  "@account-leaderboard-btn-style": {
+    "bgnd": "&btn_menu",
+    "color": "@default-call2action-color",
+    "color-pressed": "@default-color-white",
+    "padding": "4",
+    "fontSize": "@menu-btn-font-size"
+  },
+  "@navbar-signUp-btn-style": {
+    "color": "@default-color-white",
+    "color-pressed": "@default-color-white",
+    "color-disabled": "@default-color-white-60-alpha",
+    "font": "@default-font-medium",
+    "fontSize": "@default-font-size-system",
+    "padding": "3 0 0 0",
+    "bgnd": "&btn_login"
+  },
+  "@navbar-cashier-button-style": {
+    "base": "@navbar-signUp-btn-style",
+    "uri-normal": "&ic_cashier_normal",
+    "uri-pressed": "&ic_cashier_pressed",
+    "color-pressed": "@default-color-black",
+    "padding": "3 0 0"
+  },
+  "@feedback-description-wgt-style": {
+    "title": "@feedback-description-lbl-style",
+    "bgnd": "@default-color-transparent",
+    "height": "60",
+    "padding": "0 10 10 10"
+  },
+  "@feedback-description-lbl-style": {
+    "base": "@label",
+    "fontSize": "@default-font-size-large",
+    "color": "#7e7e7e"
+  },
+  "@feedback-default-cell-style": {
+    "base": "@burger-icon-wgt-style",
+    "detail": "@default-cell-detail-style"
+  },
+  "@feedback-default-header-style": {
+    "height": "@burger-default-header-height"
+  },
+  "@more-default-cell-style": {
+    "base": "@default-icon-wgt-style",
+    "detail": "@default-cell-detail-style"
+  },
+  "@timer-style": {
+    "mainLayout": {
+      "bgnd": "@starsDark-color"
+    },
+    "title": {
+      "color": "@default-color-white",
+      "font": "@default-font",
+      "fontSize": "@default-font-size-small"
+    }
+  },
+  "@signup-suggestions-cell-style": {
+    "bgnd": "#00ffffff",
+    "bgnd-pressed": "#80ffffff",
+    "title": "@signup-suggestions-cell-title-style"
+  },
+  "@signup-suggestions-cell-title-style": {
+    "base": "@label",
+    "fontSize": "@table-cell-default-font-size",
+    "color": "@default-color-white"
+  },
+  "@more-logout-cell-style": {
+    "base": "@logout-icon-wgt-style",
+    "detail": "@burger-default-cell-detail-style"
+  },
+  "@settings-cell-style": {
+    "base": "@settings-icon-wgt-style"
+  },
+  "@settings-cell-bold-style": {
+    "base": "@settings-icon-wgt-style",
+    "title": {
+      "base": "@default-cell-title-style",
+      "textStyle": "bold"
+    }
+  },
+  "@settings-cell-icn-up-style": {
+    "base": "@settings-cell-bold-style",
+    "detail": {
+      "drawableEnd": "&ic_chevron_up"
+    }
+  },
+  "@settings-cell-icn-down-style": {
+    "base": "@settings-cell-bold-style",
+    "detail": {
+      "drawableEnd": "&ic_chevron_down"
+    }
+  },
+  "@settings-checked-cell-style": {
+    "base": "@settings-cell-style",
+    "check": {
+      "uri-normal": "&ic_tick_themed",
+      "size": {
+        "w": "40dp",
+        "h": "40dp"
+      }
+    }
+  },
+  "@more-default-header-style": {
+    "height": "@burger-default-header-height",
+    "bgnd": "@burger-default-bgnd-color"
+  },
+  "@search-no-result-style": {
+    "title": "@widget-icons-title-style",
+    "bgnd": "@burger-default-bgnd-color"
+  },
+  "@search-default-cell-style": {
+    "base": "@burger-icon-wgt-style",
+    "detail": "@burger-default-cell-detail-style"
+  },
+  "@search-default-header-style": {
+    "base": "@burger-default-hdr-style",
+    "title": "@account-title-for-header-style",
+    "height": "35"
+  },
+  "@search-icons-widget-style16x9": {
+    "base": "@lobby-icons-widget-style",
+    "collection": "@widget-icons-collection-style16x9",
+    "icon": "@lobby-icons-item-widget-style16x9",
+    "height": "116"
+  },
+  "@game-default-header-style": {
+    "base": "@burger-default-hdr-style"
+  },
+  "@game-plain-header-style": {
+    "base": "@game-default-header-style",
+    "height": "0"
+  },
+  "@game-icon-detail-session-summary-cell-style": {
+    "base": "@default-icon-detail-cell-style",
+    "icon": {
+      "base": "@default-cell-icon-style",
+      "padding": "7"
+    }
+  },
+  "@game-icon-detail-cell-style": {
+    "base": "@default-icon-detail-cell-style",
+    "icon": "@default-cell-icon-style"
+  },
+  "@game-default-footer-style": {
+    "base": "@burger-default-footer-style"
+  },
+  "@seeall-style": {
+    "bgnd": "@lobby-default-background-color"
+  },
+  "@seeall-pff-style": {
+    "bgnd": "@lobby-default-pff-background-color"
+  },
+  "@seeall-header-style": {
+    "base": "@burger-default-hdr-style",
+    "title": "@account-title-for-header-style",
+    "height": "35",
+    "bgnd": "@default-color-transparent"
+  },
+  "@seeall-header-vegas-style": {
+    "base": "@seeall-header-style",
+    "title": "@seeall-title-for-header-vegas-style"
+  },
+  "@seeall-slots-detail-style": {
+    "base": "@lobby-category-game-name-style",
+    "padding": "1 10 5 10",
+    "fontSize": "@default-font-size-small",
+    "color": "#848484"
+  },
+  "@seeall-slots-detail-value-style": {
+    "base": "@seeall-slots-detail-style",
+    "color": "@lobby-default-font-color",
+    "fontSize": "@default-font-size-small"
+  },
+  "@seeall-slots-title-style": {
+    "base": "@widget-icons-title-style",
+    "fontSize": "@default-font-size-medium"
+  },
+  "@seeall-icon-jackpot-style": {
+    "base": "@lobby-icon-jackpot-style",
+    "dy": "11"
+  },
+  "@seeall-slots-widget-style": {
+    "detail": "@seeall-slots-detail-style",
+    "detailValue": "@seeall-slots-detail-value-style",
+    "title": "@seeall-slots-title-style",
+    "bgnd": "@default-color-transparent",
+    "height": "82",
+    "jackpot": "@seeall-icon-jackpot-style",
+    "icon": "@seeall-default-icon-style",
+    "uri-bg": "&ic_shadow",
+    "bgndPadding": "10"
+  },
+  "@seeall-table-games-widget-style": {
+    "base": "@seeall-slots-widget-style",
+    "icon": "@seeall-default-icon-style"
+  },
+  "@seeall-video-poker-widget-style": {
+    "base": "@seeall-slots-widget-style",
+    "icon": "@seeall-default-icon-style"
+  },
+  "@seeall-default-icon-style": {
+    "base": "@lobby-icons-item-widget-style",
+    "padding": "0",
+    "size": {
+      "w": "124",
+      "h": "72"
+    }
+  },
+  "@seeall-live-dealer-size-w_tablet": "128",
+  "@seeall-live-dealer-size-w_phone": "128",
+  "@seeall-live-dealer-size-w": "@seeall-live-dealer-size-w_{app.device}",
+  "@seeall-live-dealer-size-h_tablet": "128",
+  "@seeall-live-dealer-size-h_phone": "128",
+  "@seeall-live-dealer-size-h": "@seeall-live-dealer-size-h_{app.device}",
+  "@seeall-live-dealer-height_tablet": "136",
+  "@seeall-live-dealer-height_phone": "136",
+  "@seeall-live-dealer-height": "@seeall-live-dealer-height_{app.device}",
+  "@seeall-live-dealer-widget-style": {
+    "base": "@seeall-slots-widget-style",
+    "ar": "1",
+    "icon": "@seeall-live-dealer-icon-style",
+    "size": {
+      "w": "@seeall-live-dealer-size-w",
+      "h": "@seeall-live-dealer-size-h"
+    },
+    "uri-bg": "&ic_shadow",
+    "bgndPadding": "10",
+    "height": "@seeall-live-dealer-height"
+  },
+  "@seeall-live-dealer-title-style": {
+    "base": "@seeall-slots-title-style"
+  },
+  "@seeall-live-dealer-icon-size-w_tablet": "124",
+  "@seeall-live-dealer-icon-size-w_phone": "124",
+  "@seeall-live-dealer-icon-size-w": "@seeall-live-dealer-icon-size-w_{app.device}",
+  "@seeall-live-dealer-icon-size-h_tablet": "124",
+  "@seeall-live-dealer-icon-size-h_phone": "124",
+  "@seeall-live-dealer-icon-size-h": "@seeall-live-dealer-icon-size-h_{app.device}",
+  "@seeall-live-dealer-icon-size-game-w_tablet": "124",
+  "@seeall-live-dealer-icon-size-game-w_phone": "124",
+  "@seeall-live-dealer-icon-size-game-w": "@seeall-live-dealer-icon-size-game-w_{app.device}",
+  "@seeall-live-dealer-icon-size-game-h_tablet": "99",
+  "@seeall-live-dealer-icon-size-game-h_phone": "99",
+  "@seeall-live-dealer-icon-size-game-h": "@seeall-live-dealer-icon-size-game-h_{app.device}",
+  "@seeall-live-dealer-icon-size-label-w_tablet": "124",
+  "@seeall-live-dealer-icon-size-label-w_phone": "124",
+  "@seeall-live-dealer-icon-size-label-w": "@seeall-live-dealer-icon-size-label-w_{app.device}",
+  "@seeall-live-dealer-icon-style": {
+    "base": "@lobby-icons-item-widget-style",
+    "title": "@seeall-live-dealer-title-style",
+    "padding": "0",
+    "size": {
+      "w": "@seeall-live-dealer-icon-size-w",
+      "h": "@seeall-live-dealer-icon-size-h"
+    },
+    "size-game": {
+      "w": "@seeall-live-dealer-icon-size-game-w",
+      "h": "@seeall-live-dealer-icon-size-game-h"
+    },
+    "size-label": {
+      "w": "@seeall-live-dealer-icon-size-label-w",
+      "h": "25"
+    },
+    "padding-label": "3 10 0 5",
+    "uri-label": "&ic_dealer_base"
+  },
+  "@seeall-default-icon-album-style": {
+    "base": "@seeall-default-icon-style",
+    "size": {
+      "w": "124",
+      "h": "124"
+    }
+  },
+  "@seeall-slots-detail-album-style": {
+    "base": "@lobby-category-game-name-style",
+    "fontSize": "@default-font-size-small",
+    "color": "#848484"
+  },
+  "@seeall-detailLbl-album-style": {
+    "base": "@seeall-slots-detail-album-style",
+    "fontSize": "@default-font-size-medium",
+    "color": "#7e7e7e"
+  },
+  "@seeall-detailValueLbl-album-style": {
+    "base": "@seeall-slots-detail-album-style",
+    "fontSize": "@default-font-size-medium",
+    "color": "@lobby-default-font-color"
+  },
+  "@seeall-description-album-style": {
+    "base": "@seeall-slots-detail-album-style",
+    "fontSize": "@default-font-size-medium-small"
+  },
+  "@seeall-itemsLbl-album-style": {
+    "base": "@seeall-detailValueLbl-album-style",
+    "fontSize": "@default-font-size-medium"
+  },
+  "@seeall-detail-album-style": {
+    "base": "@seeall-slots-detail-style",
+    "padding": "1 10 5 10"
+  },
+  "@seeall-slots-album-widget-style": {
+    "base": "@seeall-slots-widget-style",
+    "ar": "1",
+    "icon": "@seeall-default-icon-album-style",
+    "detailLbl": "@seeall-detailLbl-album-style",
+    "detailValueLbl": "@seeall-detailValueLbl-album-style",
+    "itemsLbl": "@seeall-itemsLbl-album-style",
+    "descriptionLbl": "@seeall-description-album-style",
+    "height": "133",
+    "detail": "@seeall-detail-album-style"
+  },
+  "@seeall-table-games-album-widget-style": {
+    "base": "@seeall-slots-album-widget-style"
+  },
+  "@seeall-video-poker-album-widget-style": {
+    "base": "@seeall-slots-album-widget-style"
+  },
+  "@detailed-game-style": {
+    "bgnd": "@lobby-default-background-color"
+  },
+  "@detailed-game-header-style": {
+    "base": "@burger-default-hdr-style",
+    "height": "0"
+  },
+  "@detailed-line-style": {
+    "base": "@burger-line-style",
+    "indent": "@default-divider-indent"
+  },
+  "@detailed-game-divider-style": {
+    "base": "@burger-line-divider-widget-style"
+  },
+  "@detailed-game-indent-divider-style": {
+    "base": "@detailed-game-divider-style",
+    "color": "@default-color-white",
+    "line": "@detailed-line-style"
+  },
+  "@detailed-default-icon-style": {
+    "base": "@lobby-icons-item-widget-style",
+    "padding": "0",
+    "size": {
+      "w": "75",
+      "h": "75"
+    }
+  },
+  "@detailed-game-description-style": {
+    "base": "@lobby-category-game-name-style",
+    "fontSize": "@default-font-size-medium",
+    "color": "#7e7e7e"
+  },
+  "@detailed-game-title-style": {
+    "base": "@lobby-category-game-name-style",
+    "fontSize": "@default-font-size-large",
+    "color": "@lobby-default-font-color"
+  },
+  "@detailed-game-detail-top-style": {
+    "base": "@lobby-category-game-name-style",
+    "fontSize": "@default-font-size-medium",
+    "color": "#7e7e7e"
+  },
+  "@detailed-game-detail-value-top-style": {
+    "base": "@lobby-category-game-name-style",
+    "fontSize": "@default-font-size-medium",
+    "color": "#7e7e7e"
+  },
+  "@detailed-game-top-widget-style": {
+    "base": "@seeall-slots-widget-style",
+    "ar": "1",
+    "detail": "@detailed-game-detail-top-style",
+    "detailValue": "@detailed-game-detail-value-top-style",
+    "icon": "@detailed-default-icon-style",
+    "title": "@detailed-game-title-style",
+    "description": "@detailed-game-description-style",
+    "height": "105",
+    "bgnd": "@default-color-white"
+  },
+  "@detailed-game-detail-style": {
+    "base": "@lobby-category-game-name-style",
+    "fontSize": "@default-font-size-medium",
+    "color": "#7e7e7e"
+  },
+  "@detailed-game-detail-value-style": {
+    "base": "@lobby-category-game-name-style",
+    "fontSize": "@default-font-size-medium",
+    "color": "@lobby-default-font-color"
+  },
+  "@detailed-game-multilabels-widget-style": {
+    "base": "@default-cell-style",
+    "button": "@navbar-signUp-btn-style",
+    "detail": "@detailed-game-detail-style",
+    "detailValue": "@detailed-game-detail-value-style",
+    "height": "@table-cell-default-cell-height"
+  },
+  "@gameSummary-segmented-wgt-style": {
+    "base": "@default-cell-style",
+    "color": "@default-color-noti-bgnd-green",
+    "padding": "5 10",
+    "segment": "@gameSummary-segmented-sgt-style",
+    "height": "60"
+  },
+  "@gameSummary-segmented-sgt-style": {
+    "base": "@lobby-category-game-name-style",
+    "fontSize": "@default-font-size-large",
+    "color": "@default-color-noti-bgnd-green"
+  },
+  "@gameSummary-topCell-icon-style": {
+    "base": "@lobby-icons-item-widget-style",
+    "padding": "0"
+  },
+  "@gameSummary-topCell-wgt-style": {
+    "detail": "@seeall-slots-detail-style",
+    "detailValue": "@seeall-slots-detail-value-style",
+    "title": "@seeall-slots-title-style",
+    "bgnd": "@default-color-white",
+    "height": "115",
+    "jackpot": "@lobby-icon-jackpot-style",
+    "icon": "@gameSummary-topCell-icon-style"
+  },
+  "@login-default-fld-style": {
+    "base": "@lobby-category-game-name-style",
+    "fontSize": "@default-font-size-large",
+    "color": "@burger-default-color"
+  },
+  "@default-popUp-title-lbl-style": {
+    "base": "@lobby-category-game-name-style",
+    "fontSize": "@default-font-size-xtra-large",
+    "color": "@default-color-white"
+  },
+  "@login-login-button-style": {
+    "base": "@navbar-signUp-btn-style",
+    "uri-normal": "&ic_login_tall_normal",
+    "uri-pressed": "&ic_login_tall_pressed"
+  },
+  "@default-popUp-close-btn-style": {
+    "base": "@navbar-signUp-btn-style",
+    "uri-normal": "&ic_close_normal",
+    "uri-pressed": "&ic_close_pressed"
+  },
+  "@login-popUp-touchId-btn-style": {
+    "base": "@navbar-signUp-btn-style",
+    "uri-normal": "&ic_touch_id_normal",
+    "uri-pressed": "&ic_touch_id_pressed"
+  },
+  "@login-account-button-style": {
+    "base": "@cashier-withdraw-withdraw-btn-style"
+  },
+  "@login-forgot-button-style": {
+    "base": "@cashier-withdraw-withdraw-btn-style",
+    "color-pressed": "@default-call2action-pressed-color",
+    "fontSize": "@default-font-size-medium"
+  },
+  "@divider-grey-horizontal": {
+    "size": {
+      "h": "1"
+    },
+    "bgnd": "#AAAAAA"
+  },
+  "@login-hint-floating": {
+    "color": "#AAAAAA",
+    "color-pressed": "@default-call2action-pressed-color",
+    "margin": "0",
+    "fontSize": "@default-font-size-small"
+  },
+  "@login-text-input-base": {
+    "color": "#000000",
+    "color-hint": "#CCCCCC",
+    "font": "@default-font",
+    "fontSize": "16",
+    "padding-icon": "5",
+    "padding": "9 10 5 0",
+    "anim-hint": "@login-hint-floating"
+  },
+  "@dialog-size-width_phone": "280",
+  "@dialog-size-width_tablet": "500",
+  "@fullscreen-auth-style": {
+    "logoContainer": {
+      "bgnd": {
+        "_KEY_": "{app.shortlicense}",
+        "uspa": "@default-color-black",
+        "usnj": "@default-color-black",
+        "usmi": "@default-color-black",
+        "*": "@icon_layout_container_color"
+      },
+      "layout_constraintVertical_weight": "0.125f"
+    },
+    "closeButton": {
+      "uri-normal": {
+        "_KEY_": "{app.shortlicense}",
+        "uspa": "&ic_close_white_ripple",
+        "usnj": "&ic_close_white_ripple",
+        "usmi": "&ic_close_white_ripple",
+        "*": "&ic_close_dark_ripple"
+      },
+      "size": {
+        "w": "48dp",
+        "h": "48dp"
+      },
+      "tint": "@navbar-element-color"
+    },
+    "elementContainer": {
+      "bgnd": "@starsNeutral-color"
+    },
+    "appLogo": {
+      "uri-normal": {
+        "_KEY_": "{app.shortlicense}",
+        "uspa": "&{dyn.vip:app}logo_psc_compacted",
+        "usnj": "&{dyn.vip:app}logo_psc_compacted",
+        "usmi": "&{dyn.vip:app}logo_psc_compacted",
+        "*": "&{dyn.vip:app}navbar_logo_psc_compacted"
+      },
+      "margin": "4dp"
+    },
+    "textVersion": {
+      "base": "@default-version-font",
+      "color": "@navbar-element-color"
+    }
+  },
+  "@fullscreen-login-button-style": {
+    "base": "@base-action-pill-button",
+    "size": {
+      "w": "@fullscreen-login-central-guide-width_{app.device}",
+      "h": "50"
+    },
+    "margin": "16 16 0 16",
+    "textAllCaps": "false",
+    "font": "@default-font-medium",
+    "fontSize": "@default-font-size-button"
+  },
+  "@fullscreen-login-action-button-style": {
+    "color": "@default-call2action-color",
+    "color-pressed": "@default-call2action-pressed-color",
+    "textStyle": "bold",
+    "font": "@default-font",
+    "fontSize": "@default-font-size-large"
+  },
+  "@fullscreen-login-first-open-style": {
+    "base": "@fullscreen-login-style",
+    "createAccountButton": "@fullscreen-login-button-style",
+    "loginButton": {
+      "base": "@fullscreen-login-button-style",
+      "bgnd": "&btn_menu_green_frame_pill",
+      "color": "@default-call2action-color"
+    }
+  },
+  "@fingerprint-status-color": {
+    "_KEY_": "{player.theme}",
+    "darkTheme": "@default-color-white",
+    "*": "@starsDark-color"
+  },
+  "@fullscreen-auth-fingerprint-style": {
+    "fingerprintAuthMainLayout": {
+      "bgnd": "@lobby-default-background-color"
+    },
+    "guideline": {
+      "layout_constraintGuide_percent": "0.7"
+    },
+    "iconView": {
+      "uri-normal": "&ic_touch_id",
+      "margin": "16",
+      "size": {
+        "w": "wrap_content",
+        "h": "wrap_content"
+      }
+    },
+    "statusView": {
+      "margin": "16",
+      "font": "@default-font",
+      "fontSize": "@default-font-size",
+      "color": "@fingerprint-status-color",
+      "size": {
+        "w": "wrap_content",
+        "h": "wrap_content"
+      }
+    },
+    "cancel": {
+      "base": "@fullscreen-login-action-button-style",
+      "textAllCaps": "false"
+    },
+    "loginBadges": {
+      "padding": "0 0 8",
+      "uri-normal": "@trust-badges"
+    },
+    "disclaimerLayout": {
+      "horizontal-gravity": "center",
+      "vertical-gravity": "center",
+      "padding": "4"
+    },
+    "rgIcon": {
+      "size": {
+        "w": "20",
+        "h": "20"
+      },
+      "uri-normal": {
+        "_KEY_": "{app.shortlicense}",
+        "*": "&rg_18_flat",
+        "caon": "&rg_19_flat"
+      },
+      "margin": "2"
+    },
+    "disclaimer": {
+      "color": "@lobby-default-font-color",
+      "font": "@default-font",
+      "fontSize": "@default-font-size-medium-small",
+      "horizontal-gravity": "center"
+    }
+  },
+  "@post-login-popup-style": {
+    "plp_main_layout": {
+      "size": {
+        "w": "wrap_content",
+        "h": "wrap_content"
+      },
+      "margin": "10",
+      "bgnd": "@lobby-default-tile-color"
+    },
+    "plp_content_layout": {
+      "min-w": "360"
+    },
+    "plp_title": {
+      "margin": "10",
+      "font": "@default-font",
+      "fontSize": "@default-font-size-extra-large"
+    },
+    "plp_promo": {
+      "size": {
+        "w": "match_parent",
+        "h": "150"
+      },
+      "bgnd": "@lobby-default-tile-color"
+    },
+    "plp_username": {
+      "margin": "10",
+      "textStyle": "bold",
+      "font": "@default-font",
+      "fontSize": "@default-font-size-extra-large"
+    },
+    "plp_info": {
+      "margin": "10",
+      "font": "@default-font",
+      "fontSize": "@default-font-size-large"
+    },
+    "plp_btn_deposit": {
+      "padding": "0",
+      "margin": "10 10 0 10",
+      "color": "@default-color-white",
+      "font": "@default-font",
+      "fontSize": "@default-font-size-xtra-large",
+      "bgnd": "&btn_menu_green_rounded"
+    },
+    "plp_btn_cancel": {
+      "padding": "0",
+      "margin": "10",
+      "color": "@default-call2action-color",
+      "color-pressed": "@default-color-white",
+      "font": "@default-font",
+      "fontSize": "@default-font-size-xtra-large",
+      "bgnd": "&btn_menu"
+    },
+    "postLoginBadges": {
+      "padding": "0 0 8",
+      "uri-normal": "@trust-badges"
+    }
+  },
+  "@new-games-popup-style": {
+    "newGamesBadges": {
+      "padding": "0 0 8",
+      "uri-normal": "@trust-badges"
+    }
+  },
+  "@default-flt-style": {
+    "placeHolder": "@login-placeHolder-fld-style",
+    "floatingSelected": "@login-floatingSelected-lbl-style",
+    "floatingUnselected": "@login-floatingUnselected-lbl-style"
+  },
+  "@login-placeHolder-fld-style": {
+    "base": "@login-default-fld-style",
+    "color": "#868686"
+  },
+  "@login-floatingSelected-lbl-style": {
+    "color": "@default-call2action-pressed-color",
+    "font": "@default-font",
+    "fontSize": "@default-font-size-medium-small"
+  },
+  "@login-floatingUnselected-lbl-style": {
+    "base": "@login-floatingSelected-lbl-style",
+    "color": "#868686"
+  },
+  "@sign-up-country-wgt-style": {
+    "base": "@default-cell-style",
+    "imgTick": "&ic_tick_themed",
+    "gap": "15",
+    "rightGap": "15"
+  },
+  "@sign-up-game-header-style": {
+    "base": "@burger-default-hdr-style"
+  },
+  "@create-account-style": {
+    "mainLayout": {
+      "bgnd": "@lobby-default-background-color"
+    }
+  },
+  "@trust-badges": "&trust_badges_{player.sublicenseBadges}",
+  "@sign-up-style": {
+    "base": "@create-account-style",
+    "starsIdLayout": "@sign-up-fld-layout-style",
+    "starsId": {
+      "_KEY_": "{player.theme}",
+      "darkTheme": {
+        "base": "@sign-up-fld-style",
+        "color": "@default-color-white"
+      },
+      "*": "@sign-up-fld-style"
+    },
+    "passwordLayout": "@sign-up-password-layout-style",
+    "password": {
+      "_KEY_": "{player.theme}",
+      "darkTheme": {
+        "base": "@sign-up-fld-style",
+        "color": "@default-color-white"
+      },
+      "*": "@sign-up-fld-style"
+    },
+    "emailAddressLayout": "@sign-up-fld-layout-style",
+    "emailAddress": {
+      "_KEY_": "{player.theme}",
+      "darkTheme": {
+        "base": "@sign-up-fld-style",
+        "color": "@default-color-white"
+      },
+      "*": "@sign-up-fld-style"
+    },
+    "disclaimer": "@sign-up-tnc-lbl-style",
+    "verification": "@sign-up-desc-lbl-style",
+    "marketing": "@sign-up-desc-lbl-style",
+    "switchBgColor": "#BBBBBB",
+    "suggestionLayout": "@sign-up-suggestedInfo-lbl-style",
+    "suggestionTitle": "@sign-up-suggestionTitle-style",
+    "dividerBgnd": "@burger-default-line-divider-color",
+    "showPasswordLbl": "@seeall-slots-detail-value-style",
+    "country": "@sign-up-country-btn-style",
+    "countryTitle": "@sign-up-country-lbl-style",
+    "countryName": "@sign-up-countryValue-lbl-style",
+    "countryChevron": {
+      "tint": "@account-icon-color"
+    },
+    "province": "@sign-up-province-btn-style",
+    "provinceLabel": "@sign-up-country-lbl-style",
+    "provinceName": "@sign-up-countryValue-lbl-style",
+    "provinceChevron": {
+      "tint": "@account-icon-color"
+    },
+    "provinceHint": {
+      "fontSize": "@default-font-size-medium-large",
+      "margin": "8 0 0 0",
+      "color": "@starsGrey-color"
+    },
+    "stateLayout": {
+      "base": "@sign-up-fld-layout-style",
+      "size": {
+        "h": "80"
+      }
+    },
+    "stateLabel": "@sign-up-country-lbl-style",
+    "stateName": "@sign-up-countryValue-lbl-style",
+    "signUp": "@create-account-btn-style",
+    "fieldWgtBgnd": "@default-color-white",
+    "textFloating": {
+      "color-pressed": "@default-call2action-pressed-color"
+    },
+    "signUpBadges": {
+      "padding": "0 0 8",
+      "uri-normal": "@trust-badges"
+    }
+  },
+  "@bank_id_button_width_tablet": "300",
+  "@bank_id_button_width_phone": "0",
+  "@bank-id-sign-up-style": {
+    "mainLayout": {
+      "bgnd": "@lobby-default-background-color"
+    },
+    "btnSignUpWithBankId": {
+      "text": "TXTCLI_Signup_with_BankID",
+      "bgnd": "&btn_menu_green_bgnd_pill",
+      "color": "@default-color-white",
+      "textAllCaps": "false",
+      "margin": "32 16 0 16",
+      "size": {
+        "w": "@bank_id_button_width_{app.device}",
+        "h": "wrap_content"
+      }
+    },
+    "btnContinueWithoutBankId": {
+      "text": "TXTCLI_Continue_without_BankID",
+      "bgnd": "&btn_menu_transparent_bgnd_pill",
+      "color": "@default-call2action-color",
+      "color-pressed": "@default-color-white",
+      "textAllCaps": "false",
+      "margin": "16 16 0 16",
+      "size": {
+        "w": "@bank_id_button_width_{app.device}",
+        "h": "wrap_content"
+      }
+    },
+    "ivBankIdLogo": {
+      "size": {
+        "w": "wrap_content",
+        "h": "wrap_content"
+      },
+      "margin": "32 0 0 0",
+      "bgnd": "&logo_bank_id"
+    },
+    "tvDescription": {
+      "text": "TXTCLI_Sign_up_with_BankID_for_quick__ELL",
+      "size": {
+        "w": "wrap_content",
+        "h": "wrap_content"
+      },
+      "margin": "25",
+      "horizontal-gravity": "center"
+    },
+    "tvAlreadyHaveAccount": {
+      "text": "TXTCLI_Already_have_a_XXAccountBrandX_ELL",
+      "size": {
+        "w": "wrap_content",
+        "h": "wrap_content"
+      },
+      "margin": "32 0 0 0"
+    },
+    "tvLogin": {
+      "color": "@default-call2action-color",
+      "color-pressed": "@default-call2action-pressed-color",
+      "margin": "32 0 0 4"
+    }
+  },
+  "@gdpr_switch_text_size_phone_small": "14",
+  "@gdpr_switch_text_size_phone_medium": "14",
+  "@gdpr_switch_text_size_phone_large": "14",
+  "@gdpr_switch_text_size_tablet_small": "12",
+  "@gdpr_switch_text_size_tablet_medium": "12",
+  "@gdpr_switch_text_size_tablet_large": "16",
+  "@gdpr-style": {
+    "base": "@create-account-style",
+    "gdpr_title": {
+      "text": "TXTCLI_How_did_you_hear_about_PokerSt_ELL",
+      "color": {
+        "_KEY_": "{player.theme}",
+        "darkTheme": "@starsWhite-color",
+        "*": "@starsBlack-color"
+      },
+      "fontSize": "@default-font-size-xtra-large",
+      "textStyle": "bold",
+      "margin": "18"
+    },
+    "cvPlayMoneyInfo": {
+      "bgnd": "#0082FF",
+      "margin": "16 16 4 16",
+      "padding": "8",
+      "radius": "@casino-card-radius"
+    },
+    "tvInfo": {
+      "color": "@default-color-white",
+      "padding": "4 8 4 8"
+    },
+    "@gdpr_promo_code": {
+      "color": {
+        "_KEY_": "{player.theme}",
+        "darkTheme": "@starsWhite-color",
+        "*": "@starsBlack-color"
+      },
+      "font": "@default-font",
+      "fontSize": "16",
+      "margin": "0 20 0 16",
+      "lines": "1"
+    },
+    "gdpr_marketing": "@create-account-switch-style",
+    "gdpr_eula": "@create-account-switch-style",
+    "gdpr_privacy": "@create-account-switch-style",
+    "gdpr_game_rules": "@create-account-switch-style",
+    "gdpr_gaming_account": "@create-account-switch-style",
+    "gdpr_protection": {
+      "color": {
+        "_KEY_": "{player.theme}",
+        "darkTheme": "@starsWhite-color",
+        "*": "@starsBlack-color"
+      },
+      "padding": "8 16",
+      "font": "@default-font",
+      "fontSize": "@gdpr_switch_text_size_{app.device}_{app.screenSize}"
+    },
+    "gdpr_tap_to_learn": {
+      "padding": "0 16",
+      "font": "@default-font",
+      "fontSize": "@gdpr_switch_text_size_{app.device}_{app.screenSize}"
+    },
+    "gdpr_safer_gambling": {
+      "padding": "5 16",
+      "horizontal-gravity": "center",
+      "color": "@lobby-default-font-color",
+      "font": "@default-font",
+      "fontSize": "@gdpr_switch_text_size_{app.device}_{app.screenSize}"
+    },
+    "gdpr_safer_gambling_divider": "@divider-grey-horizontal",
+    "gdpr_select_all": {
+      "base": "@create-account-switch-style",
+      "horizontal-gravity": "end",
+      "vertical-gravity": "center",
+      "fontSize": "@default-font-size-xtra-large",
+      "textStyle": "bold"
+    },
+    "gdpr_done_button": "@create-account-btn-style",
+    "gdprBadges": {
+      "padding": "0 0 8",
+      "uri-normal": "@trust-badges"
+    }
+  },
+  "@create-account-switch-style": {
+    "fontSize": "@gdpr_switch_text_size_{app.device}_{app.screenSize}",
+    "padding": "8 16",
+    "vertical-gravity": "center",
+    "color": {
+      "_KEY_": "{player.theme}",
+      "darkTheme": "@starsWhite-color",
+      "*": "@starsBlack-color"
+    }
+  },
+  "@sign-up-suggestionTitle-style": {
+    "fontSize": "@default-font-size-small",
+    "color": "#FFFFFF"
+  },
+  "@sign-up-country-btn-style": {
+    "min-h": "40",
+    "margin": "0 16 0 16",
+    "bgnd": "@lobby-default-background-color",
+    "color-pressed": "@default-call2action-pressed-color"
+  },
+  "@sign-up-province-btn-style": {
+    "min-h": "40",
+    "margin": "0 16 0 16",
+    "bgnd": "@lobby-default-background-color",
+    "color-pressed": "@default-call2action-pressed-color"
+  },
+  "@sign-up-desc-lbl-style": {
+    "margin": "8 16 0 16",
+    "padding": "0 4 0 4",
+    "color": "#4E4E4E"
+  },
+  "@sign-up-tnc-lbl-style": {
+    "margin": "8 16 0 16",
+    "padding": "0 4 0 4",
+    "color": "#828282",
+    "link-color": "@default-call2action-color",
+    "fontSize": "@default-font-size-small-small"
+  },
+  "@sign-up-suggestedInfo-lbl-style": {
+    "bgnd": "@default-call2action-pressed-color"
+  },
+  "@create-account-btn-style": {
+    "base": "@fullscreen-login-button-style",
+    "margin": "16 16 8"
+  },
+  "@sign-up-larger-font-size": "18",
+  "@sign-up-country-lbl-fontSize_tablet": "@sign-up-larger-font-size",
+  "@sign-up-country-lbl-fontSize_phone": "@sign-up-larger-font-size",
+  "@sign-up-country-lbl-fontSize": "@sign-up-country-lbl-fontSize_{app.device}",
+  "@sign-up-country-lbl-style": {
+    "color": "#828282",
+    "font": "@default-font",
+    "fontSize": "@sign-up-country-lbl-fontSize",
+    "bgnd": "@lobby-default-background-color",
+    "margin": "0 8 0 0"
+  },
+  "@sign-up-countryValue-lbl-fontSize_tablet": "@default-font-size-xtra",
+  "@sign-up-countryValue-lbl-fontSize_phone": "@default-font-size-xtra",
+  "@sign-up-countryValue-lbl-fontSize": "@sign-up-countryValue-lbl-fontSize_{app.device}",
+  "@sign-up-floating-lbl-fontSize_tablet": "@default-font-size-medium-small",
+  "@sign-up-floating-lbl-fontSize_phone": "@default-font-size-medium-small",
+  "@sign-up-floating-lbl-fontSize": "@sign-up-floating-lbl-fontSize_{app.device}",
+  "@sign-up-countryValue-lbl-style": {
+    "color": {
+      "_KEY_": "{player.theme}",
+      "darkTheme": "@default-color-white",
+      "*": "@default-color-black"
+    },
+    "font": "@default-font",
+    "fontSize": "@sign-up-countryValue-lbl-fontSize",
+    "drawable-tint": "@account-icon-color"
+  },
+  "@sign-up-floatingSelected-lbl-style": {
+    "base": "@login-floatingSelected-lbl-style",
+    "fontSize": "@sign-up-floating-lbl-fontSize"
+  },
+  "@sign-up-floatingUnselected-lbl-style": {
+    "base": "@login-floatingUnselected-lbl-style",
+    "fontSize": "@sign-up-floating-lbl-fontSize"
+  },
+  "@sign-up-floating-error-lbl-style": {
+    "base": "@sign-up-floatingSelected-lbl-style",
+    "color": "#d5181f"
+  },
+  "@sign-up-placeHolder-error-fld-style": {
+    "base": "@login-default-fld-style",
+    "color": "#d5181f"
+  },
+  "@sign-up-flt-style": {
+    "placeHolder": "@login-placeHolder-fld-style",
+    "floatingSelected": "@sign-up-floatingSelected-lbl-style",
+    "floatingUnselected": "@sign-up-floatingUnselected-lbl-style",
+    "floatingError": "@sign-up-floating-error-lbl-style"
+  },
+  "@sign-up-fld-fontSize_tablet": "@sign-up-larger-font-size",
+  "@sign-up-fld-fontSize_phone": "@sign-up-larger-font-size",
+  "@sign-up-fld-fontSize": "@sign-up-fld-fontSize_{app.device}",
+  "@sign-up-fld-style": {
+    "font": "@default-font",
+    "fontSize": "@sign-up-fld-fontSize"
+  },
+  "@sign-up-green-lbl-style": {
+    "base": "@sign-up-fld-style",
+    "color": "@default-color-noti-bgnd-green"
+  },
+  "@sign-up-province-screen-style": {
+    "mainLayout": {
+      "bgnd": "@lobby-default-background-color"
+    },
+    "title": {
+      "margin": "8 0 0 0",
+      "padding": "8 16 0 16",
+      "color": "@lobby-default-font-color",
+      "font": "@default-font-bold",
+      "fontSize": "@default-font-size-large"
+    },
+    "description": {
+      "margin": "8 0 0 0",
+      "padding": "8 16 0 16",
+      "color": "@description-font-color",
+      "font": "@default-font",
+      "fontSize": "@default-font-size"
+    },
+    "list": "@sign-up-spinner-list-style",
+    "confirmButton": {
+      "base": "@fullscreen-login-button-style",
+      "margin": "16"
+    }
+  },
+  "@sign-up-country-item-style": {
+    "mainLayout": {
+      "padding": "10 16 10 16",
+      "bgnd": "@lobby-default-background-color",
+      "bgnd-pressed": "@default-call2action-pressed-color"
+    },
+    "title": "@sign-up-countryValue-lbl-style"
+  },
+  "@sign-up-province-item-style": {
+    "base": "@sign-up-country-item-style",
+    "check": {
+      "uri-normal": "&ic_check"
+    }
+  },
+  "@authentication-dialog-style": {
+    "titleLayout": {
+      "bgnd": "@default-color-black",
+      "padding": "8"
+    },
+    "textTitle": {
+      "color": "@default-color-white",
+      "font": "@default-font",
+      "fontSize": "@default-font-size-large"
+    },
+    "closeButton": {
+      "uri-normal": "&btn_close"
+    }
+  },
+  "@date-of-birth-style": {
+    "mainLayout": {
+      "bgnd": "@lobby-default-background-color"
+    },
+    "descLabel": {
+      "color": "@lobby-default-font-color",
+      "font": "@default-font",
+      "fontSize": "@default-font-size",
+      "margin": "10 10 0"
+    },
+    "loginButton": {
+      "base": "@fullscreen-login-button-style",
+      "size": {
+        "w": "@pin-login-button-width-{app.device}",
+        "h": "50dp"
+      },
+      "margin": "16dp 16dp 0dp 16dp"
+    },
+    "loginBadges": {
+      "padding": "0 0 8",
+      "uri-normal": "@trust-badges"
+    }
+  },
+  "@pin-style": {
+    "mainLayout": {
+      "bgnd": "@pam_screen_main_layout_bgnd"
+    },
+    "descLabel": {
+      "color": "@lobby-default-font-color",
+      "fontSize": "@default-font-size-xtra-large",
+      "margin": "25 16 0"
+    },
+    "stars_pin_digits_layout": {
+      "margin": "16 16 16 16"
+    },
+    "showButton": {
+      "margin": "10"
+    },
+    "loginButton": {
+      "base": "@fullscreen-login-button-style",
+      "size": {
+        "w": "@pin-login-button-width-{app.device}",
+        "h": "50dp"
+      },
+      "margin": "16dp 16dp 0dp 16dp"
+    },
+    "forgotPinButton": {
+      "color": "@lobby-default-font-color",
+      "font": "@default-font",
+      "fontSize": "17",
+      "margin": "22 10 0"
+    },
+    "loginBadges": {
+      "padding": "0 0 8",
+      "uri-normal": "@trust-badges"
+    }
+  },
+  "@rsa-popup-input-text": {
+    "font": "@default-font",
+    "fontSize": "22",
+    "color": "@default-color-black"
+  },
+  "@settings-switch-wgt-style": {
+    "base": "@menu-secondary-switch-cell-style"
+  },
+  "@settings-switch-active-leaderboards-style": {
+    "base": "@default-icon-wgt-style",
+    "subtitle": "@settings-description-lbl-style",
+    "icon": {
+      "base": "@default-cell-icon-style",
+      "hidden": "true"
+    }
+  },
+  "@settings-description-lbl-style": {
+    "base": "@feedback-description-lbl-style",
+    "fontSize": "@default-font-size-medium"
+  },
+  "@settings-description-wgt-style": {
+    "mainLayout": {
+      "padding": "@default-cell-padding"
+    },
+    "title": {
+      "font": "@default-font"
+    }
+  },
+  "@tabbar-style": {
+    "mainLayout": {
+      "size": {
+        "w": "wrap_content",
+        "h": "wrap_content"
+      },
+      "bgnd": "#00000000",
+      "bgnd-pressed": "#c5c5c5",
+      "bgnd-ripple-uri": "&ripple_outside_bounds"
+    },
+    "image": {
+      "size": {
+        "w": "wrap_content",
+        "h": "wrap_content"
+      },
+      "max-h": "30"
+    },
+    "label": {
+      "font": "@default-font",
+      "fontSize": "@default-font-size-small",
+      "textStyle": "bold",
+      "margin": "0 0 3 0"
+    },
+    "badge": {
+      "size": {
+        "w": "15",
+        "h": "wrap_content"
+      },
+      "margin": "0 0 0 -7"
+    }
+  },
+  "@revalidation-action-arrow": {
+    "margin": "5"
+  },
+  "@revalidation-action-layout": {
+    "bgnd": {
+      "_KEY_": "{player.theme}",
+      "darkTheme": "@default-color-dark-mode-gray",
+      "*": "@default-color-white"
+    }
+  },
+  "@revalidation-text-field": {
+    "color": "@lobby-default-font-color",
+    "font": "@default-font",
+    "fontSize": "16",
+    "padding": "10"
+  },
+  "@revalidation-style": {
+    "mainLayout": {
+      "bgnd": "@lobby-default-background-color"
+    },
+    "mainLbl": {
+      "font": "@default-font",
+      "fontSize": "@default-font-size-medium",
+      "color": "@lobby-default-font-color",
+      "margin": "10"
+    },
+    "secondaryLbl": {
+      "color": "@lobby-default-font-color",
+      "font": "@default-font",
+      "fontSize": "@default-font-size-system",
+      "margin": "10"
+    },
+    "smsText": "@revalidation-text-field",
+    "cardText": "@revalidation-text-field",
+    "questionsText": "@revalidation-text-field",
+    "smsBtn": "@revalidation-action-layout",
+    "cardBtn": "@revalidation-action-layout",
+    "questionsBtn": "@revalidation-action-layout",
+    "smsArrow": "@revalidation-action-arrow",
+    "cardArrow": "@revalidation-action-arrow",
+    "questionsArrow": "@revalidation-action-arrow",
+    "dividerTop": "@divider-grey-horizontal",
+    "dividerSms": "@divider-grey-horizontal",
+    "dividerCard": "@divider-grey-horizontal",
+    "dividerQuestions": "@divider-grey-horizontal"
+  },
+  "@revalidation-secondary-text-hint": {
+    "color": "#AAAAAA",
+    "color-pressed": "@default-call2action-pressed-color",
+    "font": "@default-font",
+    "fontSize": "@default-font-size-small"
+  },
+  "@revalidation-secondary-text": {
+    "bgnd": "@lobby-default-background-color",
+    "color": "@lobby-default-font-color",
+    "font": "@default-font",
+    "fontSize": "16",
+    "padding": "10",
+    "color-hint": "#CCCCCC",
+    "anim-hint": "@revalidation-secondary-text-hint"
+  },
+  "@revalidation-secondary-style": {
+    "mainLayout": {
+      "bgnd": "@lobby-default-background-color"
+    },
+    "mainLbl": {
+      "font": "@default-font",
+      "fontSize": "@default-font-size-medium",
+      "color": "@lobby-default-font-color",
+      "margin": "10"
+    },
+    "secondaryLbl": {
+      "font": "@default-font",
+      "fontSize": "@default-font-size-medium",
+      "color": "@lobby-default-font-color",
+      "margin": "10"
+    },
+    "secondaryInfo": {
+      "font": "@default-font",
+      "fontSize": "@default-font-size-medium",
+      "color": "@lobby-default-font-color",
+      "margin": "10"
+    },
+    "textField": "@revalidation-secondary-text",
+    "textField2": "@revalidation-secondary-text",
+    "actionBtn": {
+      "color": "@default-color-white",
+      "fontSize": "14",
+      "padding": "6",
+      "margin": "30 10 10 10",
+      "bgnd": "&btn_menu_green_rounded"
+    },
+    "dividerTop": "@divider-grey-horizontal",
+    "dividerCenter": "@divider-grey-horizontal",
+    "dividerBottom": "@divider-grey-horizontal"
+  },
+  "@navbar-layout-style": {
+    "size": {
+      "w": "match_parent",
+      "h": "@navbar_buttons_h"
+    }
+  },
+  "@navbar_subtitle_fontSize_phone": "8",
+  "@navbar_subtitle_fontSize_tablet": "10",
+  "@navbar-subtitle-style": {
+    "color": "@default-color-white",
+    "fontSize": "@navbar_subtitle_fontSize_{app.device}",
+    "lines": "1",
+    "margin": "0dp 0dp 2dp 0dp"
+  },
+  "@navbar-title-style": {
+    "navbar_textview": {
+      "color": "@default-color-white",
+      "ellipsize": "end",
+      "fontSize": "18",
+      "lines": "1"
+    },
+    "navbar_subtitle": "@navbar-subtitle-style"
+  },
+  "@navbar-lobby-segments-style": {
+    "tabLayout": {
+      "min-w": "240"
+    }
+  },
+  "@navbar-btn-image-style": {
+    "margin": "@navbar_btn_margin_{app.device}",
+    "size": {
+      "w": "@navbar_buttons_h_{app.device}",
+      "h": "match_parent"
+    }
+  },
+  "@navbar-btn-search-style": {
+    "vertical-gravity": "center",
+    "base": "@navbar-btn-image-style",
+    "uri-normal": "&ic_search_topbar_selector"
+  },
+  "@navbar-btn-ice-style": {
+    "vertical-gravity": "center",
+    "base": "@navbar-btn-image-style",
+    "uri-normal": "&ic_challanges_topbar_selector"
+  },
+  "@navbar-btn-badge-style": {
+    "badge_button_layout": "@navbar-btn-image-style",
+    "badge_badge": {
+      "uri-normal": "&badge_circle",
+      "size": {
+        "w": "15",
+        "h": "15"
+      },
+      "vertical-gravity": "center"
+    }
+  },
+  "@navbar-btn-challenges-style": {
+    "base": "@navbar-btn-image-style",
+    "uri-normal": "&ic_challenges_topbar_selector"
+  },
+  "@navbar-btn-mystars-style": {
+    "base": "@navbar-btn-badge-style",
+    "badge_button": {
+      "uri-normal": "&ic_mystars_topbar_selector"
+    }
+  },
+  "@navbar-btn-leaderboards-style": {
+    "base": "@navbar-btn-image-style",
+    "uri-normal": "&ic_leaderboard_topbar_selector"
+  },
+  "@navbar-btn-casinoraces-style": {
+    "base": "@navbar-btn-image-style",
+    "uri-normal": "&ic_casinoraces_topbar_selector"
+  },
+  "@navbar-btn-live-chat-style": {
+    "base": "@navbar-btn-badge-style",
+    "badge_button": {
+      "uri-normal": "&ic_chat_topbar_selector"
+    }
+  },
+  "@navbar-btn-account-style": {
+    "base": "@navbar-btn-image-style",
+    "uri-normal": "&ic_account_topbar_selector"
+  },
+  "@navbar-logo-width_tablet": "wrap_content",
+  "@navbar-logo-width_phone": {
+    "_KEY_": "{app.shortlicense}",
+    "uspa": "190",
+    "usmi": "190",
+    "*": "120"
+  },
+  "@navbar-logo-style": {
+    "base": "@navbar-btn-image-style",
+    "uri-normal": "@navbar_logo_{app.device}",
+    "size": {
+      "w": "@navbar-logo-width_{app.device}"
+    },
+    "margin": {
+      "_KEY_": "{app.hasLeftBurger}",
+      "1": "12 40 12 0",
+      "*": "12 0 12 0"
+    }
+  },
+  "@navbar-poker-logo-style": {
+    "base": "@navbar-logo-style",
+    "uri-normal": "&{dyn.vip:app}logo_poker_combined_odawa"
+  },
+  "@navbar-btn-login-min-w_phone": "65",
+  "@navbar-btn-login-min-w_tablet": "120",
+  "@navbar-btn-login-fontsize_phone": "12",
+  "@navbar-btn-login-fontsize_tablet": "16",
+  "@navbar-btn-login-fontsize_new_phone": "15",
+  "@navbar-btn-login-fontsize_new_tablet": "21",
+  "@navbar-btn-login-style": {
+    "padding": "0 5",
+    "font": "@default-font-bold",
+    "fontSize": "@navbar-btn-login-fontsize_{app.device}",
+    "color": "@default-color-white",
+    "min-w": "@navbar-btn-login-min-w_{app.device}",
+    "size": {
+      "h": "@navbar_buttons_h_{app.device}"
+    },
+    "bgnd": "&btn_menu_green_rounded",
+    "disableAnimation": "{static.license:CH}"
+  },
+  "@balance-text-color": {
+    "_KEY_": "{player.theme}",
+    "darkTheme": "@default-color-white",
+    "*": "@account-detail-color-lightTheme"
+  },
+  "@navbar-btn-new-balance-style": {
+    "navbar_textview": {
+      "height": "@navbar_buttons_h_{app.device}",
+      "padding": "0 2",
+      "font": "@default-font",
+      "fontSize": "@navbar-btn-login-fontsize_new_{app.device}",
+      "color": "@balance-text-color",
+      "color-pressed": "@starsGreen-color",
+      "bgnd": "&btn_menu_green_underline"
+    }
+  },
+  "@navbar-btn-balance-style": {
+    "navbar_textview": {
+      "height": "@navbar_buttons_h_{app.device}",
+      "min-w": "@navbar-btn-login-min-w_{app.device}",
+      "padding": "0 5",
+      "font": "@default-font",
+      "fontSize": "@navbar-btn-login-fontsize_{app.device}",
+      "color": "@default-color-white",
+      "color-pressed": "@default-color-black",
+      "bgnd": "&btn_menu_black_rounded"
+    }
+  },
+  "@panic-navbar-style": {
+    "vertical-gravity": "center",
+    "horizontal-gravity": "center",
+    "margin": "2"
+  },
+  "@panic-navbar-btn-style": {
+    "bgnd": "&ic_btn_24self_exclusion",
+    "margin": "2",
+    "size": {
+      "w": "@navbar_smaller_buttons_w_{app.device}",
+      "h": "@navbar_smaller_buttons_h_{app.device}"
+    }
+  },
+  "@panic-navbar-textview-style-tablet": {
+    "color": "@lobby-secondary-font-color",
+    "fontSize": "@font-size-medium-{app.device}",
+    "margin": "0 2",
+    "maxLines": "@navbar-text-maxLines-{app.device}",
+    "size": {
+      "w": "@navbar-text-w-{app.device}",
+      "h": "@navbar-text-h-{app.device}"
+    }
+  },
+  "@panic-navbar-textview-style": {
+    "base": "@panic-navbar-textview-style-tablet",
+    "max-h": "@navbar-text-max-h-{app.device}",
+    "max-w": "@navbar-text-max-w-{app.device}"
+  },
+  "@regulatory-badge": {
+    "color": "@default-color-white",
+    "fontSize": "@default-font-size-small",
+    "margin": "2 0",
+    "size": {
+      "h": "wrap_content"
+    }
+  },
+  "@regulatory-dk-limits": {
+    "base": "@regulatory-badge",
+    "bgnd": "&dk_reg_dga_logo_selector",
+    "margin": "2 3"
+  },
+  "@regulatory-dk-18logo": {
+    "base": "@regulatory-badge",
+    "bgnd": "&dk_reg_18_white_selector",
+    "margin": "2 3"
+  },
+  "@regulatory-link_margin_phone": "0 0 0.5 3",
+  "@regulatory-link_margin_tablet": "0 0 0.4 3",
+  "@regulatory-link-es_margin_phone": "0 10 0.5 0",
+  "@regulatory-link-es_margin_tablet": "0 10 0.4 0",
+  "@regulatory-link": {
+    "color": "@default-color-white",
+    "fontSize": "@regulatory_font_size_{app.screenSize}",
+    "font": "@default-font-bold",
+    "margin": "@regulatory-link_margin_{app.device}"
+  },
+  "@regulatory-logo-es": {
+    "base": "@regulatory-badge",
+    "bgnd": "&se_panic_icon"
+  },
+  "@regulatory-link-es-max-w_phone": "200",
+  "@regulatory-link-es-max-w_tablet": "500",
+  "@regulatory-link-es": {
+    "base": "@regulatory-link",
+    "max-w": "@regulatory-link-es-max-w_{app.device}",
+    "margin": "@regulatory-link-es_margin_{app.device}"
+  },
+  "@regulatory-link-caon-max-w_phone": "200",
+  "@regulatory-link-caon-max-w_tablet": "500",
+  "@regulatory-link-caon": {
+    "base": "@regulatory-link",
+    "max-w": "@regulatory-link-caon-max-w_{app.device}"
+  },
+  "@caon_regulatory_logo_size_phone": {
+    "w": "16dp",
+    "h": "16dp"
+  },
+  "@caon_regulatory_logo_size_tablet": {
+    "w": "20dp",
+    "h": "20dp"
+  },
+  "@caon_regulatory_font_size_phone": "@default-font-size-small",
+  "@caon_regulatory_font_size_tablet": "default-font-size-medium",
+  "@regulatory-session-caon-logo": {
+    "size": "@caon_regulatory_logo_size_{app.device}",
+    "bgnd": "&ic_info_normal",
+    "margin": "2 5"
+  },
+  "@regulatory-session-caon-text": {
+    "base": "@regulatory-link",
+    "color": "@default-color-white",
+    "font": "@default-font",
+    "margin": "0 2",
+    "fontSize": "@caon_regulatory_font_size_{app.device}"
+  },
+  "@regulatory-se-limits": {
+    "base": "@regulatory-badge",
+    "bgnd": "&se_reg_gamelimits_selector"
+  },
+  "@regulatory-se-pause": {
+    "base": "@regulatory-badge",
+    "bgnd": "&se_reg_pause_selector"
+  },
+  "@regulatory-se-test": {
+    "base": "@regulatory-badge",
+    "bgnd": "&se_reg_test_selector"
+  },
+  "@regulatory-se-panic": {
+    "base": "@regulatory-badge",
+    "bgnd": "&se_panic_selector"
+  },
+  "@nl_regulatory_logo_size_phone": {
+    "w": "16dp",
+    "h": "16dp"
+  },
+  "@nl_regulatory_logo_size_tablet": {
+    "w": "20dp",
+    "h": "20dp"
+  },
+  "@nl_regulatory_font_size_phone": "@default-font-size-small",
+  "@nl_regulatory_font_size_tablet": "default-font-size-medium",
+  "@regulatory-nl-logo": {
+    "size": "@nl_regulatory_logo_size_{app.device}",
+    "bgnd": "&ic_info_normal",
+    "margin": "2 10"
+  },
+  "@regulatory-nl-link": {
+    "base": "@regulatory-link",
+    "color": "@default-color-white",
+    "font": "@default-font",
+    "margin": "0 4",
+    "fontSize": "@nl_regulatory_font_size_{app.device}"
+  },
+  "@nl-main-timer-style": {
+    "color": "@default-color-white",
+    "fontSize": "@nl_regulatory_font_size_{app.device}",
+    "font": "@default-font",
+    "vertical-gravity": "center",
+    "margin": "2 5"
+  },
+  "@nl-icons-container": {
+    "bgnd": "@default-color-black",
+    "padding": "0 5"
+  },
+  "@account_created_bg_phone": "https://csapp.rationalcdn.com/starscasino/backgrounds/create_account_2018_1/bg_account_created_5@2x.jpg",
+  "@account_created_bg_tablet": "https://csapp.rationalcdn.com/starscasino/backgrounds/create_account_2018_1/bg_account_created_portrait_ipad.jpg",
+  "@account_created_content_width_phone": "240",
+  "@account_created_content_width_tablet": "420",
+  "@account_created_title_text_size_phone": "18",
+  "@account_created_title_text_size_tablet": "28",
+  "@account-created-style": {
+    "account_created_background": {
+      "uri-normal": "@account_created_bg_{app.device}"
+    },
+    "account_created_message": {
+      "color": "@default-color-white",
+      "fontSize": "@account_created_title_text_size_{app.device}"
+    },
+    "account_created_negative_btn": {
+      "color": "@default-color-white",
+      "fontSize": "@default-font-size"
+    },
+    "account_created_marketing_text": {
+      "color": "@lobby-default-font-color",
+      "fontSize": "@default-font-size-medium",
+      "bgnd": {
+        "_KEY_": "{player.theme}",
+        "darkTheme": "&bg_black_box",
+        "*": "@default-color-white"
+      },
+      "padding": "10",
+      "margin": "0 0 15"
+    },
+    "account_created_positive_btn": {
+      "fontSize": "@default-font-size-xtra-large",
+      "color": "@default-color-white",
+      "bgnd": "&btn_menu_green_rounded",
+      "margin": "0 0 15"
+    },
+    "account_created_content_layout": {
+      "margin": "15 0"
+    },
+    "account_created_webview_layout": {
+      "margin": "15 30"
+    },
+    "account_created_bottom_layout": {
+      "margin": "0 30",
+      "size": {
+        "w": "@account_created_content_width_{app.device}"
+      }
+    },
+    "account_created_webview": {
+      "size": {
+        "w": "wrap_content",
+        "h": "wrap_content"
+      },
+      "max-w": "@account_created_content_width_{app.device}"
+    },
+    "accountCreatedBadges": {
+      "padding": "10 0 8",
+      "uri-normal": "@trust-badges"
+    }
+  },
+  "@control-center-style": {
+    "mainLayout": {
+      "bgnd": "@starsDark-color"
+    },
+    "tvTitle": {
+      "color": "@starsWhite-color",
+      "fontSize": "22",
+      "margin": "8"
+    },
+    "ivClose": {
+      "margin": "8"
+    },
+    "svSections": {
+      "margin": "0 0 8 0"
+    },
+    "tvOpenGameTitle": {
+      "color": "@starsWhite-color",
+      "fontSize": "18",
+      "margin": "0 0 0 8"
+    },
+    "tvActiveGamesTitle": {
+      "color": "@starsWhite-color",
+      "fontSize": "18",
+      "margin": "20 0 0 8"
+    },
+    "tvUpcomingGamesTitle": {
+      "color": "@starsWhite-color",
+      "fontSize": "18",
+      "margin": "20 0 0 8"
+    },
+    "vDivider": {
+      "bgnd": "@starsWhite-color",
+      "margin": "8 0 0 0"
+    },
+    "vDivider2": {
+      "bgnd": "@starsWhite-color"
+    },
+    "vDivider3": {
+      "bgnd": "@starsWhite-color",
+      "margin": "8 0 0 0"
+    },
+    "vDivider4": {
+      "bgnd": "@starsWhite-color"
+    },
+    "vDivider5": {
+      "bgnd": "@starsWhite-color",
+      "margin": "8 0 0 0"
+    },
+    "vDivider6": {
+      "bgnd": "@starsWhite-color"
+    }
+  },
+  "@navbar-btn-games-control-center-style": {
+    "base": "@navbar-btn-image-style",
+    "uri-normal": "&ic_games_control_center_topbar_selector"
+  },
+  "@control_center_game_button_style": {
+    "base": "@game_root_game_button_style",
+    "vIndentDivider": {
+      "bgnd": "@starsWhite-color",
+      "margin": "0 8 0 8"
+    },
+    "container": {
+      "margin": "4 0 4 0",
+      "padding": "4"
+    },
+    "ivGameImage": {
+      "bgnd": "@starsBlack-color"
+    },
+    "gameType": {
+      "fontSize": "@default-font-size-medium",
+      "color": "@starsWhite-color"
+    },
+    "gameName": {
+      "fontSize": "@default-font-size-small",
+      "color": "@starsWhite-color"
+    },
+    "gameTitle": {
+      "fontSize": "@default-font-size-small",
+      "color": "@starsWhite-color"
+    },
+    "gameInfo": {
+      "fontSize": "@default-font-size-small",
+      "color": "@starsWhite-color"
+    },
+    "tvTime": {
+      "fontSize": "@default-font-size-tiny",
+      "color": "@starsWhite-color",
+      "margin": "4 0 0 0"
+    },
+    "btnAction": {
+      "margin": "0 4 0 0",
+      "fontSize": "@default-font-size-small"
+    }
+  },
+  "@game-root-buttons-text-size_phone": "@default-font-size-small",
+  "@game-root-buttons-text-size_tablet": "@default-font-size-medium-large",
+  "@game-root-navbar_h_phone": "40dp",
+  "@game-root-navbar_h_tablet": "44dp",
+  "@game_root_style": {
+    "game_root_top_panel_layout": {
+      "bgnd": "@starsBlack-color",
+      "size": {
+        "w": "match_parent",
+        "h": "@game-root-navbar_h_{app.device}"
+      },
+      "padding": "3"
+    },
+    "btnMenu": {
+      "uri-normal": "&btn_game_burger",
+      "margin": "0"
+    },
+    "btnMenuPortrait": {
+      "uri-normal": "&btn_game_burger",
+      "margin": "0",
+      "vertical-gravity": "center",
+      "horizontal-gravity": "center"
+    },
+    "btnAddGame": {
+      "uri-normal": "&btn_add_game",
+      "margin": "0 10"
+    },
+    "btnRebuy": {
+      "text": "TXTCLI_Rebuy",
+      "padding": "1",
+      "color": "@starsWhite-color",
+      "bgnd": "&btn_menu_green_rounded",
+      "fontSize": "game-root-buttons-text-size_{app.device}",
+      "margin": "3 0 3 10",
+      "textAllCaps": "false"
+    },
+    "btnAddon": {
+      "text": "TXTCLI_Add_on",
+      "padding": "1",
+      "color": "@starsWhite-color",
+      "bgnd": "&btn_menu_green_rounded",
+      "fontSize": "game-root-buttons-text-size_{app.device}",
+      "margin": "3 0 3 10",
+      "textAllCaps": "false"
+    },
+    "game_root_rewards": {
+      "margin": "0 10"
+    },
+    "btnSports": {
+      "text": "TXTCLI_Sports",
+      "bgnd": "&btn_game_rounded",
+      "color": "@starsWhite-color",
+      "padding": "3 5 3 1",
+      "vertical-gravity": "center",
+      "margin": "0 10",
+      "fontSize": "game-root-buttons-text-size_{app.device}",
+      "drawableStart": "&ic_table_sports_borderless",
+      "padding-icon": "4",
+      "color-pressed": "@starsBlack-color"
+    },
+    "btnSportsSmall": {
+      "uri-normal": "&ic_table_sports",
+      "margin": "0 0 0 3"
+    },
+    "btnCasino": {
+      "text": "TXTCLI_Casino",
+      "bgnd": "&btn_game_rounded",
+      "color": "@starsWhite-color",
+      "padding": "3 5 3 1",
+      "vertical-gravity": "center",
+      "margin": "0 10",
+      "fontSize": "game-root-buttons-text-size_{app.device}",
+      "drawableStart": "&ic_table_casino_borderless",
+      "padding-icon": "4",
+      "color-pressed": "@starsBlack-color"
+    },
+    "btnCasinoSmall": {
+      "uri-normal": "&ic_table_casino",
+      "margin": "0 0 0 3"
+    },
+    "btnPoker": {
+      "text": "TXTCLI_Poker",
+      "bgnd": "&btn_game_rounded",
+      "color": "@starsWhite-color",
+      "padding": "3 5 3 1",
+      "vertical-gravity": "center",
+      "margin": "0 10",
+      "fontSize": "game-root-buttons-text-size_{app.device}",
+      "drawableStart": "&ic_table_poker_borderless",
+      "padding-icon": "4",
+      "color-pressed": "@starsBlack-color"
+    },
+    "btnPokerSmall": {
+      "uri-normal": "&ic_table_poker",
+      "margin": "0 0 0 3"
+    },
+    "btnChallenges": {
+      "uri-normal": "&ic_btn_challenges",
+      "margin": "0 0 0 3"
+    },
+    "btnSessionSummary": {
+      "uri-normal": "&ic_btn_table_info_selector",
+      "margin": "2 3 2 3"
+    },
+    "gameRewardsWidget": {
+      "size": {
+        "w": "@game-root-navbar_h_{app.device}",
+        "h": "@game-root-navbar_h_{app.device}"
+      },
+      "padding": "2"
+    },
+    "btnChallengesNudge": {
+      "uri-normal": "&ic_btn_challenges_nudge_exclamation_mark",
+      "margin": "0 0 0 3"
+    },
+    "btnTheDeal": {
+      "uri-normal": "&ic_table_deal",
+      "margin": "0 0 0 3"
+    },
+    "panicBodyLayout": {
+      "margin": "2"
+    },
+    "panicPortraitBodyLayout": {
+      "margin": "5"
+    },
+    "btnPanic": {
+      "uri-normal": "&ic_btn_24self_exclusion",
+      "reverse": "false",
+      "margin": "0 4"
+    },
+    "btnPanicPortrait": {
+      "uri-normal": "&ic_btn_24self_exclusion",
+      "margin": "0 2",
+      "reverse": "false"
+    },
+    "txtPanic": {
+      "color": "@default-color-white",
+      "margin": "0 2",
+      "fontSize": "@default-font-size-small-small-{app.device}",
+      "max-w": "@navbar-text-max-w-{app.device}"
+    },
+    "txtPanicPortrait": {
+      "color": "@default-color-white",
+      "fontSize": "8",
+      "margin": "0 4",
+      "max-h": "24",
+      "max-w": "46"
+    },
+    "rightButtonsLayout": {
+      "margin": "0"
+    }
+  },
+  "@table_icon_style": {
+    "btnCardsLayout": {
+      "padding": "1 4"
+    },
+    "btnTableBg": {
+      "margin": "5 0",
+      "uri-normal": "&bg_table_poker_selector"
+    },
+    "tvCompactTag": {
+      "font": "@default-font-medium",
+      "fontSize": "@default-font-size-medium-small",
+      "color": "@default-color-white",
+      "horizontal-gravity": "center",
+      "vertical-gravity": "center",
+      "padding": "0 8"
+    }
+  },
+  "@game_root_game_button_style": {
+    "mainLayout": {
+      "size": {
+        "w": "wrap_content",
+        "h": "match_parent"
+      }
+    },
+    "gameBadge": {
+      "size": {
+        "w": "10"
+      },
+      "uri-normal": "&badge_circle"
+    }
+  },
+  "@game-button-attribute-style": {
+    "font": "@poker-default-font-medium"
+  },
+  "@game-button-stakes-style": {
+    "color": "@default-color-white",
+    "fontSize": "@default-font-size-small",
+    "label": {
+      "base": "@game-button-attribute-style",
+      "fontSize": "@default-font-size-small"
+    },
+    "integers": {
+      "base": "@game-button-attribute-style",
+      "fontSize": "@default-font-size-small"
+    },
+    "decimals": {
+      "base": "@game-button-attribute-style",
+      "fontSize": "@default-font-size-small"
+    }
+  },
+  "@lobby_game_button_style": {
+    "mainLayout": {
+      "size": {
+        "h": "45"
+      },
+      "padding": "3 5",
+      "bgnd": "&game_button_frame_lobby"
+    },
+    "gameTitle": {
+      "textStyle": "bold",
+      "fontSize": "@default-font-size-small",
+      "color": "@starsWhite-color"
+    },
+    "gameType": {
+      "textStyle": "bold",
+      "fontSize": "@default-font-size-small",
+      "color": "@starsWhite-color"
+    },
+    "gameName": {
+      "fontSize": "@default-font-size-small",
+      "color": "@starsWhite-color"
+    },
+    "gameInfo": {
+      "fontSize": "@default-font-size-small",
+      "color": "@starsWhite-color"
+    },
+    "tableIconView": {
+      "padding": "1"
+    },
+    "gameBadge": {
+      "size": {
+        "w": "10"
+      },
+      "uri-normal": "&badge_circle"
+    },
+    "stakes": "@game-button-stakes-style",
+    "buyin": "@game-button-stakes-style",
+    "players": "@game-button-stakes-style"
+  },
+  "@game_lobby_btn_tab_style": {
+    "color": "@starsGreyLight-color",
+    "color-focused": "@starsRed-color",
+    "fontSize": "10"
+  },
+  "@ingame-lobby-menu-style": {
+    "launcher_buttons_layout": {
+      "size": {
+        "w": "50",
+        "h": "match_parent"
+      },
+      "bgnd": "@default-color-white"
+    },
+    "launcher_tab_container": {
+      "bgnd": "@default-color-white"
+    },
+    "launcher_btn_tab1": "@game_lobby_btn_tab_style",
+    "launcher_btn_tab2": "@game_lobby_btn_tab_style",
+    "launcher_btn_tab3": "@game_lobby_btn_tab_style",
+    "launcher_btn_tab4": "@game_lobby_btn_tab_style",
+    "launcher_btn_tab5": "@game_lobby_btn_tab_style"
+  },
+  "@races-main-fragment": {
+    "tabLayout": {
+      "bgnd": {
+        "_KEY_": "{player.theme}",
+        "darkTheme": "@starsBlack-color",
+        "*": "@starsWhite-color"
+      },
+      "size": {
+        "w": "match_parent",
+        "h": "40"
+      },
+      "tabIndicatorColor": {
+        "_KEY_": "{player.theme}",
+        "darkTheme": "@starsGreen-color",
+        "*": "@starsRed-color"
+      },
+      "tabSelectedTextColor": {
+        "_KEY_": "{player.theme}",
+        "darkTheme": "@starsGreen-color",
+        "*": "@starsBlack-color"
+      },
+      "tabTextColor": {
+        "_KEY_": "{player.theme}",
+        "darkTheme": "@starsWhite-color",
+        "*": "@starsBlack-color"
+      }
+    }
+  },
+  "@races-fragment": {
+    "ivWatermark": {
+      "size": {
+        "w": "180",
+        "h": "180"
+      }
+    },
+    "casinoRacesLogo": {
+      "margin": "5 0 0 0"
+    },
+    "tvOutOfFuelTitle": {
+      "size": {
+        "w": "wrap_content",
+        "h": "wrap_content"
+      },
+      "margin": "24 0 0 0",
+      "textStyle": "bold",
+      "fontSize": "@default-font-size-xxl",
+      "color": "@default-color-white"
+    },
+    "tvOutOfFuelSubtitle": {
+      "size": {
+        "w": "wrap_content",
+        "h": "wrap_content"
+      },
+      "margin": "24 8 0 8",
+      "textStyle": "bold",
+      "fontSize": "@default-font-size-extra-large",
+      "color": "@starsGreyLight-color"
+    },
+    "videoOutOfFuel": {
+      "size": {
+        "w": "wrap_content",
+        "h": "wrap_content"
+      },
+      "margin": "48 0 0 0"
+    }
+  },
+  "@races-fragment-in-lobby-margins_tablet": "0 20",
+  "@races-fragment-in-lobby-margins_phone": "0 6",
+  "@lobby-casino-races-widget-style": {
+    "base": "@races-fragment",
+    "mainLayout": {
+      "margin": "@races-fragment-in-lobby-margins_{app.device}"
+    }
+  },
+  "@races_bgnd_color_active": "@casino-lobby-bgnd-color",
+  "@races_divider_color": {
+    "_KEY_": "{player.theme}",
+    "darkTheme": "@starsGreyLight-color",
+    "*": "@starsBorders-color"
+  },
+  "@races_divider_height": "1",
+  "@races_bgnd_color_completed": "@casino-lobby-bgnd-color",
+  "@race_timer_color_normal": "@default-color-black",
+  "@race_timer_color_running": "@starsGreen-color",
+  "@race_leaderboard_padding_normal": "4",
+  "@race_leaderboard_padding_lb_screen": "12",
+  "@race_image_top_left_margin_normal": "2",
+  "@race_image_top_left_margin_lb_screen": "0",
+  "@races_completed": {
+    "mainLayout": {
+      "bgnd": "&rounded_corner_panel_white_with_gray_stroke",
+      "padding": "10",
+      "margin": "4"
+    },
+    "tvGameName": {
+      "textStyle": "bold",
+      "fontSize": "@default-font-size-large",
+      "color": "@lobby-default-font-color"
+    },
+    "ivCup": {
+      "marginEnd": "15",
+      "bgnd": {
+        "_KEY_": "{player.theme}",
+        "darkTheme": "&ic_tournament_cup_white",
+        "*": "&ic_tournament_cup_circle"
+      },
+      "size": {
+        "w": "44",
+        "h": "44"
+      }
+    },
+    "ivPromo": {
+      "marginEnd": "14",
+      "bgnd": {
+        "_KEY_": "{player.theme}",
+        "darkTheme": "&ic_pkr_information_white",
+        "*": "&ic_pkr_information_gray"
+      },
+      "size": {
+        "w": "28",
+        "h": "28"
+      }
+    },
+    "tvDateStarted": {
+      "fontSize": "@default-font-size-large",
+      "color": "@default-color-gray"
+    },
+    "tvRank": {
+      "margin": "5 0 0 0",
+      "fontSize": "@default-font-size-large",
+      "color": "@default-color-gray"
+    },
+    "tvRewardTitle": {
+      "text": "TXTMOB_RewardX",
+      "padding": "0 5 0 0",
+      "fontSize": "@default-font-size-large",
+      "color": "@races_label_color"
+    },
+    "ivRewardIcon": {
+      "marginStart": "4"
+    },
+    "tvReward": {
+      "fontSize": "@default-font-size-large",
+      "color": "@starsGreen-color",
+      "marginStart": "5"
+    },
+    "tvRewardEmpty": {
+      "fontSize": "@default-font-size-large",
+      "color": "@default-color-gray",
+      "marginStart": "2"
+    }
+  },
+  "@race_active_main_layout_padding": "4",
+  "@race_big_layout_weight_phone": "5",
+  "@race_big_layout_weight_tablet": "@race_big_layout_weight_tablet_{app.orientation}",
+  "@race_big_layout_weight_tablet_landscape": "5",
+  "@race_big_layout_weight_tablet_portrait": "48",
+  "@race_small_layout_weight_phone": "3",
+  "@race_small_layout_weight_tablet": "@race_small_layout_weight_tablet_{app.orientation}",
+  "@race_small_layout_weight_tablet_landscape": "3",
+  "@race_small_layout_weight_tablet_portrait": "32",
+  "@race_layoutRaceInfo_padding_phone": "0 0 0 16",
+  "@race_layoutRaceInfo_padding_tablet": "@race_layoutRaceInfo_padding_tablet_{app.orientation}",
+  "@race_layoutRaceInfo_padding_tablet_landscape": "0 0 0 16",
+  "@race_layoutRaceInfo_padding_tablet_portrait": "0 0 0 10",
+  "@race_llGeneralInfo_margin_phone": "0 0 0 8",
+  "@race_llGeneralInfo_margin_tablet": "@race_llGeneralInfo_margin_tablet_{app.orientation}",
+  "@race_llGeneralInfo_margin_tablet_landscape": "0 0 0 8",
+  "@race_llGeneralInfo_margin_tablet_portrait": "0 0 0 5",
+  "@race_tvEndsInValue_style_phone": {
+    "size": {
+      "w": "wrap_content",
+      "h": "wrap_content"
+    },
+    "margin": "2 8 0 0",
+    "min-w": "85",
+    "fontSize": "@default-font-size-large",
+    "fontSize-min": "@default-font-size",
+    "fontSize-max": "@default-font-size-large",
+    "textStyle": "bold",
+    "color": "@lobby-default-font-color"
+  },
+  "@race_tvEndsInValue_style_tablet": "@race_tvEndsInValue_style_tablet_{app.orientation}",
+  "@race_tvEndsInValue_style_tablet_landscape": "@race_tvEndsInValue_style_phone",
+  "@race_tvEndsInValue_style_tablet_portrait": {
+    "size": {
+      "w": "wrap_content",
+      "h": "wrap_content"
+    },
+    "margin": "2 8 0 0",
+    "min-w": "85",
+    "maxLines": "2",
+    "max-h": "30",
+    "fontSize": "@default-font-size-large",
+    "fontSize-min": "@default-font-size-medium-large",
+    "fontSize-max": "@default-font-size-large",
+    "textStyle": "bold",
+    "color": "@lobby-default-font-color"
+  },
+  "@races_label_color": {
+    "_KEY_": "{player.theme}",
+    "darkTheme": "@default-color-white-60-alpha",
+    "*": "@default-color-gray"
+  },
+  "@races_background_color": {
+    "_KEY_": "{player.theme}",
+    "darkTheme": "@starsDark-color",
+    "*": "@starsBackground-color"
+  },
+  "@races_active": {
+    "ivBackgroundPanel": {
+      "bgnd": "&rounded_corner_panel_white"
+    },
+    "ivRaceImage": {
+      "size": {
+        "w": "100",
+        "h": "100"
+      }
+    },
+    "tvJackpot": {
+      "size": {
+        "h": "18"
+      },
+      "bgnd": "@starsRed-color",
+      "font": "@casino-default-font",
+      "fontSize": "@default-font-size-medium",
+      "color": "@default-color-white",
+      "textStyle": "bold"
+    },
+    "layoutRaceInfo": {
+      "padding": "@race_layoutRaceInfo_padding_{app.device}"
+    },
+    "llGeneralInfo": {
+      "margin": "@race_llGeneralInfo_margin_{app.device}"
+    },
+    "tvTotalPrizesLabel": {
+      "size": {
+        "w": "0",
+        "h": "wrap_content"
+      },
+      "margin": "8 2 0 0",
+      "fontSize": "@default-font-size-medium-large",
+      "fontSize-min": "@default-font-size-medium-small",
+      "fontSize-max": "@default-font-size-medium-large",
+      "color": "@races_label_color"
+    },
+    "tvTotalPrizesValue": {
+      "size": {
+        "w": "wrap_content",
+        "h": "wrap_content"
+      },
+      "margin": "2 0 0 0",
+      "fontSize": "@default-font-size-large",
+      "fontSize-min": "@default-font-size",
+      "fontSize-max": "@default-font-size-large",
+      "color": "@lobby-default-font-color",
+      "textStyle": "bold"
+    },
+    "ivPrizeIcon": {
+      "size": {
+        "w": "20",
+        "h": "20"
+      },
+      "margin": "0 0 0 4"
+    },
+    "tvEndsInLabel": {
+      "size": {
+        "w": "wrap_content",
+        "h": "wrap_content"
+      },
+      "margin": "8 8 0 0",
+      "min-w": "85",
+      "fontSize": "@default-font-size-medium-large",
+      "fontSize-min": "@default-font-size-medium-small",
+      "fontSize-max": "@default-font-size-medium-large",
+      "color": "@races_label_color"
+    },
+    "layoutPrizes": {
+      "layoutWeight": "@race_big_layout_weight_{app.device}"
+    },
+    "layoutEndsIn": {
+      "layoutWeight": "@race_small_layout_weight_{app.device}"
+    },
+    "layoutDuration": {
+      "layoutWeight": "@race_big_layout_weight_{app.device}"
+    },
+    "layoutMinBet": {
+      "layoutWeight": "@race_small_layout_weight_{app.device}"
+    },
+    "tvEndsInValue": "@race_tvEndsInValue_style_{app.device}",
+    "llDurationAndBet": {
+      "margin": "0 0 0 8"
+    },
+    "tvDurationLabel": {
+      "fontSize": "@default-font-size-medium-large",
+      "fontSize-min": "@default-font-size-medium-small",
+      "fontSize-max": "@default-font-size-medium-large",
+      "color": "@races_label_color"
+    },
+    "tvDurationValue": {
+      "fontSize": "@default-font-size-large",
+      "fontSize-min": "@default-font-size",
+      "fontSize-max": "@default-font-size-large",
+      "color": "@lobby-default-font-color",
+      "textStyle": "bold"
+    },
+    "tvMaxSpinsLabel": {
+      "fontSize": "@default-font-size-medium-large",
+      "fontSize-min": "@default-font-size-medium-small",
+      "fontSize-max": "@default-font-size-medium-large",
+      "color": "@races_label_color",
+      "padding": "0 4 0 0"
+    },
+    "tvMaxSpinsValue": {
+      "fontSize": "@default-font-size-large",
+      "fontSize-min": "@default-font-size",
+      "fontSize-max": "@default-font-size-large",
+      "color": "@default-color-black",
+      "textStyle": "bold"
+    },
+    "tvMinBetLabel": {
+      "fontSize": "@default-font-size-medium-large",
+      "fontSize-min": "@default-font-size-medium-small",
+      "fontSize-max": "@default-font-size-medium-large",
+      "min-w": "85",
+      "color": "@races_label_color"
+    },
+    "tvMinBetValue": {
+      "fontSize": "@default-font-size-large",
+      "fontSize-min": "@default-font-size",
+      "fontSize-max": "@default-font-size-large",
+      "min-w": "85",
+      "color": "@lobby-default-font-color",
+      "textStyle": "bold"
+    },
+    "dividerTop": {
+      "size": {
+        "w": "wrap_content",
+        "h": "@races_divider_height"
+      },
+      "bgnd": "@races_divider_color"
+    },
+    "dividerBottom": {
+      "size": {
+        "w": "wrap_content",
+        "h": "@races_divider_height"
+      },
+      "bgnd": "@races_divider_color"
+    },
+    "layoutRaceStatus": {
+      "padding": "8 8 8 8"
+    },
+    "ivStatusCircle": {
+      "size": {
+        "w": "10",
+        "h": "10"
+      }
+    },
+    "tvGamersCountLabel": {
+      "margin": "0 0 0 4",
+      "fontSize": "@default-font-size-medium-small",
+      "color": "@races_label_color"
+    },
+    "tvGamersCountValue": {
+      "margin": "0 0 0 4",
+      "fontSize": "@default-font-size-medium-small",
+      "color": "@lobby-default-font-color",
+      "textStyle": "bold"
+    },
+    "btnAction": {
+      "size": {
+        "w": "wrap_content",
+        "h": "33"
+      },
+      "min-w": "85",
+      "padding": "0 4 0 4",
+      "textAllCaps": "false",
+      "fontSize": "@default-font-size"
+    },
+    "ivCup": {
+      "size": {
+        "w": "28",
+        "h": "28"
+      },
+      "margin": "0 12 0 0",
+      "bgnd": {
+        "_KEY_": "{player.theme}",
+        "darkTheme": "&ic_tournament_cup_white",
+        "*": "&ic_tournament_cup_circle"
+      }
+    },
+    "ivPromo": {
+      "marginEnd": "14",
+      "bgnd": {
+        "_KEY_": "{player.theme}",
+        "darkTheme": "&ic_pkr_information_white",
+        "*": "&ic_pkr_information_gray"
+      },
+      "size": {
+        "w": "28",
+        "h": "28"
+      }
+    },
+    "clPrizeInfoT": {
+      "size": {
+        "w": "match_parent",
+        "h": "wrap_content"
+      },
+      "bgnd": "@races_background_color"
+    },
+    "ivPrizePanelT": {
+      "size": {
+        "w": "0",
+        "h": "0"
+      },
+      "margin": "8 4 8 40",
+      "bgnd": "&rounded_corner_panel_white"
+    },
+    "tvPrizeTitleT": {
+      "size": {
+        "w": "wrap_content",
+        "h": "wrap_content"
+      },
+      "margin": "0 0 0 8",
+      "fontSize": "@default-font-size",
+      "color": "@lobby-default-font-color",
+      "textStyle": "bold"
+    },
+    "tvPrizeInfoDescrT": {
+      "size": {
+        "w": "0",
+        "h": "wrap_content"
+      },
+      "margin": "0 4 0 0",
+      "fontSize": "@default-font-size-medium",
+      "color": "@races_label_color"
+    },
+    "ivBtnChevronDown": {
+      "size": {
+        "w": "25",
+        "h": "25"
+      },
+      "bgnd": "&ic_chevron_down"
+    },
+    "dividerVerticalPrizeInfoT": {
+      "size": {
+        "w": "2",
+        "h": "0"
+      },
+      "margin": "0 50 0 0",
+      "bgnd": "@races_divider_color"
+    },
+    "ivPrizeInfoPanelStrokeT": {
+      "size": {
+        "w": "0",
+        "h": "0"
+      },
+      "bgnd": "&rounded_corner_stroke_gray"
+    },
+    "ivPrizeCircle": {
+      "size": {
+        "w": "80",
+        "h": "80"
+      },
+      "margin": "4 0 4 4",
+      "bgnd": "&circle_white_with_gray_stroke"
+    },
+    "ivPrizeInfoImageT": {
+      "size": {
+        "w": "0",
+        "h": "0"
+      },
+      "margin": "16"
+    },
+    "clPrizeInfoDetail": {
+      "size": {
+        "w": "match_parent",
+        "h": "wrap_content"
+      },
+      "bgnd": "@races_background_color"
+    },
+    "ivPrizePanel": {
+      "size": {
+        "w": "0",
+        "h": "0"
+      },
+      "margin": "8 4 8 4",
+      "bgnd": "&rounded_corner_panel_white"
+    },
+    "tvPrizeTitle": {
+      "size": {
+        "w": "wrap_content",
+        "h": "50"
+      },
+      "margin": "0 0 0 16",
+      "fontSize": "@default-font-size",
+      "color": "@lobby-default-font-color",
+      "textStyle": "bold"
+    },
+    "ivBtnChevronUp": {
+      "size": {
+        "w": "25",
+        "h": "25"
+      },
+      "bgnd": "&ic_chevron_up"
+    },
+    "dividerVerticalPrizeInfo": {
+      "size": {
+        "w": "2",
+        "h": "0"
+      },
+      "margin": "0 50 0 0",
+      "bgnd": "@races_divider_color"
+    },
+    "dividerUnderPrizeTitle": {
+      "size": {
+        "w": "0",
+        "h": "2"
+      },
+      "bgnd": "@races_divider_color"
+    },
+    "ivPrizeInfoImage": {
+      "size": {
+        "w": "48",
+        "h": "48",
+        "margin": "8 0 0 8"
+      }
+    },
+    "tvPrizeInfoTypeTitle": {
+      "size": {
+        "w": "wrap_content",
+        "h": "wrap_content"
+      },
+      "margin": "0 0 0 4",
+      "fontSize": "@default-font-size",
+      "color": "@lobby-default-font-color",
+      "textStyle": "bold"
+    },
+    "tvPrizeInfoDescr": {
+      "size": {
+        "w": "0",
+        "h": "wrap_content"
+      },
+      "margin": "0 8 8 0",
+      "fontSize": "@default-font-size-medium",
+      "color": "@races_label_color"
+    },
+    "ivWinPanel": {
+      "size": {
+        "w": "0",
+        "h": "80"
+      },
+      "margin": "8 0 8 8",
+      "bgnd": "&rounded_corner_stroke_gray"
+    },
+    "ivValidPanel": {
+      "size": {
+        "w": "0",
+        "h": "80"
+      },
+      "margin": "0 8 8 8",
+      "bgnd": "&rounded_corner_stroke_gray"
+    },
+    "tvWinPaidTitle": {
+      "size": {
+        "w": "0",
+        "h": "wrap_content"
+      },
+      "margin": "0 8 0 8",
+      "fontSize": "@default-font-size-medium",
+      "color": "@races_label_color"
+    },
+    "tvWinPaidValue": {
+      "size": {
+        "w": "0",
+        "h": "wrap_content"
+      },
+      "margin": "4 8 8 8",
+      "fontSize": "@default-font-size-medium",
+      "color": "@lobby-default-font-color",
+      "textStyle": "bold"
+    },
+    "tvValidTitle": {
+      "size": {
+        "w": "0",
+        "h": "wrap_content"
+      },
+      "margin": "0 8 0 8",
+      "fontSize": "@default-font-size-medium",
+      "color": "@races_label_color"
+    },
+    "tvValidValue": {
+      "size": {
+        "w": "0",
+        "h": "wrap_content"
+      },
+      "margin": "4 8 8 8",
+      "fontSize": "@default-font-size-medium",
+      "color": "@lobby-default-font-color",
+      "textStyle": "bold"
+    },
+    "ivPrizeInfoPanelStroke": {
+      "size": {
+        "w": "0",
+        "h": "0"
+      },
+      "bgnd": "&rounded_corner_stroke_gray"
+    },
+    "tlLeaderBoard": {
+      "size": {
+        "w": "match_parent",
+        "h": "wrap_content"
+      }
+    },
+    "ivPanelStroke": {
+      "size": {
+        "w": "0",
+        "h": "0"
+      },
+      "bgnd": "&rounded_corner_stroke_gray"
+    },
+    "headerRow": {
+      "size": {
+        "w": "match_parent",
+        "h": "match_parent"
+      }
+    },
+    "tvHeaderRank": {
+      "fontSize": "@default-font-size",
+      "color": "@lobby-default-font-color",
+      "textStyle": "bold"
+    },
+    "tvHeaderPlayer": {
+      "fontSize": "@default-font-size",
+      "color": "@lobby-default-font-color",
+      "textStyle": "bold"
+    },
+    "tvHeaderSpins": {
+      "fontSize": "@default-font-size",
+      "color": "@lobby-default-font-color",
+      "textStyle": "bold"
+    },
+    "tvHeaderScore": {
+      "fontSize": "@default-font-size",
+      "color": "@lobby-default-font-color",
+      "textStyle": "bold"
+    },
+    "tvHeaderPrize": {
+      "fontSize": "@default-font-size",
+      "color": "@lobby-default-font-color",
+      "textStyle": "bold"
+    },
+    "ivLeaderBoardCup": {
+      "size": {
+        "w": "32",
+        "h": "32"
+      },
+      "margin": "4 4 4 0"
+    },
+    "tvValueRank": {
+      "size": {
+        "w": "wrap_content",
+        "h": "wrap_content"
+      },
+      "fontSize": "@default-font-size",
+      "color": "@lobby-default-font-color"
+    },
+    "tvValuePlayer": {
+      "fontSize": "@default-font-size",
+      "color": "@lobby-default-font-color"
+    },
+    "tvValueSpins": {
+      "fontSize": "@default-font-size",
+      "color": "@lobby-default-font-color"
+    },
+    "tvValueScore": {
+      "fontSize": "@default-font-size",
+      "color": "@lobby-default-font-color"
+    },
+    "ivWreathLeft": {
+      "size": {
+        "w": "wrap_content",
+        "h": "24"
+      },
+      "bgnd": "&races_wreath_left"
+    },
+    "tvValuePrize": {
+      "size": {
+        "w": "wrap_content",
+        "h": "wrap_content"
+      },
+      "fontSize": "@default-font-size",
+      "color": "@lobby-default-font-color"
+    },
+    "ivWreathRight": {
+      "size": {
+        "w": "wrap_content",
+        "h": "24"
+      },
+      "bgnd": "&races_wreath_right"
+    },
+    "topPrize": {
+      "color": "@lobby-default-font-color",
+      "fontFamily": "sans-serif-medium"
+    },
+    "otherPrize": {
+      "color": "@lobby-default-font-color"
+    },
+    "userPrize": {
+      "color": "@lobby-default-font-color",
+      "textStyle": "bold"
+    }
+  },
+  "@races_out_of_fuel_video_phone": "refuel_animation",
+  "@races_out_of_fuel_video_tablet": "refuel_animation_tablet",
+  "@races_out_of_fuel_video": "@races_out_of_fuel_video_{app.device}",
+  "@races_header": {
+    "ukBanner": {
+      "size": {
+        "w": "match_parent",
+        "h": "wrap_content"
+      },
+      "margin": "6 6 0 6",
+      "padding": "6 0",
+      "radius": "@casino-card-radius"
+    },
+    "racesPromoBanner": {
+      "size": {
+        "w": "match_parent",
+        "h": "wrap_content"
+      },
+      "margin": "6 6 0 6",
+      "radius": "@casino-card-radius"
+    },
+    "tcWidget": {
+      "margin": "6",
+      "padding": "0 10 0 10",
+      "height": "wrap_content",
+      "bgnd": {
+        "_KEY_": "{player.theme}",
+        "darkTheme": "@default-color-dark-gray",
+        "*": "@default-color-white"
+      },
+      "radius": "@casino-card-radius"
+    },
+    "termsConditions": {
+      "size": {
+        "w": "wrap_content",
+        "h": "wrap_content"
+      },
+      "padding": "8 15 8 15",
+      "margin": "4 0 0 10",
+      "color": "@starsGreen-color",
+      "bgnd": "&btn_menu_transparent_bgnd_pill",
+      "fontSize": "@default-font-size"
+    },
+    "btnSeeAllRaces": {
+      "size": {
+        "w": "38",
+        "h": "38"
+      },
+      "margin": "0 0 0 4",
+      "bgnd": "&btn_chevron"
+    },
+    "tabLayout": {
+      "tabIndicatorColor": "@starsRed-color",
+      "tabSelectedTextColor": "@starsRed-color",
+      "tabTextColor": "@default-color-black",
+      "tabPaddingStart": "10dp",
+      "tabPaddingEnd": "10dp"
+    },
+    "casinoRacesLogo": {
+      "margin": "5 0 0 0",
+      "size": {
+        "w": "@casino_races_logo_width_{app.device}",
+        "h": "wrap_content"
+      }
+    }
+  },
+  "@casino-game-forced-landscape-width": "350dp",
+  "@casino-seeall-filter-menu-style": {
+    "bodyLayout": {
+      "bgnd": "@default-color-black"
+    },
+    "tabLayout": {
+      "bgnd": "@lobby-default-background-color",
+      "tabIndicatorColor": {
+        "_KEY_": "{player.theme}",
+        "darkTheme": "@starsGreen-color",
+        "*": "@starsRed-color"
+      },
+      "tabSelectedTextColor": {
+        "_KEY_": "{player.theme}",
+        "darkTheme": "@starsGreen-color",
+        "*": "@starsRed-color"
+      },
+      "tabTextColor": {
+        "_KEY_": "{player.theme}",
+        "darkTheme": "@starsWhite-color",
+        "*": "@starsBlack-color"
+      },
+      "tabPaddingStart": "5dp",
+      "tabPaddingEnd": "5dp",
+      "tabGravity": "fill"
+    }
+  },
+  "@casino-seeall-filter-menu-item-style": {
+    "font": "@casino-default-font"
+  },
+  "@casino-badge": {
+    "color": "@default-color-white",
+    "font": "@casino-default-font-bold",
+    "fontSize": "@default-font-size"
+  },
+  "@casino-tags-style": {
+    "new": {
+      "base": "@casino-badge",
+      "bgnd": "#08BD00"
+    },
+    "hot": {
+      "base": "@casino-badge",
+      "bgnd": "#FF8A00"
+    },
+    "highroller": {
+      "base": "@casino-badge",
+      "bgnd": "#00ADC7"
+    },
+    "exclusive": {
+      "base": "@casino-badge",
+      "bgnd": "#E01B22"
+    },
+    "multiplier": {
+      "base": "@casino-badge",
+      "bgnd": "#808080",
+      "displayValue": {
+        "100": "x100",
+        "300": "x300",
+        "500": "x500",
+        "2500": "x2,500",
+        "5000": "x5,000",
+        "7500": "x7,500",
+        "15000": "x15,000",
+        "10000": "x10,000",
+        "20000": "x20,000"
+      }
+    }
+  },
+  "@web-add-x-button-style": {
+    "close": {
+      "bgnd": "&ic_btn_close_onblack_selector",
+      "margin": "8"
+    }
+  },
+  "@overlay-reconnecting-style": {
+    "progress_group_layout": {
+      "bgnd": "#D0000000"
+    },
+    "progressIcon": {
+      "uri-normal": "&{dyn.vip:app}logo_psc_compacted"
+    },
+    "indeterminateProgress": {
+      "margin": "16dp 0dp 0dp 0dp"
+    },
+    "progressMsg": {
+      "color": "@default-color-white"
+    },
+    "appVersion": {
+      "color": "@default-color-white"
+    }
+  },
+  "@overlay-loading-style": {
+    "progress_group_layout": {
+      "bgnd": "@default-color-black"
+    }
+  },
+  "@alert-snackbar-style": {
+    "snackbar_text": {
+      "bgnd": "&bg_rounded_red",
+      "padding": "16",
+      "color": "@default-color-white"
+    }
+  },
+  "@alert-snackbar-green-style": {
+    "snackbar_text": {
+      "bgnd": "&bg_rounded_accent",
+      "padding": "16",
+      "color": "@default-color-white"
+    }
+  },
+  "@privacy-popup-width_phone": "match_parent",
+  "@privacy-popup-width_tablet": "600dp",
+  "@privacy-popup-style": {
+    "width": "@privacy-popup-width_{app.device}"
+  },
+  "@mystars-v2-vertical-collection-item-style": {
+    "title": {
+      "color": "@lobby-default-font-color",
+      "font": "@default-font",
+      "fontSize": "14",
+      "padding": "0 8",
+      "horizontal-gravity": "center",
+      "vertical-gravity": "center"
+    },
+    "detail": {
+      "color": "@default-color-white",
+      "font": "@default-font",
+      "fontSize": "14",
+      "min-w": "26dp"
+    },
+    "icon": {
+      "tint": "@settings-icon-color"
+    }
+  },
+  "@mystars-category-title-style": {
+    "mainLayout": {
+      "margin": "22 0 0 14"
+    },
+    "title": {
+      "font": "@poker-default-font-bold-condensed",
+      "fontSize": "32",
+      "textAllCaps": "true",
+      "color": {
+        "_KEY_": "{player.theme}",
+        "darkTheme": "@default-color-white",
+        "*": "@default-color-black"
+      }
+    }
+  },
+  "@mystars-categorized-vertical-collection-item-style": {
+    "title": {
+      "color": "@lobby-default-font-color",
+      "font": "@default-font",
+      "fontSize": "14",
+      "fontSize-min": "8",
+      "fontSize-max": "14",
+      "fontSize-step": "2",
+      "maxLines": "2",
+      "padding": "0 6",
+      "horizontal-gravity": "center",
+      "vertical-gravity": "center"
+    },
+    "detail": {
+      "color": "@default-color-white",
+      "font": "@default-font",
+      "fontSize": "14",
+      "min-w": "26dp"
+    },
+    "icon": {
+      "tint": {
+        "_KEY_": "{player.theme}",
+        "darkTheme": "@default-color-white",
+        "*": "@default-color-black"
+      }
+    },
+    "mainLayout": {
+      "bgnd": "&rounded_corner_panel_white_with_gray_stroke",
+      "margin": {
+        "_KEY_": "{app.device}",
+        "phone": "6",
+        "tablet": "10 16 10 16"
+      }
+    }
+  },
+  "@mystars-category-collection-limited-style": {
+    "columns": {
+      "_KEY_": "{app.device}",
+      "phone": "3",
+      "tablet": "4"
+    }
+  },
+  "@main-lobby-tables-bg_phone": "@starsBlack-color",
+  "@main-lobby-tables-bg_tablet": "&bg_rounded_fill_frame",
+  "@main-lobby-tables-w_phone": "match_parent",
+  "@main-lobby-tables-w_tablet": "400",
+  "@main-lobby-style": {
+    "timerOverlay": {
+      "bgnd": "@default-color-black",
+      "color": "@default-color-white",
+      "font": "@default-font",
+      "fontSize": "10",
+      "padding": "2 10 0",
+      "horizontal-gravity": {
+        "_KEY_": "{app.shortlicense}",
+        "cz": "start",
+        "*": "end"
+      }
+    },
+    "timerOverlayCz": {
+      "bgnd": "@default-color-black",
+      "color": "@default-color-white",
+      "font": "@default-font",
+      "fontSize": "10",
+      "padding": "2 10 0",
+      "horizontal-gravity": {
+        "_KEY_": "{app.shortlicense}",
+        "cz": "start",
+        "*": "end"
+      }
+    },
+    "warningMessageOverlay": {
+      "bgnd": "@default-color-black",
+      "color": "@default-color-white",
+      "font": "@default-font",
+      "fontSize": "12",
+      "padding": "3 10 5"
+    },
+    "warningMessageOverlayCz": {
+      "bgnd": "@default-color-black",
+      "color": "@default-color-white",
+      "font": "@default-font",
+      "fontSize": "12",
+      "padding": "3 10 5"
+    },
+    "bottomTabbar": {
+      "size": {
+        "w": "match_parent",
+        "h": "wrap_content"
+      },
+      "bgnd": "@default-color-white",
+      "itemTextColor": "@starsGrey-color",
+      "itemTextColor-pressed": "@starsRed-color",
+      "itemIconTint": "@starsGrey-color",
+      "itemIconTint-pressed": "@starsRed-color"
+    },
+    "runningTablesLayout": {
+      "bgnd": "@main-lobby-tables-bg_{app.device}",
+      "size": {
+        "w": "@main-lobby-tables-w_{app.device}",
+        "h": "wrap_content"
+      }
+    },
+    "runningTablesView": {
+      "gap": "4"
+    }
+  },
+  "@main-timer-margin_phone": "0dp 0dp 0dp 4dp",
+  "@main-timer-margin_tablet": "0dp 0dp 0dp 8dp",
+  "@main-timer-style": {
+    "margin": "@main-timer-margin_{app.device}",
+    "color": "@default-color-white",
+    "fontSize": "@navbar_subtitle_fontSize_{app.device}",
+    "vertical-gravity": "center"
+  },
+  "@panic-popup-title-style": {
+    "color": "#FF0000",
+    "fontSize": "@font-size-large-{app.device}",
+    "font": "@default-font-bold",
+    "text": "TXTCLI_24_hour_lockout"
+  },
+  "@panic-popup-text-style": {
+    "color": "@default-color-black",
+    "fontSize": "@font-size-medium-{app.device}",
+    "text": "TXTMOB_To_instantly_start_your_24_hou_ELL"
+  },
+  "@panic-popup-footer-style": {
+    "color": "#FF0000",
+    "font": "@casino-default-font-bold",
+    "fontSize": "@font-size-medium-large-{app.device}",
+    "text": "TXTCLI_You_will_not_be_able_to_revers_ELL_1"
+  },
+  "@panic-popup-button-style": {
+    "base": "@fullscreen-login-button-style",
+    "size": {
+      "w": "match_parent",
+      "h": "wrap_content"
+    },
+    "margin": "10 35",
+    "text": "TXTMOB_OKX_got_itX",
+    "fontSize": "@default-font-size-medium-large"
+  },
+  "@panic-icon-style": {
+    "bgnd": "&ic_btn_24self_exclusion",
+    "size": {
+      "w": "40dp",
+      "h": "40dp"
+    },
+    "margin": "5"
+  },
+  "@panic-dialog-w-phone": "wrap_content",
+  "@panic-dialog-w-tablet": "wrap_content",
+  "@panic-dialog-h-phone": "wrap_content",
+  "@panic-dialog-h-tablet": "match_parent",
+  "@panic-dialog-min-w-phone": "280",
+  "@panic-dialog-min-w-tablet": "380",
+  "@panic-dialog-min-h-phone": "220",
+  "@panic-dialog-min-h-tablet": "250",
+  "@panic-popup-dialog-style": {
+    "arrow-drawable" : "&bottom_arrow",
+    "minimum_margin_y_offset": "3",
+    "content_holder": {
+      "size": {
+        "w": "@panic-dialog-w-{app.device}",
+        "h": "@panic-dialog-h-{app.device}"
+      },
+      "min-w": "@panic-dialog-min-w-{app.device}",
+      "min-h": "@panic-dialog-min-h-{app.device}"
+    },
+    "popup_image": "@panic-icon-style",
+    "popup_title": "@panic-popup-title-style",
+    "popup_text": "@panic-popup-text-style",
+    "popup_footer": "@panic-popup-footer-style",
+    "popup_close_button": "@panic-popup-button-style"
+  },
+  "@tabbar_selected_color": {
+    "_KEY_": "{player.theme}",
+    "darkTheme": "@default-call2action-color",
+    "*": "@starsRed-color"
+  },
+  "@tabbar_base_color": {
+    "_KEY_": "{player.theme}",
+    "darkTheme": "@default-color-white",
+    "*": "@starsGrey-color"
+  },
+  "@postlogin-popUp-style": {
+    "w": "310",
+    "h": "450"
+  },
+  "@session_summary_title_text-style": {
+    "color": "@default-color-white",
+    "fontSize": "19",
+    "textStyle": "bold",
+    "maxLines": "1"
+  },
+  "@session_summary_big_text-style": {
+    "color": "@default-color-white",
+    "fontSize": "18",
+    "textStyle": "bold",
+    "maxLines": "1"
+  },
+  "@session_summary_mid_text-style": {
+    "color": "@default-color-white",
+    "fontSize": "17",
+    "textStyle": "bold",
+    "maxLines": "1"
+  },
+  "@session_summary_mid_small_text-style": {
+    "base": "@session_summary_mid_text-style",
+    "fontSize": "16",
+    "fontSize-min": "13",
+    "fontSize-max": "16"
+  },
+  "@session_summary_mid_text-style_phone": "@session_summary_mid_small_text-style",
+  "@session_summary_mid_text-style_tablet": "@session_summary_mid_text-style",
+  "@session_summary_small_text-style": {
+    "color": "#CBCECC",
+    "fontSize": "@default-font-size-large-small",
+    "margin": "12 0 0 0",
+    "maxLines": "2"
+  },
+  "@session_summary_smaller_text-style": {
+    "base": "@session_summary_small_text-style",
+    "fontSize": "14",
+    "maxLines": "1",
+    "fontSize-min": "10",
+    "fontSize-max": "14",
+    "vertical-gravity": "center"
+  },
+  "@session_summary_small_text-style_phone": "@session_summary_smaller_text-style",
+  "@session_summary_small_text-style_tablet": "@session_summary_small_text-style",
+  "@session_summary-style": {
+    "session_summary_container": {
+      "padding": "20",
+      "margin": "22"
+    },
+    "session_title": {
+      "base": "@session_summary_title_text-style",
+      "text": "TXTCLI_Current_Session",
+      "maxLines": "2"
+    },
+    "label_balance": {
+      "base": "@session_summary_small_text-style",
+      "text": "TXTCLI_Balance_at_login",
+      "margin": "20 0 0 0"
+    },
+    "info_amount_balance": {
+      "base": "@session_summary_big_text-style"
+    },
+    "label_wagers": {
+      "base": "@session_summary_small_text-style",
+      "text": "TXTCLI_Total_cumulative_wagers"
+    },
+    "info_amount_wagers": {
+      "base": "@session_summary_big_text-style"
+    },
+    "label_win": {
+      "base": "@session_summary_small_text-style",
+      "text": "TXTCLI_Session_win"
+    },
+    "info_amount_win": {
+      "base": "@session_summary_big_text-style"
+    },
+    "label_loss": {
+      "base": "@session_summary_small_text-style",
+      "text": "TXTCLI_Session_loss"
+    },
+    "info_amount_loss": {
+      "base": "@session_summary_big_text-style"
+    },
+    "label_win_loss": {
+      "base": "@session_summary_small_text-style",
+      "text": "TXTCLI_Session_win_loss"
+    },
+    "info_amount_win_loss": {
+      "base": "@session_summary_big_text-style"
+    },
+    "limits_title": {
+      "base": "@session_summary_title_text-style",
+      "text": "TXTCLI_Your_Gaming_Limits",
+      "maxLines": "2"
+    },
+    "label_withdrawal_limits": {
+      "base": "@session_summary_small_text-style",
+      "text": "TXTCLI_Automatic_Withdrawal_Limit",
+      "margin": "20 0 0 0"
+    },
+    "info_amount_withdrawal_limits": {
+      "base": "@session_summary_big_text-style",
+      "text": "TXTCLI_None"
+    },
+    "deposit_limits_layout": {
+      "margin": "20 8 0 0"
+    },
+    "login_time_limits_layout": {
+      "margin": "0 0 0 8"
+    },
+    "deposit_limits_title": {
+      "base": "@session_summary_mid_text-style",
+      "text": "TXTCLI_Deposit_Limits"
+    },
+    "login_time_limits_title": {
+      "base": "@session_summary_mid_text-style",
+      "text": "TXTCLI_Login_Time_Limits"
+    },
+    "label_daily_deposit_limits": {
+      "base": "@session_summary_small_text-style_{app.device}",
+      "text": "TXTCLI_Daily"
+    },
+    "label_weekly_deposit_limits": {
+      "base": "@session_summary_small_text-style_{app.device}",
+      "text": "TXTCLI_Weekly"
+    },
+    "label_monthly_deposit_limits": {
+      "base": "@session_summary_small_text-style_{app.device}",
+      "text": "TXTCLI_Monthly"
+    },
+    "label_daily_login_time_limits": {
+      "base": "@session_summary_small_text-style_{app.device}",
+      "text": "TXTCLI_Daily"
+    },
+    "label_weekly_login_time_limits": {
+      "base": "@session_summary_small_text-style_{app.device}",
+      "text": "TXTCLI_Weekly"
+    },
+    "label_monthly_login_time_limits": {
+      "base": "@session_summary_small_text-style_{app.device}",
+      "text": "TXTCLI_Monthly"
+    },
+    "info_amount_daily_deposit_limits": {
+      "base": "@session_summary_mid_text-style_{app.device}",
+      "text": "TXTCLI_None"
+    },
+    "info_amount_weekly_deposit_limits": {
+      "base": "@session_summary_mid_text-style_{app.device}",
+      "text": "TXTCLI_None"
+    },
+    "info_amount_monthly_deposit_limits": {
+      "base": "@session_summary_mid_text-style_{app.device}",
+      "text": "TXTCLI_None"
+    },
+    "info_amount_daily_login_time_limits": {
+      "base": "@session_summary_mid_text-style_{app.device}",
+      "text": "TXTCLI_None"
+    },
+    "info_amount_weekly_login_time_limits": {
+      "base": "@session_summary_mid_text-style_{app.device}",
+      "text": "TXTCLI_None"
+    },
+    "info_amount_monthly_login_time_limits": {
+      "base": "@session_summary_mid_text-style_{app.device}",
+      "text": "TXTCLI_None"
+    },
+    "session_summary_close": {
+      "bgnd": "@default-color-transparent",
+      "uri-normal": "&ic_close_white",
+      "uri-pressed": "&ic_close_white_pressed",
+      "margin": "5 15 0 0"
+    },
+    "history_link_img": {
+      "size": {
+        "w": "44",
+        "h": "44"
+      },
+      "tint": "@starsGreen-color",
+      "margin": "0 0 8 10",
+      "uri-normal": "&ic_pkr_history"
+    },
+    "history_link_text": {
+      "text": "TXTCLI_History",
+      "color": "@starsGreen-color",
+      "underline": "true"
+    }
+  },
+  "@sport_exchange_style": {
+    "sportsbook_main_layout": {
+      "bgnd": "&bg_exchange_switch",
+      "margin": "0 16"
+    },
+    "sportsbook_layout": {
+      "margin": "2"
+    },
+    "image_sports": {
+      "uri-normal": "&ic_exchange_football",
+      "size": {
+        "w": "19",
+        "h": "19"
+      },
+      "margin": "0 2 0 0"
+    },
+    "text_sports": {
+      "color": "@default-color-white",
+      "vertical-gravity": "center",
+      "margin": "0 0 0 2",
+      "fontSize": "@default-font-size",
+      "text": "TXTWCL_Sportsbook"
+    },
+    "exchange_layout": {
+      "margin": "2"
+    },
+    "image_exchange": {
+      "uri-normal": "&ic_exchange_arrows",
+      "size": {
+        "w": "19",
+        "h": "19"
+      },
+      "margin": "0 2 0 0"
+    },
+    "text_exchange": {
+      "color": "@default-color-white",
+      "vertical-gravity": "center",
+      "margin": "0 0 0 2",
+      "fontSize": "@default-font-size",
+      "text": "TXTCLI_Exchange_1"
+    },
+    "pse_switch": {
+      "height": "34",
+      "margin": "8 16",
+      "hidden": "true"
+    },
+    "sport_exchange_selected_color": "@default-color-white",
+    "sport_exchange_deselected_color": "#CDCDCD"
+  },
+  "@legal-footer-style": {
+    "fblLogos": {
+      "width": "0",
+      "padding": "14",
+      "height": "wrap_content",
+      "bgnd": "@default-color-black"
+    },
+    "tvHtml": {
+      "width": "0",
+      "height": "wrap_content",
+      "bgnd": "#191919",
+      "padding": "24 16 0 16",
+      "color": "#D1D1D1",
+      "font": "@default-font",
+      "fontSize": "@default-font-size-medium-small",
+      "lineSpacing": "10"
+    },
+    "tvClock": {
+      "width": "0",
+      "height": "40",
+      "padding": "0 16",
+      "bgnd": "#212121",
+      "color": "#D1D1D1",
+      "font": "@default-font",
+      "fontSize": "@default-font-size-medium-small"
+    },
+    "footerLogo": {
+      "width": "wrap_content",
+      "padding": "5 5 5 5",
+      "height": "40"
+    }
+  },
+  "@legal-footer-poker-style": {
+    "base": "@legal-footer-style",
+    "brand": "PS"
+  },
+  "@legal-footer-casino-style": {
+    "base": "@legal-footer-style",
+    "brand": "SC"
+  },
+  "@legal-footer-sports-style": {
+    "base": "@legal-footer-style",
+    "brand": "BS"
+  }
+}

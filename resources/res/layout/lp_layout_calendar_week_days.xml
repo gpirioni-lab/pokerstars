@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:gravity="center" android:orientation="horizontal" android:id="@+id/llTitleWeekContainer" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <com.liveperson.lpdatepicker.ui.CustomTextView android:id="@+id/tvDayOfWeek1" android:tag="1st" app:font_name="@string/custom_font_name_non_conversation_feed" style="@style/LPStyle.WeekDayTitle"/>
+    <com.liveperson.lpdatepicker.ui.CustomTextView android:id="@+id/tvDayOfWeek2" android:tag="2nd" app:font_name="@string/custom_font_name_non_conversation_feed" style="@style/LPStyle.WeekDayTitle"/>
+    <com.liveperson.lpdatepicker.ui.CustomTextView android:id="@+id/tvDayOfWeek3" android:tag="3rd" app:font_name="@string/custom_font_name_non_conversation_feed" style="@style/LPStyle.WeekDayTitle"/>
+    <com.liveperson.lpdatepicker.ui.CustomTextView android:id="@+id/tvDayOfWeek4" android:tag="4th" app:font_name="@string/custom_font_name_non_conversation_feed" style="@style/LPStyle.WeekDayTitle"/>
+    <com.liveperson.lpdatepicker.ui.CustomTextView android:id="@+id/tvDayOfWeek5" android:tag="5th" app:font_name="@string/custom_font_name_non_conversation_feed" style="@style/LPStyle.WeekDayTitle"/>
+    <com.liveperson.lpdatepicker.ui.CustomTextView android:id="@+id/tvDayOfWeek6" android:tag="6th" app:font_name="@string/custom_font_name_non_conversation_feed" style="@style/LPStyle.WeekDayTitle"/>
+    <com.liveperson.lpdatepicker.ui.CustomTextView android:id="@+id/tvDayOfWeek7" android:tag="7th" app:font_name="@string/custom_font_name_non_conversation_feed" style="@style/LPStyle.WeekDayTitle"/>
+</LinearLayout>

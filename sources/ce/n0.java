@@ -1,0 +1,15 @@
+package ce;
+
+public final /* synthetic */ class n0 implements Runnable {
+
+    /* renamed from: a  reason: collision with root package name */
+    public final /* synthetic */ s0 f20777a;
+
+    public /* synthetic */ n0(s0 s0Var) {
+        this.f20777a = s0Var;
+    }
+
+    public final void run() {
+        s0.l0(this.f20777a);
+    }
+}

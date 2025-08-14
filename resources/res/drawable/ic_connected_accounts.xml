@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:height="40dp" android:width="40dp" android:viewportWidth="32" android:viewportHeight="32">
+    <group android:translateX="6" android:translateY="5">
+        <path android:fillColor="#fff" android:pathData="M11.2771,10.5634 C10.8451,9.8264 8.7841,7.6994 8.4681,7.4304 C8.2601,7.2524 8.2371,6.9414 8.4161,6.7354 C8.5961,6.5274 8.9081,6.5054 9.1161,6.6834 C9.1741,6.7324 11.5121,9.0014 12.1371,10.0694" android:strokeWidth="1"/>
+        <group android:translateY="5.8162">
+            <path android:fillColor="#fff" android:pathData="M8.5413,9.1051 L1.1743,9.1051 C0.5263,9.1051 -0.0007,8.5911 -0.0007,7.9591 L-0.0007,5.8181 C-0.0007,3.8991 3.4133,0.6421 3.5013,0.5661 C3.7093,0.3911 4.0203,0.4111 4.2023,0.6191 C4.3813,0.8231 4.3573,1.1351 4.1503,1.3131 C3.6403,1.7511 0.9933,4.6021 0.9933,5.8181 L0.9933,7.9591 C0.9933,8.0471 1.0743,8.1191 1.1743,8.1191 L8.7643,8.1191" android:strokeWidth="1"/>
+        </group>
+        <path android:fillColor="#fff" android:pathData="M 13.8738 14.4165 L 12.3778 12.8005 L 13.8738 11.1845 Z" android:strokeWidth="1"/>
+        <path android:fillColor="#fff" android:pathData="M17.4168,15.3999 L16.4168,15.3999 C16.4168,14.2969 15.2288,13.3999 13.7668,13.3999 L13.7668,12.3999 C15.7788,12.3999 17.4168,13.7459 17.4168,15.3999" android:strokeWidth="1"/>
+        <path android:fillColor="#fff" android:pathData="M 15.202 19.8159 L 15.202 16.5869 L 16.698 18.1989 Z" android:strokeWidth="1"/>
+        <path android:fillColor="#fff" android:pathData="M15.2498,18.6001 C13.2368,18.6001 11.6008,17.2541 11.6008,15.6001 L12.6008,15.6001 C12.6008,16.7031 13.7888,17.6001 15.2498,17.6001 L15.2498,18.6001 Z" android:strokeWidth="1"/>
+        <path android:fillColor="#fff" android:pathData="M14.3748,21.8159 C10.9788,21.8159 8.2168,19.0539 8.2168,15.6579 C8.2168,12.2629 10.9788,9.4999 14.3748,9.4999 C17.7708,9.4999 20.5328,12.2629 20.5328,15.6579 C20.5328,19.0539 17.7708,21.8159 14.3748,21.8159 M14.3748,10.2899 C11.4148,10.2899 9.0058,12.6979 9.0058,15.6579 C9.0058,18.6189 11.4148,21.0269 14.3748,21.0269 C17.3348,21.0269 19.7428,18.6189 19.7428,15.6579 C19.7428,12.6979 17.3348,10.2899 14.3748,10.2899" android:strokeWidth="1"/>
+        <group android:translateX="2" android:translateY="0.8162">
+            <path android:fillColor="#fff" android:pathData="M4.2166,1.1838 C2.8386,1.1838 1.7166,2.3058 1.7166,3.6838 C1.7166,5.0618 2.8386,6.1838 4.2166,6.1838 C5.5946,6.1838 6.7166,5.0618 6.7166,3.6838 C6.7166,2.3058 5.5946,1.1838 4.2166,1.1838 M4.2166,7.1838 C2.2866,7.1838 0.7166,5.6138 0.7166,3.6838 C0.7166,1.7538 2.2866,0.1838 4.2166,0.1838 C6.1466,0.1838 7.7166,1.7538 7.7166,3.6838 C7.7166,5.6138 6.1466,7.1838 4.2166,7.1838" android:strokeWidth="1"/>
+        </group>
+    </group>
+</vector>

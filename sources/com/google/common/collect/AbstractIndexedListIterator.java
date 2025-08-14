@@ -1,0 +1,62 @@
+package com.google.common.collect;
+
+import com.google.common.annotations.GwtCompatible;
+import com.google.common.base.Preconditions;
+import java.util.NoSuchElementException;
+
+@GwtCompatible
+@ElementTypesAreNonnullByDefault
+abstract class AbstractIndexedListIterator<E> extends UnmodifiableListIterator<E> {
+    private int position;
+    private final int size;
+
+    protected AbstractIndexedListIterator(int i10) {
+        this(i10, 0);
+    }
+
+    /* access modifiers changed from: protected */
+    @ParametricNullness
+    public abstract E get(int i10);
+
+    public final boolean hasNext() {
+        return this.position < this.size;
+    }
+
+    public final boolean hasPrevious() {
+        return this.position > 0;
+    }
+
+    @ParametricNullness
+    public final E next() {
+        if (hasNext()) {
+            int i10 = this.position;
+            this.position = i10 + 1;
+            return get(i10);
+        }
+        throw new NoSuchElementException();
+    }
+
+    public final int nextIndex() {
+        return this.position;
+    }
+
+    @ParametricNullness
+    public final E previous() {
+        if (hasPrevious()) {
+            int i10 = this.position - 1;
+            this.position = i10;
+            return get(i10);
+        }
+        throw new NoSuchElementException();
+    }
+
+    public final int previousIndex() {
+        return this.position - 1;
+    }
+
+    protected AbstractIndexedListIterator(int i10, int i11) {
+        Preconditions.checkPositionIndex(i11, i10);
+        this.size = i10;
+        this.position = i11;
+    }
+}

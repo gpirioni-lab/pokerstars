@@ -1,0 +1,5152 @@
+{
+  "l10n": {
+    "cashout": {
+      "_KEY_": "{static.license:RUSO}",
+      "*": "{i18n.TXTWCL_Refund}",
+      "0": "{i18n.TXTCLI_Withdraw}"
+    },
+    "table_games": "{i18n.TXTMOB_Card_X_Table}",
+    "table_games_mp": "{i18n.TXTMOB_Multi_Player}",
+    "jackpot_games": {
+      "_KEY_": "{cfg.lobbyBar}",
+      "*": "{i18n.TXTMOB_Jackpots_2}",
+      "0": "{i18n.TXTMOB_Jackpot_Games}"
+    },
+    "sotd": {
+      "_KEY_": "{static.license:RO}",
+      "0": "{i18n.TXTMOB_Free_to_Play}",
+      "*": "Rotirea Zilei"
+    },
+    "spooky_slots": "{i18n.TXTWCL_Spooky_Slots}",
+    "exclusive_slot_games": "{i18n.TXTMOB_Exclusive}",
+    "slots": {
+      "_KEY_": "{static.license:USNJ|USPA|USMI}",
+      "true": "{i18n.TXTMOB_Popular_Slots}",
+      "false": {
+        "_KEY_": "{cfg.lobbyBar}",
+        "*": "Top Games",
+        "0": "{i18n.TXTCLI_Popular}"
+      }
+    },
+    "new_slots": "{i18n.TXTCLI_New}",
+    "creepy_new": "{i18n.TXTMOB_Creepy_X_New}",
+    "video_poker": "{i18n.TXTCLI_Video_Poker}",
+    "pff_casino_poker": "{i18n.TXTCLI_Video_Poker}",
+    "live_dealer": "{i18n.TXTCLI_Live_Casino}",
+    "my_games": "{i18n.TXTCLI_My_Games}",
+    "custom_games": "{i18n.TXTMOB_Staff_Pick}",
+    "custom_games_vegas": "{i18n.TXTMOB_Jackpot_Games}",
+    "showtime_vegas": "{i18n.TXTMOB_Showtime}",
+    "featured_games": {
+      "_KEY_": "{static.license:USNJ|USPA|USMI}",
+      "*": "{i18n.TXTMOB_Featured_Games}",
+      "0": {
+        "_KEY_": "{cfg.lobbyBar}",
+        "*": "{i18n.TXTMOB_Featured_by_XXPokerBrandXX}",
+        "0": "{i18n.TXTMOB_PokerStars_Picks}"
+      }
+    },
+    "rapid_rewards": "{i18n.TXTMOB_High5_Rapid_Rewards}",
+    "pff_slots": "{i18n.TXTMOB_Slots___Play_for_Fun}",
+    "pff_table_games": "{i18n.TXTMOB_Card_X_Table___Play_for_Fun}",
+    "pff_video_poker": "{i18n.TXTMOB_Video_Poker___Play_for_Fun}",
+    "playtech_vegas": "{i18n.TXTMOB_New_Slots}",
+    "girls_vegas": "{i18n.TXTMOB_Girl_Power}",
+    "popular": "{i18n.TXTMOB_Popular_Games}",
+    "girls": "{i18n.TXTMOB_Ladies_First}",
+    "albums_title": "{i18n.TXTMOB_Multi_Limits}",
+    "free_spin_bonuses": "{i18n.TXTCLI_Free_Spins}",
+    "high_roller": "{i18n.TXTCLI_High_Roller}",
+    "daily_jackpots": "{i18n.TXTWCL_Daily_Jackpots}",
+    "recently_played": "{i18n.TXTMOB_Recently_Played}",
+    "instawin": "{i18n.TXTWCL_Instant_Win}",
+    "megaways": "Megaways™",
+    "game_of_the_week": "{i18n.TXTMOB_Game_of_the_Week}",
+    "seasonal": "{i18n.TXTMOB_Seasonal}",
+    "seasonal2": "{i18n.TXTMOB_Seasonal}",
+    "recommended_games": "{i18n.TXTMOB_We_think_youXll_like}",
+    "daily_drops_and_wins": "{i18n.TXTMOB_Daily_Drops_And_Wins}",
+    "back_of_the_net": "{i18n.TXTMOB_Back_of_the_net}",
+    "pm-slots": "{i18n.TXTCLI_Play_Money}",
+    "rm-slots": "{i18n.TXTCLI_Real_Money}",
+    "must_drop_games": "{i18n.TXTMOB_Must_Go_Jackpots}",
+    "promotions": {
+      "_KEY_": "{app.shortlicense}",
+      "es": "Ofertas",
+      "*": "{i18n.TXTCLI_Promotions}"
+    },
+    "trick_or_treat": {
+      "_KEY_": "{static.license:UK}",
+      "*": "Spooktacular Slots",
+      "0": "{i18n.TXTMOB_Trick_or_treat}"
+    },
+    "a_christmas_spin": "{i18n.TXTMOB_A_Christmas_Spin}",
+    "epic_christmas": "{i18n.TXTMOB_Epic_Christmas}",
+    "games_global": "Games Global",
+    "net_ent_showdown": "NetEnt Showdown",
+    "igt_march_mania": "IGT March Mania",
+    "huge_multipliers": "Huge Multipliers",
+    "animals": "Animals",
+    "space": "Out of this World",
+    "game_help": "Game Help"
+  },
+  "uuidMapping": {
+    "SwapTheFlopRealPS": "table_games",
+    "SwapTheFlopFunPS": "table_games",
+    "HoldemSwitchReal": "table_games",
+    "HoldemSwitchFun": "table_games"
+  },
+  "gTypeMapping": {
+    "slots": [
+      111,
+      112,
+      114,
+      119,
+      202,
+      204,
+      205,
+      206,
+      207,
+      208,
+      209,
+      210,
+      211,
+      212,
+      300,
+      1000,
+      1001,
+      1003,
+      1004,
+      1005,
+      1006,
+      1007,
+      1008,
+      1010,
+      1011,
+      1012,
+      1013,
+      1014,
+      1015,
+      1016,
+      1017,
+      1018,
+      1020,
+      1021,
+      1022,
+      3000,
+      3001,
+      3002,
+      3003,
+      3004,
+      3005
+    ],
+    "live_dealer": [
+      1002,
+      1009,
+      1019
+    ],
+    "table_games": [
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      108,
+      113,
+      115,
+      2003,
+      2005,
+      2014,
+      2020
+    ],
+    "video_poker": [
+      199,
+      200
+    ],
+    "web_poker": [
+      16384
+    ],
+    "poker": [
+      16385
+    ]
+  },
+  "classifications": {
+    "1002_11": [
+      "exclusive",
+      "live",
+      "roulette"
+    ],
+    "199_17": [
+      "poker",
+      "table_games",
+      "video_poker"
+    ],
+    "1002_6": [
+      "live",
+      "poker"
+    ],
+    "1002_5": [
+      "live",
+      "poker"
+    ],
+    "204_1": [
+      "exclusive",
+      "jackpot",
+      "slots"
+    ],
+    "115_1": [
+      "baccarat",
+      "baccarat_sicbo",
+      "table_games"
+    ],
+    "200_10": [
+      "poker",
+      "table_games",
+      "video_poker"
+    ],
+    "200_14": [
+      "poker",
+      "table_games",
+      "video_poker"
+    ],
+    "3002_2": [
+      "jackpot",
+      "slots"
+    ],
+    "199_15": [
+      "poker",
+      "table_games",
+      "video_poker"
+    ],
+    "100_5": [
+      "blackjack",
+      "table_games"
+    ],
+    "100_7": [
+      "blackjack",
+      "table_games"
+    ],
+    "112_1": [
+      "blackjack",
+      "table_games"
+    ],
+    "113_101": [
+      "roulette",
+      "table_games"
+    ],
+    "1002_1": [
+      "blackjack",
+      "live"
+    ],
+    "1002_2": [
+      "exclusive",
+      "live",
+      "roulette"
+    ],
+    "1002_3": [
+      "baccarat_sicbo",
+      "live"
+    ],
+    "1002_48": [],
+    "1002_4": [
+      "live",
+      "poker"
+    ],
+    "3001_2": [
+      "exclusive",
+      "slots"
+    ],
+    "3001_3": [
+      "exclusive",
+      "jackpot",
+      "slots"
+    ],
+    "3001_6": [
+      "jackpot",
+      "slots"
+    ],
+    "3001_11": [
+      "jackpot",
+      "slots"
+    ],
+    "205_1": [
+      "exclusive",
+      "jackpot",
+      "slots"
+    ],
+    "200_18": [
+      "poker",
+      "table_games",
+      "video_poker"
+    ],
+    "199_6": [
+      "poker",
+      "table_games",
+      "video_poker"
+    ],
+    "200_7": [
+      "poker",
+      "table_games",
+      "video_poker"
+    ],
+    "199_11": [
+      "poker",
+      "table_games",
+      "video_poker"
+    ],
+    "200_8": [
+      "poker",
+      "table_games",
+      "video_poker"
+    ],
+    "200_9": [
+      "poker",
+      "table_games",
+      "video_poker"
+    ],
+    "200_16": [
+      "poker",
+      "table_games",
+      "video_poker"
+    ],
+    "3001_5": [
+      "exclusive",
+      "jackpot",
+      "slots"
+    ],
+    "3001_4": [
+      "exclusive",
+      "jackpot",
+      "slots"
+    ],
+    "200_13": [
+      "poker",
+      "table_games",
+      "video_poker"
+    ],
+    "3002_1": [
+      "jackpot",
+      "slots"
+    ],
+    "208_1": [
+      "exclusive",
+      "jackpot",
+      "slots"
+    ],
+    "114_114": [
+      "poker",
+      "table_games"
+    ],
+    "207_1": [
+      "jackpot",
+      "slots"
+    ],
+    "101_101": [
+      "roulette",
+      "table_games"
+    ],
+    "1002_7": [
+      "exclusive",
+      "live",
+      "poker"
+    ],
+    "1006_37": [
+      "jackpot",
+      "slots"
+    ],
+    "1006_52": [
+      "jackpot",
+      "slots"
+    ],
+    "1006_59": [
+      "jackpot",
+      "slots"
+    ],
+    "1006_60": [
+      "jackpot",
+      "slots"
+    ],
+    "1003_72": [
+      "jackpot",
+      "slots"
+    ],
+    "1002_13": [
+      "game_shows",
+      "live"
+    ],
+    "1002_14": [
+      "live",
+      "roulette"
+    ],
+    "1000_158": [
+      "jackpot",
+      "slots"
+    ],
+    "1000_193": [
+      "jackpot",
+      "slots"
+    ],
+    "1000_190": [
+      "exclusive",
+      "slots"
+    ],
+    "1000_192": [
+      "exclusive",
+      "slots"
+    ],
+    "1006_62": [
+      "jackpot",
+      "slots"
+    ],
+    "1000_215": [
+      "exclusive",
+      "slots"
+    ],
+    "1000_212": [
+      "exclusive",
+      "slots"
+    ],
+    "1002_15": [
+      "live",
+      "roulette"
+    ],
+    "1002_17": [
+      "live",
+      "roulette"
+    ],
+    "1006_100": [
+      "jackpot",
+      "slots"
+    ],
+    "1002_16": [
+      "live",
+      "poker"
+    ],
+    "1006_99": [
+      "jackpot",
+      "slots"
+    ],
+    "1006_57": [
+      "jackpot",
+      "slots"
+    ],
+    "1011_5": [
+      "jackpot",
+      "slots"
+    ],
+    "1002_18": [
+      "baccarat",
+      "baccarat_sicbo",
+      "live"
+    ],
+    "1002_19": [
+      "baccarat_sicbo",
+      "live"
+    ],
+    "1000_214": [
+      "jackpot",
+      "slots"
+    ],
+    "1000_292": [
+      "jackpot",
+      "slots"
+    ],
+    "1000_291": [
+      "jackpot",
+      "slots"
+    ],
+    "1006_103": [
+      "jackpot",
+      "slots"
+    ],
+    "1005_153": [],
+    "1006_63": [
+      "jackpot",
+      "slots"
+    ],
+    "1006_61": [
+      "jackpot",
+      "slots"
+    ],
+    "1000_336": [
+      "jackpot",
+      "slots"
+    ],
+    "1006_117": [
+      "jackpot",
+      "slots"
+    ],
+    "1006_111": [
+      "jackpot",
+      "slots"
+    ],
+    "1006_116": [
+      "jackpot",
+      "slots"
+    ],
+    "1006_106": [
+      "jackpot",
+      "slots"
+    ],
+    "1006_150": [
+      "jackpot",
+      "slots"
+    ],
+    "1006_145": [
+      "jackpot",
+      "slots"
+    ],
+    "1006_165": [
+      "jackpot",
+      "slots"
+    ],
+    "1006_147": [
+      "jackpot",
+      "slots"
+    ],
+    "1003_113": [
+      "jackpot",
+      "slots"
+    ],
+    "1002_23": [
+      "blackjack",
+      "live"
+    ],
+    "3000_1": [
+      "jackpot",
+      "slots"
+    ],
+    "1006_155": [
+      "jackpot",
+      "slots"
+    ],
+    "1006_153": [
+      "jackpot",
+      "slots"
+    ],
+    "112_17": [
+      "blackjack",
+      "table_games"
+    ],
+    "1006_160": [
+      "jackpot",
+      "slots"
+    ],
+    "1002_24": [
+      "game_shows",
+      "live"
+    ],
+    "1006_149": [
+      "jackpot",
+      "slots"
+    ],
+    "1002_28": [
+      "baccarat_sicbo",
+      "live"
+    ],
+    "1002_25": [
+      "live"
+    ],
+    "1011_38": [
+      "jackpot",
+      "slots"
+    ],
+    "1006_156": [
+      "jackpot",
+      "slots"
+    ],
+    "1002_26": [
+      "live",
+      "poker"
+    ],
+    "1002_27": [
+      "blackjack",
+      "live"
+    ],
+    "1002_29": [
+      "game_shows",
+      "live"
+    ],
+    "999_1": [],
+    "1002_31": [
+      "live",
+      "poker"
+    ],
+    "3001_16": [
+      "jackpot",
+      "slots"
+    ],
+    "1006_152": [
+      "jackpot",
+      "slots"
+    ],
+    "204_2": [
+      "jackpot",
+      "slots"
+    ],
+    "205_2": [
+      "jackpot",
+      "slots"
+    ],
+    "207_2": [
+      "jackpot",
+      "slots"
+    ],
+    "208_2": [
+      "jackpot",
+      "slots"
+    ],
+    "1006_146": [
+      "jackpot",
+      "slots"
+    ],
+    "3001_9": [
+      "jackpot",
+      "slots"
+    ],
+    "1006_159": [
+      "jackpot",
+      "slots"
+    ],
+    "1006_161": [
+      "jackpot",
+      "slots"
+    ],
+    "3000_2": [
+      "jackpot",
+      "slots"
+    ],
+    "113_2": [
+      "roulette",
+      "table_games"
+    ],
+    "3001_18": [
+      "jackpot",
+      "slots"
+    ],
+    "1006_169": [
+      "jackpot",
+      "slots"
+    ],
+    "3003_14": [
+      "scratch_card"
+    ],
+    "3003_4": [
+      "scratch_card"
+    ],
+    "3003_11": [
+      "scratch_card"
+    ],
+    "3003_12": [
+      "scratch_card"
+    ],
+    "3003_13": [
+      "scratch_card"
+    ],
+    "212_2": [
+      "jackpot",
+      "slots"
+    ],
+    "113_3": [
+      "roulette",
+      "table_games"
+    ],
+    "1003_152": [
+      "jackpot",
+      "slots"
+    ],
+    "1017_47": [
+      "jackpot",
+      "slots"
+    ],
+    "1017_48": [
+      "jackpot",
+      "slots"
+    ],
+    "1017_52": [
+      "jackpot",
+      "slots"
+    ],
+    "1017_53": [
+      "jackpot",
+      "slots"
+    ],
+    "1017_54": [
+      "jackpot",
+      "slots"
+    ],
+    "1017_55": [
+      "jackpot",
+      "slots"
+    ],
+    "1017_57": [
+      "jackpot",
+      "slots"
+    ],
+    "1017_75": [
+      "jackpot",
+      "slots"
+    ],
+    "1017_59": [
+      "jackpot",
+      "slots"
+    ],
+    "1017_50": [
+      "jackpot",
+      "slots"
+    ],
+    "1017_51": [
+      "jackpot",
+      "slots"
+    ],
+    "1017_60": [
+      "jackpot",
+      "slots"
+    ],
+    "1017_61": [
+      "jackpot",
+      "slots"
+    ],
+    "1017_62": [
+      "jackpot",
+      "slots"
+    ],
+    "1017_63": [
+      "jackpot",
+      "slots"
+    ],
+    "1017_66": [
+      "jackpot",
+      "slots"
+    ],
+    "1017_65": [
+      "jackpot",
+      "slots"
+    ],
+    "1017_56": [
+      "jackpot",
+      "slots"
+    ],
+    "1017_4": [
+      "jackpot",
+      "slots"
+    ],
+    "1017_7": [
+      "jackpot",
+      "slots"
+    ],
+    "1017_58": [
+      "jackpot",
+      "slots"
+    ],
+    "1017_64": [
+      "jackpot",
+      "slots"
+    ],
+    "199_7": [
+      "poker",
+      "table_games",
+      "video_poker"
+    ],
+    "1017_83": [
+      "jackpot",
+      "slots"
+    ],
+    "1014_27": [
+      "jackpot",
+      "slots"
+    ],
+    "1019_1": [
+      "blackjack",
+      "live"
+    ],
+    "1019_2": [
+      "exclusive",
+      "live",
+      "roulette"
+    ],
+    "1019_27": [
+      "live",
+      "roulette"
+    ],
+    "1019_30": [
+      "blackjack",
+      "live"
+    ],
+    "1019_11": [
+      "game_shows",
+      "live"
+    ],
+    "1019_29": [
+      "blackjack",
+      "live"
+    ],
+    "1019_12": [
+      "blackjack",
+      "live"
+    ],
+    "1019_20": [
+      "live",
+      "roulette"
+    ],
+    "1019_6": [
+      "baccarat",
+      "baccarat_sicbo",
+      "live"
+    ],
+    "1019_3": [
+      "baccarat",
+      "baccarat_sicbo",
+      "live"
+    ],
+    "1019_10": [
+      "live",
+      "poker"
+    ],
+    "1019_4": [
+      "live",
+      "poker"
+    ],
+    "1019_13": [
+      "live",
+      "roulette"
+    ],
+    "1019_31": [
+      "game_shows",
+      "live"
+    ],
+    "1019_14": [
+      "live",
+      "roulette"
+    ],
+    "1000_462": [
+      "scratch_card"
+    ],
+    "1017_94": [
+      "jackpot",
+      "slots"
+    ],
+    "3001_14": [
+      "jackpot",
+      "slots"
+    ],
+    "1000_513": [
+      "scratch_card"
+    ],
+    "1017_81": [
+      "scratch_card"
+    ],
+    "1002_38": [
+      "live"
+    ],
+    "1000_466": [
+      "scratch_card"
+    ],
+    "1000_463": [
+      "scratch_card"
+    ],
+    "3003_6": [
+      "scratch_card"
+    ],
+    "3003_5": [],
+    "1017_97": [
+      "jackpot",
+      "slots"
+    ],
+    "1019_32": [
+      "game_shows",
+      "live",
+      "roulette"
+    ],
+    "3002_8": [
+      "jackpot",
+      "slots"
+    ],
+    "3001_10": [
+      "jackpot",
+      "slots"
+    ],
+    "1000_464": [
+      "scratch_card"
+    ],
+    "199_13": [
+      "poker",
+      "table_games",
+      "video_poker"
+    ],
+    "199_9": [
+      "poker",
+      "table_games",
+      "video_poker"
+    ],
+    "3002_7": [
+      "jackpot",
+      "slots"
+    ],
+    "1014_14": [
+      "jackpot",
+      "slots"
+    ],
+    "1014_52": [
+      "jackpot",
+      "slots"
+    ],
+    "1002_42": [
+      "blackjack",
+      "live"
+    ],
+    "1017_99": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_8": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_1": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_9": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_10": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_11": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_12": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_13": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_3": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_14": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_4": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_15": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_16": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_17": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_18": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_19": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_20": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_21": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_22": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_23": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_24": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_115": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_25": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_26": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_27": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_28": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_29": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_30": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_103": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_31": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_32": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_33": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_34": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_35": [
+      "jackpot"
+    ],
+    "1015_36": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_37": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_38": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_39": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_104": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_40": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_108": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_41": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_42": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_43": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_44": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_45": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_47": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_5": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_48": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_50": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_51": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_52": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_53": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_6": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_55": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_56": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_57": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_58": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_60": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_61": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_62": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_63": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_64": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_65": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_66": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_67": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_68": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_107": [
+      "jackpot",
+      "slots"
+    ],
+    "1002_43": [
+      "game_shows",
+      "live"
+    ],
+    "199_14": [
+      "poker",
+      "table_games",
+      "video_poker"
+    ],
+    "1014_18": [
+      "jackpot",
+      "slots"
+    ],
+    "1014_2": [
+      "jackpot",
+      "slots"
+    ],
+    "199_8": [
+      "poker",
+      "table_games",
+      "video_poker"
+    ],
+    "1019_33": [
+      "blackjack",
+      "live"
+    ],
+    "1014_8": [
+      "jackpot",
+      "slots"
+    ],
+    "1014_17": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_110": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_114": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_116": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_118": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_119": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_120": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_121": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_126": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_112": [
+      "jackpot",
+      "slots"
+    ],
+    "3001_17": [
+      "jackpot",
+      "slots"
+    ],
+    "199_10": [
+      "poker",
+      "table_games",
+      "video_poker"
+    ],
+    "1002_41": [
+      "live"
+    ],
+    "1014_53": [
+      "jackpot",
+      "slots"
+    ],
+    "199_16": [
+      "poker",
+      "table_games",
+      "video_poker"
+    ],
+    "1002_33": [
+      "baccarat_sicbo",
+      "live"
+    ],
+    "1019_8": [
+      "live",
+      "roulette"
+    ],
+    "1019_38": [
+      "live",
+      "roulette"
+    ],
+    "1019_36": [
+      "blackjack",
+      "live"
+    ],
+    "1002_45": [
+      "live",
+      "roulette"
+    ],
+    "1014_51": [
+      "jackpot",
+      "slots"
+    ],
+    "3001_15": [
+      "jackpot",
+      "slots"
+    ],
+    "1017_108": [
+      "scratch_card"
+    ],
+    "1014_36": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_128": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_113": [
+      "jackpot",
+      "slots"
+    ],
+    "1014_16": [
+      "jackpot",
+      "slots"
+    ],
+    "1014_19": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_125": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_131": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_132": [
+      "jackpot",
+      "slots"
+    ],
+    "3001_33": [
+      "scratch_card"
+    ],
+    "1019_37": [
+      "baccarat_sicbo",
+      "live"
+    ],
+    "1015_111": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_152": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_154": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_138": [
+      "jackpot",
+      "slots"
+    ],
+    "1017_120": [
+      "jackpot",
+      "slots"
+    ],
+    "3003_10": [
+      "jackpot",
+      "slots"
+    ],
+    "3003_18": [
+      "jackpot",
+      "slots"
+    ],
+    "3003_19": [
+      "jackpot",
+      "slots"
+    ],
+    "1000_589": [
+      "jackpot",
+      "slots"
+    ],
+    "1017_128": [
+      "jackpot",
+      "slots"
+    ],
+    "1006_186": [
+      "jackpot",
+      "slots"
+    ],
+    "1014_104": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_158": [
+      "jackpot",
+      "slots"
+    ],
+    "3001_27": [
+      "scratch_card"
+    ],
+    "1017_118": [
+      "scratch_card"
+    ],
+    "1017_110": [
+      "scratch_card"
+    ],
+    "1015_161": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_160": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_162": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_163": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_164": [
+      "jackpot",
+      "slots"
+    ],
+    "1019_46": [
+      "game_shows",
+      "live"
+    ],
+    "1017_137": [
+      "jackpot",
+      "slots"
+    ],
+    "1019_49": [
+      "live"
+    ],
+    "1019_40": [
+      "game_shows",
+      "live"
+    ],
+    "1002_49": [
+      "live",
+      "roulette"
+    ],
+    "3001_24": [
+      "jackpot",
+      "slots"
+    ],
+    "199_18": [
+      "poker",
+      "table_games",
+      "video_poker"
+    ],
+    "1017_139": [
+      "jackpot",
+      "slots"
+    ],
+    "1017_141": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_199": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_201": [
+      "jackpot",
+      "slots"
+    ],
+    "1019_48": [],
+    "1019_54": [
+      "blackjack",
+      "live"
+    ],
+    "1017_149": [
+      "jackpot",
+      "slots"
+    ],
+    "1014_109": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_208": [
+      "jackpot",
+      "slots"
+    ],
+    "1017_151": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_207": [
+      "jackpot",
+      "slots"
+    ],
+    "1019_52": [
+      "baccarat",
+      "baccarat_sicbo",
+      "live"
+    ],
+    "1006_198": [
+      "jackpot",
+      "slots"
+    ],
+    "3003_31": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_218": [
+      "jackpot",
+      "slots"
+    ],
+    "1006_216": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_216": [
+      "jackpot",
+      "slots"
+    ],
+    "1019_58": [
+      "live",
+      "roulette"
+    ],
+    "1015_219": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_220": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_221": [
+      "jackpot",
+      "slots"
+    ],
+    "1002_53": [
+      "live",
+      "roulette"
+    ],
+    "1017_160": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_222": [
+      "jackpot",
+      "slots"
+    ],
+    "1021_83": [
+      "jackpot",
+      "slots"
+    ],
+    "1021_86": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_223": [
+      "jackpot",
+      "slots"
+    ],
+    "1006_232": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_224": [
+      "jackpot",
+      "slots"
+    ],
+    "1021_82": [
+      "jackpot",
+      "slots"
+    ],
+    "1021_84": [
+      "jackpot",
+      "slots"
+    ],
+    "1021_85": [
+      "jackpot",
+      "slots"
+    ],
+    "1021_87": [
+      "jackpot",
+      "slots"
+    ],
+    "1021_81": [
+      "jackpot",
+      "slots"
+    ],
+    "3001_30": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_230": [
+      "jackpot",
+      "slots"
+    ],
+    "199_12": [
+      "jackpot",
+      "poker",
+      "table_games",
+      "video_poker"
+    ],
+    "1015_267": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_231": [
+      "jackpot",
+      "slots"
+    ],
+    "1002_56": [
+      "live",
+      "roulette"
+    ],
+    "1019_65": [
+      "blackjack",
+      "live"
+    ],
+    "3001_43": [
+      "scratch_card"
+    ],
+    "3001_51": [
+      "scratch_card"
+    ],
+    "1015_270": [
+      "jackpot",
+      "slots"
+    ],
+    "1017_175": [
+      "jackpot",
+      "slots"
+    ],
+    "199_5": [
+      "jackpot",
+      "poker",
+      "table_games",
+      "video_poker"
+    ],
+    "1015_273": [
+      "jackpot",
+      "slots"
+    ],
+    "1017_178": [
+      "jackpot",
+      "slots"
+    ],
+    "1006_248": [
+      "jackpot",
+      "slots"
+    ],
+    "1019_68": [
+      "baccarat",
+      "baccarat_sicbo",
+      "live"
+    ],
+    "1017_179": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_369": [
+      "jackpot",
+      "slots"
+    ],
+    "1006_252": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_371": [
+      "jackpot",
+      "slots"
+    ],
+    "1006_247": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_370": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_372": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_373": [
+      "jackpot",
+      "slots"
+    ],
+    "1002_60": [
+      "game_shows",
+      "live"
+    ],
+    "1015_374": [
+      "jackpot",
+      "slots"
+    ],
+    "1002_59": [
+      "live"
+    ],
+    "1015_375": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_376": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_377": [
+      "jackpot",
+      "slots"
+    ],
+    "3003_46": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_379": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_378": [
+      "jackpot",
+      "slots"
+    ],
+    "1017_184": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_405": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_406": [
+      "jackpot",
+      "slots"
+    ],
+    "3001_46": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_409": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_410": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_411": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_412": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_415": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_408": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_413": [
+      "jackpot",
+      "slots"
+    ],
+    "1017_191": [
+      "jackpot",
+      "slots"
+    ],
+    "100_11": [
+      "blackjack",
+      "table_games"
+    ],
+    "100_12": [
+      "blackjack",
+      "table_games"
+    ],
+    "100_13": [
+      "blackjack",
+      "table_games"
+    ],
+    "100_9": [
+      "blackjack",
+      "table_games"
+    ],
+    "1015_123": [
+      "jackpot",
+      "slots"
+    ],
+    "1006_107": [
+      "jackpot",
+      "slots"
+    ],
+    "200_11": [
+      "poker",
+      "table_games",
+      "video_poker"
+    ],
+    "200_17": [
+      "poker",
+      "table_games",
+      "video_poker"
+    ],
+    "200_6": [
+      "poker",
+      "table_games",
+      "video_poker"
+    ],
+    "1019_62": [
+      "live",
+      "roulette"
+    ],
+    "3001_7": [
+      "exclusive",
+      "jackpot",
+      "slots"
+    ],
+    "1002_39": [
+      "live",
+      "roulette"
+    ],
+    "1017_100": [
+      "jackpot",
+      "slots"
+    ],
+    "1005_280": [],
+    "1015_210": [],
+    "1019_66": [
+      "blackjack",
+      "live"
+    ],
+    "1015_316": [],
+    "1019_51": [
+      "live",
+      "roulette"
+    ],
+    "1019_74": [
+      "live",
+      "roulette"
+    ],
+    "200_15": [
+      "poker",
+      "table_games",
+      "video_poker"
+    ],
+    "1015_213": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_211": [
+      "jackpot",
+      "slots"
+    ],
+    "1002_54": [
+      "game_shows",
+      "live"
+    ],
+    "1015_229": [
+      "jackpot",
+      "slots"
+    ],
+    "111_1": [
+      "baccarat",
+      "baccarat_sicbo",
+      "table_games"
+    ],
+    "1006_144": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_136": [],
+    "100_15": [
+      "blackjack",
+      "table_games"
+    ],
+    "110_101": [
+      "roulette",
+      "table_games"
+    ],
+    "100_16": [
+      "blackjack",
+      "table_games"
+    ],
+    "112_15": [
+      "blackjack",
+      "table_games"
+    ],
+    "1014_91": [
+      "jackpot",
+      "slots"
+    ],
+    "1014_149": [
+      "jackpot",
+      "slots"
+    ],
+    "1014_138": [
+      "jackpot",
+      "slots"
+    ],
+    "1014_139": [
+      "jackpot",
+      "slots"
+    ],
+    "1014_140": [
+      "jackpot",
+      "slots"
+    ],
+    "1014_141": [
+      "jackpot",
+      "slots"
+    ],
+    "1014_142": [
+      "jackpot",
+      "slots"
+    ],
+    "1014_143": [
+      "jackpot",
+      "slots"
+    ],
+    "1014_144": [
+      "jackpot",
+      "slots"
+    ],
+    "1014_145": [
+      "jackpot",
+      "slots"
+    ],
+    "1014_146": [
+      "jackpot",
+      "slots"
+    ],
+    "1014_147": [
+      "jackpot",
+      "slots"
+    ],
+    "1014_148": [
+      "jackpot",
+      "slots"
+    ],
+    "1014_150": [
+      "jackpot",
+      "slots"
+    ],
+    "1014_151": [
+      "jackpot",
+      "slots"
+    ],
+    "1014_162": [
+      "jackpot",
+      "slots"
+    ],
+    "1014_182": [
+      "jackpot",
+      "slots"
+    ],
+    "1014_170": [
+      "jackpot",
+      "slots"
+    ],
+    "1014_183": [
+      "jackpot",
+      "slots"
+    ],
+    "1014_176": [
+      "jackpot",
+      "slots"
+    ],
+    "1014_181": [
+      "jackpot",
+      "slots"
+    ],
+    "1014_160": [],
+    "1014_157": [
+      "jackpot",
+      "slots"
+    ],
+    "1014_159": [],
+    "1014_207": [
+      "jackpot",
+      "slots"
+    ],
+    "1014_208": [
+      "jackpot",
+      "slots"
+    ],
+    "1014_209": [
+      "jackpot",
+      "slots"
+    ],
+    "1015_414": [
+      "jackpot",
+      "slots"
+    ],
+    "1006_53": [
+      "jackpot",
+      "slots"
+    ],
+    "1017_104": [
+      "jackpot",
+      "slots"
+    ],
+    "1017_109": [
+      "jackpot",
+      "scratch_card"
+    ],
+    "2022_1": [
+      "roulette",
+      "table_games"
+    ],
+    "1002_61": [
+      "blackjack",
+      "live"
+    ],
+    "1019_69": [
+      "baccarat",
+      "baccarat_sicbo",
+      "live"
+    ]
+  },
+  "vendor_bmbtn_vpos": {
+    "0": {
+      "*": [
+        14
+      ]
+    },
+    "1": {
+      "*": [
+        0
+      ]
+    },
+    "2": {
+      "*": [
+        0
+      ]
+    },
+    "3": {
+      "*": [
+        15,
+        6
+      ]
+    },
+    "4": {
+      "*": [
+        40,
+        -6
+      ],
+      "1003_59": [
+        60,
+        17
+      ],
+      "1003_21": [
+        62,
+        17
+      ]
+    },
+    "5": {
+      "*": [
+        14
+      ]
+    },
+    "6": {
+      "*": [
+        0
+      ]
+    },
+    "7": {
+      "*": [
+        0
+      ]
+    },
+    "8": {
+      "*": [
+        15,
+        6
+      ]
+    },
+    "9": {
+      "*": [
+        0
+      ]
+    },
+    "10": {
+      "*": [
+        -6
+      ]
+    },
+    "11": {
+      "*": [
+        15
+      ]
+    },
+    "12": {
+      "*": [
+        24
+      ]
+    },
+    "13": {
+      "*": [
+        15
+      ]
+    },
+    "*": {
+      "*": [
+        20
+      ]
+    }
+  },
+  "tt_altV2": {
+    "2x1": {
+      "img": {},
+      "mp4": {
+        "evrouletterealhighps": "{cfg.mp4}/ic_live_roulette.mp4",
+        "evdreamcatcherreal": "{cfg.mp4}/ic_live_dream_catcher.mp4",
+        "evblackjackrealhighps": "{cfg.mp4}/ic_live_blackjack.mp4",
+        "ageofthegodspsmreal": "{cfg.mp4}/ic_vegas_age_of_gods.mp4",
+        "catinvegasmreal": "{cfg.mp4}/ic_vegas_cat_in_vegas.mp4",
+        "leprechaunsluckmreal": "{cfg.mp4}/ic_vegas_leprechaun_luck.mp4"
+      }
+    },
+    "1x1": {
+      "img": {},
+      "mp4": {}
+    },
+    "16x9": {
+      "img": {},
+      "mp4": {}
+    }
+  },
+  "query": {
+    "recommended-games": {
+      "_rc_": "{cfg.rg}",
+      "visibility": "{player.isLoggedIn}",
+      "method": "post",
+      "d": {
+        "pg": 0,
+        "psz": 300,
+        "tgs": "true",
+        "qry": [
+          {
+            "formalparamcode": "moneyoption",
+            "values": [
+              0
+            ],
+            "operand": 1,
+            "join": 0,
+            "dynamic": false
+          },
+          {
+            "formalparamcode": "_fetch",
+            "values": [
+              170
+            ],
+            "operand": 1,
+            "join": 0,
+            "dynamic": false
+          },
+          {
+            "formalparamcode": "platform",
+            "values": [
+              4
+            ],
+            "operand": 1024,
+            "join": 0,
+            "dynamic": false
+          }
+        ],
+        "ims": {
+          "tags": [
+            "icnStandard",
+            "icnSquare",
+            "icnWide",
+            "icnPoster"
+          ]
+        },
+        "grp": "true",
+        "order": [
+          {
+            "column": "numOf",
+            "sort": 1
+          }
+        ]
+      }
+    },
+    "all-casino-games": {
+      "pg": 0,
+      "psz": 2000,
+      "tgs": "true",
+      "qry": {
+        "_KEY_": "{cfg.live_casino_tile_design}",
+        "live_casino": [
+          {
+            "formalparamcode": "tagname",
+            "values": [
+              "Slots",
+              "WSL Table Games",
+              "Table games",
+              "Scratch Card"
+            ],
+            "operand": 64,
+            "join": 0,
+            "dynamic": false
+          },
+          {
+            "formalparamcode": "moneyoption",
+            "values": [
+              0
+            ],
+            "operand": 1,
+            "join": 0,
+            "dynamic": false
+          },
+          {
+            "formalparamcode": "platform",
+            "values": [
+              4
+            ],
+            "operand": 1024,
+            "join": 0,
+            "dynamic": false
+          },
+          {
+            "formalparamcode": "includeStats",
+            "values": [
+              true
+            ],
+            "operand": 1,
+            "join": 0,
+            "dynamic": false
+          },
+          {
+            "formalparamcode": "fullInfo",
+            "values": [
+              true
+            ],
+            "operand": 1,
+            "join": 0
+          }
+        ],
+        "*": [
+          {
+            "formalparamcode": "moneyoption",
+            "values": [
+              0
+            ],
+            "operand": 1,
+            "join": 0,
+            "dynamic": false
+          },
+          {
+            "formalparamcode": "platform",
+            "values": [
+              4
+            ],
+            "operand": 1024,
+            "join": 0,
+            "dynamic": false
+          },
+          {
+            "formalparamcode": "includeStats",
+            "values": [
+              true
+            ],
+            "operand": 1,
+            "join": 0,
+            "dynamic": false
+          },
+          {
+            "formalparamcode": "fullInfo",
+            "values": [
+              true
+            ],
+            "operand": 1,
+            "join": 0
+          }
+        ]
+      },
+      "grp": "true",
+      "ims": {
+        "tags": [
+          "icnStandard",
+          "icnSquare",
+          "icnWide",
+          "icnAnimated",
+          "icnPoster"
+        ]
+      },
+      "order": [
+        {
+          "column": "numOf",
+          "sort": 1
+        }
+      ]
+    },
+    "all-casino-games-page2": {
+      "pg": 1,
+      "psz": 2000,
+      "tgs": "true",
+      "qry": [
+        {
+          "formalparamcode": "moneyoption",
+          "values": [
+            0
+          ],
+          "operand": 1,
+          "join": 0,
+          "dynamic": false
+        },
+        {
+          "formalparamcode": "platform",
+          "values": [
+            4
+          ],
+          "operand": 1024,
+          "join": 0,
+          "dynamic": false
+        },
+        {
+          "formalparamcode": "includeStats",
+          "values": [
+            true
+          ],
+          "operand": 1,
+          "join": 0,
+          "dynamic": false
+        },
+        {
+          "formalparamcode": "fullInfo",
+          "values": [
+            true
+          ],
+          "operand": 1,
+          "join": 0
+        }
+      ],
+      "grp": "true",
+      "ims": {
+        "tags": [
+          "icnStandard",
+          "icnSquare",
+          "icnWide",
+          "icnAnimated",
+          "icnPoster"
+        ]
+      },
+      "order": [
+        {
+          "column": "numOf",
+          "sort": 1
+        }
+      ]
+    },
+    "all-casino-games-page3": {
+      "pg": 2,
+      "psz": 2000,
+      "tgs": "true",
+      "qry": [
+        {
+          "formalparamcode": "moneyoption",
+          "values": [
+            0
+          ],
+          "operand": 1,
+          "join": 0,
+          "dynamic": false
+        },
+        {
+          "formalparamcode": "platform",
+          "values": [
+            4
+          ],
+          "operand": 1024,
+          "join": 0,
+          "dynamic": false
+        },
+        {
+          "formalparamcode": "includeStats",
+          "values": [
+            true
+          ],
+          "operand": 1,
+          "join": 0,
+          "dynamic": false
+        },
+        {
+          "formalparamcode": "fullInfo",
+          "values": [
+            true
+          ],
+          "operand": 1,
+          "join": 0
+        }
+      ],
+      "grp": "true",
+      "ims": {
+        "tags": [
+          "icnStandard",
+          "icnSquare",
+          "icnWide",
+          "icnAnimated",
+          "icnPoster"
+        ]
+      },
+      "order": [
+        {
+          "column": "numOf",
+          "sort": 1
+        }
+      ]
+    },
+    "game-of-the-week": {
+      "pg": 0,
+      "psz": 1,
+      "tgs": "true",
+      "qry": [
+        {
+          "formalparamcode": "tagname",
+          "values": [
+            "gameoftheday {dyn.license}",
+            "FeaturedHeroREAL {dyn.license}"
+          ],
+          "operand": 64,
+          "join": 0,
+          "dynamic": false
+        },
+        {
+          "formalparamcode": "moneyoption",
+          "values": [
+            0
+          ],
+          "operand": 1,
+          "join": 0,
+          "dynamic": false
+        },
+        {
+          "formalparamcode": "platform",
+          "values": [
+            4
+          ],
+          "operand": 1024,
+          "join": 0,
+          "dynamic": false
+        },
+        {
+          "formalparamcode": "includeStats",
+          "values": [
+            true
+          ],
+          "operand": 1,
+          "join": 0,
+          "dynamic": false
+        },
+        {
+          "formalparamcode": "fullInfo",
+          "values": [
+            true
+          ],
+          "operand": 1,
+          "join": 0
+        }
+      ],
+      "grp": "true",
+      "ims": {
+        "tags": [
+          "icnStandard",
+          "icnSquare",
+          "icnWide",
+          "icnAnimated",
+          "icnHeroWide"
+        ]
+      },
+      "order": [
+        {
+          "column": "numOf",
+          "sort": 1
+        }
+      ]
+    },
+    "player-recent-games": {
+      "_rc_": "{cfg.recent-games}",
+      "method": "post",
+      "d": {
+        "pg": 0,
+        "psz": 20,
+        "qry": [
+          {
+            "formalparamcode": "moneyoption",
+            "values": [
+              0
+            ],
+            "operand": 1,
+            "join": 0,
+            "dynamic": false
+          },
+          {
+            "formalparamcode": "platform",
+            "values": [
+              3
+            ],
+            "operand": 1024,
+            "join": 0,
+            "dynamic": false
+          }
+        ],
+        "grp": "true",
+        "ims": {
+          "tags": [
+            "icnStandard",
+            "icnSquare",
+            "icnWide",
+            "icnPoster"
+          ]
+        },
+        "order": [
+          {
+            "column": "tagName::Top SC {dyn.license}",
+            "sort": 1
+          },
+          {
+            "column": "numOf",
+            "sort": 1
+          }
+        ]
+      }
+    },
+    "casino-rapid-2": {
+      "_rc_": "{cfg.rapid}",
+      "method": "post",
+      "d": {
+        "pg": 0,
+        "psz": 25,
+        "bi": "2",
+        "ims": {
+          "tags": [
+            "icnStandard",
+            "icnSquare",
+            "icnWide",
+            "icnPoster"
+          ]
+        },
+        "grp": true,
+        "gip": false,
+        "tgs": true,
+        "includeTags": [
+          "Race {dyn.license}",
+          "Exclusive {dyn.license}",
+          "New {dyn.license}",
+          "Hot {dyn.license}",
+          "High Roller",
+          "Slots"
+        ],
+        "order": [
+          {
+            "column": "tagName::Top SC {dyn.license}",
+            "sort": 1
+          },
+          {
+            "column": "numOf",
+            "sort": 1
+          }
+        ],
+        "qry": [
+          {
+            "formalparamcode": "moneyoption",
+            "values": [
+              0
+            ],
+            "operand": 1,
+            "join": 0,
+            "dynamic": false
+          },
+          {
+            "formalparamcode": "platform",
+            "values": [
+              4
+            ],
+            "operand": 1024,
+            "join": 0,
+            "dynamic": false
+          }
+        ]
+      }
+    },
+    "casino-rapid-27": {
+      "_rc_": "{cfg.rapid}",
+      "method": "post",
+      "d": {
+        "pg": 0,
+        "psz": 25,
+        "bi": "27",
+        "ims": {
+          "tags": [
+            "icnStandard",
+            "icnSquare",
+            "icnWide",
+            "icnPoster"
+          ]
+        },
+        "grp": true,
+        "gip": false,
+        "tgs": true,
+        "includeTags": [
+          "Race {dyn.license}",
+          "Exclusive {dyn.license}",
+          "New {dyn.license}",
+          "Hot {dyn.license}",
+          "High Roller",
+          "Slots"
+        ],
+        "order": [
+          {
+            "column": "tagName::Top SC {dyn.license}",
+            "sort": 1
+          },
+          {
+            "column": "numOf",
+            "sort": 1
+          }
+        ],
+        "qry": [
+          {
+            "formalparamcode": "moneyoption",
+            "values": [
+              0
+            ],
+            "operand": 1,
+            "join": 0,
+            "dynamic": false
+          },
+          {
+            "formalparamcode": "platform",
+            "values": [
+              4
+            ],
+            "operand": 1024,
+            "join": 0,
+            "dynamic": false
+          }
+        ]
+      }
+    },
+    "casino-rapid-19": {
+      "_rc_": "{cfg.rapid}",
+      "method": "post",
+      "d": {
+        "pg": 0,
+        "psz": 25,
+        "bi": "19",
+        "ims": {
+          "tags": [
+            "icnStandard",
+            "icnSquare",
+            "icnWide",
+            "icnPoster"
+          ]
+        },
+        "grp": true,
+        "gip": false,
+        "tgs": true,
+        "includeTags": [
+          "Race {dyn.license}",
+          "Exclusive {dyn.license}",
+          "New {dyn.license}",
+          "Hot {dyn.license}",
+          "High Roller",
+          "Slots"
+        ],
+        "order": [
+          {
+            "column": "tagName::Top SC {dyn.license}",
+            "sort": 1
+          },
+          {
+            "column": "numOf",
+            "sort": 1
+          }
+        ],
+        "qry": [
+          {
+            "formalparamcode": "moneyoption",
+            "values": [
+              0
+            ],
+            "operand": 1,
+            "join": 0,
+            "dynamic": false
+          },
+          {
+            "formalparamcode": "platform",
+            "values": [
+              4
+            ],
+            "operand": 1024,
+            "join": 0,
+            "dynamic": false
+          }
+        ]
+      }
+    },
+    "casino-rapid-3": {
+      "_rc_": "{cfg.rapid}",
+      "method": "post",
+      "d": {
+        "pg": 0,
+        "psz": 25,
+        "bi": "3",
+        "ims": {
+          "tags": [
+            "icnStandard",
+            "icnSquare",
+            "icnWide",
+            "icnPoster"
+          ]
+        },
+        "grp": true,
+        "gip": false,
+        "tgs": true,
+        "includeTags": [
+          "Race {dyn.license}",
+          "Exclusive {dyn.license}",
+          "New {dyn.license}",
+          "Hot {dyn.license}",
+          "High Roller",
+          "Slots"
+        ],
+        "order": [
+          {
+            "column": "tagName::Top SC {dyn.license}",
+            "sort": 1
+          },
+          {
+            "column": "numOf",
+            "sort": 1
+          }
+        ],
+        "qry": [
+          {
+            "formalparamcode": "moneyoption",
+            "values": [
+              0
+            ],
+            "operand": 1,
+            "join": 0,
+            "dynamic": false
+          },
+          {
+            "formalparamcode": "platform",
+            "values": [
+              4
+            ],
+            "operand": 1024,
+            "join": 0,
+            "dynamic": false
+          }
+        ]
+      }
+    },
+    "casino-rapid-25": {
+      "_rc_": "{cfg.rapid}",
+      "method": "post",
+      "d": {
+        "pg": 0,
+        "psz": 25,
+        "bi": "25",
+        "ims": {
+          "tags": [
+            "icnStandard",
+            "icnSquare",
+            "icnWide",
+            "icnPoster"
+          ]
+        },
+        "grp": true,
+        "gip": false,
+        "tgs": true,
+        "includeTags": [
+          "Race {dyn.license}",
+          "Exclusive {dyn.license}",
+          "New {dyn.license}",
+          "Hot {dyn.license}",
+          "High Roller",
+          "Slots"
+        ],
+        "order": [
+          {
+            "column": "tagName::Top SC {dyn.license}",
+            "sort": 1
+          },
+          {
+            "column": "numOf",
+            "sort": 1
+          }
+        ],
+        "qry": [
+          {
+            "formalparamcode": "moneyoption",
+            "values": [
+              0
+            ],
+            "operand": 1,
+            "join": 0,
+            "dynamic": false
+          },
+          {
+            "formalparamcode": "platform",
+            "values": [
+              4
+            ],
+            "operand": 1024,
+            "join": 0,
+            "dynamic": false
+          }
+        ]
+      }
+    },
+    "casino-playergames1": {
+      "_rc_": "{cfg.re}",
+      "method": "post",
+      "range": {
+        "pos": 1
+      },
+      "d": {
+        "pg": 0,
+        "psz": 11,
+        "qry": [
+          {
+            "formalparamcode": "tagname",
+            "values": [
+              "Slots"
+            ],
+            "operand": 1,
+            "join": 0,
+            "dynamic": false
+          },
+          {
+            "formalparamcode": "moneyoption",
+            "values": [
+              0
+            ],
+            "operand": 1,
+            "join": 0,
+            "dynamic": false
+          },
+          {
+            "formalparamcode": "platform",
+            "values": [
+              3
+            ],
+            "operand": 1024,
+            "join": 0,
+            "dynamic": false
+          },
+          {
+            "formalparamcode": "includeStats",
+            "values": [
+              true
+            ],
+            "operand": 1,
+            "join": 0,
+            "dynamic": false
+          },
+          {
+            "formalparamcode": "fullInfo",
+            "values": [
+              true
+            ],
+            "operand": 1,
+            "join": 0
+          }
+        ],
+        "bi": "CasinoPlayerGames1",
+        "grp": true,
+        "tgs": true,
+        "includeTags": [
+          "Exclusive {dyn.license}"
+        ],
+        "ims": {
+          "tags": [
+            "icnStandard",
+            "icnSquare",
+            "icnWide",
+            "icnPoster"
+          ]
+        },
+        "order": [
+          {
+            "column": "numOf",
+            "sort": 1
+          }
+        ]
+      }
+    },
+    "casino-playergames2": {
+      "_rc_": "{cfg.re}",
+      "method": "post",
+      "d": {
+        "pg": 0,
+        "psz": 10,
+        "qry": [
+          {
+            "formalparamcode": "tagname",
+            "values": [
+              "Slots"
+            ],
+            "operand": 1,
+            "join": 0,
+            "dynamic": false
+          },
+          {
+            "formalparamcode": "moneyoption",
+            "values": [
+              0
+            ],
+            "operand": 1,
+            "join": 0,
+            "dynamic": false
+          },
+          {
+            "formalparamcode": "platform",
+            "values": [
+              3
+            ],
+            "operand": 1024,
+            "join": 0,
+            "dynamic": false
+          },
+          {
+            "formalparamcode": "includeStats",
+            "values": [
+              true
+            ],
+            "operand": 1,
+            "join": 0,
+            "dynamic": false
+          },
+          {
+            "formalparamcode": "fullInfo",
+            "values": [
+              true
+            ],
+            "operand": 1,
+            "join": 0
+          }
+        ],
+        "bi": "CasinoPlayerGames2",
+        "grp": true,
+        "tgs": true,
+        "includeTags": [
+          "Exclusive {dyn.license}"
+        ],
+        "ims": {
+          "tags": [
+            "icnStandard",
+            "icnSquare",
+            "icnWide",
+            "icnPoster"
+          ]
+        },
+        "order": [
+          {
+            "column": "numOf",
+            "sort": 1
+          }
+        ]
+      }
+    },
+    "pff-all-casino-games": {
+      "pg": 0,
+      "psz": 2500,
+      "tgs": "true",
+      "qry": [
+        {
+          "formalparamcode": "moneyoption",
+          "values": [
+            1
+          ],
+          "operand": 1,
+          "join": 0,
+          "dynamic": false
+        },
+        {
+          "formalparamcode": "platform",
+          "values": [
+            4
+          ],
+          "operand": 1024,
+          "join": 0,
+          "dynamic": false
+        },
+        {
+          "formalparamcode": "includeStats",
+          "values": [
+            true
+          ],
+          "operand": 1,
+          "join": 0,
+          "dynamic": false
+        },
+        {
+          "formalparamcode": "fullInfo",
+          "values": [
+            true
+          ],
+          "operand": 1,
+          "join": 0
+        }
+      ],
+      "grp": "true",
+      "ims": {
+        "tags": [
+          "icnStandard",
+          "icnSquare",
+          "icnWide",
+          "icnAnimated",
+          "icnPoster"
+        ]
+      },
+      "order": [
+        {
+          "column": "numOf",
+          "sort": 1
+        }
+      ]
+    },
+    "casino-live-games-stream": {
+      "pg": 0,
+      "psz": 100,
+      "ims": {
+        "tags": [
+          "icnStandard",
+          "icnSquare",
+          "icnWide",
+          "icnLive"
+        ]
+      },
+      "qry": [],
+      "grp": true,
+      "gip": false,
+      "tgs": true,
+      "includeTags": [
+        "Race EU",
+        "Exclusive EU",
+        "New EU",
+        "Hot EU",
+        "High Roller",
+        "Live Label",
+        "GameInfo"
+      ],
+      "order": [
+        {
+          "column": "tagName::Top SC EU",
+          "sort": 1
+        },
+        {
+          "column": "numOf",
+          "sort": 1
+        }
+      ]
+    }
+  },
+  "games": [
+    {
+      "all_casino_games": {
+        "visibility": [
+          "{static.license:NET!}",
+          "{dyn.casinoDisabled!}"
+        ],
+        "^": [
+          "query.all-casino-games",
+          "query.all-casino-games-page2",
+          "query.all-casino-games-page3"
+        ]
+      }
+    },
+    {
+      "pff_all_casino_games": {
+        "visibility": [
+          "{static.license:IT|NET}",
+          "{dyn.casinoDisabled!}"
+        ],
+        "^": [
+          "query.pff-all-casino-games"
+        ]
+      }
+    },
+    {
+      "game_of_the_week": {
+        "visibility": [
+          "{static.license:NET!}",
+          "{dyn.casinoDisabled!}"
+        ],
+        "^": [
+          "query.game-of-the-week"
+        ]
+      }
+    },
+    {
+      "player_recent_games": {
+        "visibility": [
+          "{player.isLoggedIn}",
+          "{dyn.casinoDisabled!}"
+        ],
+        "refresh": {
+          "on": true
+        },
+        "^": [
+          "query.player-recent-games"
+        ]
+      }
+    },
+    {
+      "casino-rapid-2": {
+        "visibility": [
+          "{player.isLoggedIn}",
+          "{_.withRapid}",
+          "{dyn.hsp:ng-casino-rapid-2-enabled}"
+        ],
+        "refresh": {
+          "on": true
+        },
+        "^": [
+          "query.casino-rapid-2"
+        ]
+      }
+    },
+    {
+      "casino-rapid-27": {
+        "visibility": [
+          "{player.isLoggedIn}",
+          "{_.withRapid}",
+          "{dyn.hsp:ng-casino-rapid-27-enabled}"
+        ],
+        "refresh": {
+          "interval": 15
+        },
+        "^": [
+          "query.casino-rapid-27"
+        ]
+      }
+    },
+    {
+      "casino-rapid-19": {
+        "visibility": [
+          "{_.withRapid}",
+          "{dyn.hsp:ng-casino-rapid-19-enabled}"
+        ],
+        "^": [
+          "query.casino-rapid-19"
+        ]
+      }
+    },
+    {
+      "casino-rapid-3": {
+        "visibility": [
+          "{player.isLoggedIn}",
+          "{_.withRapid}",
+          "{dyn.hsp:ng-casino-rapid-3-enabled}"
+        ],
+        "refresh": {
+          "interval": 60
+        },
+        "^": [
+          "query.casino-rapid-3"
+        ]
+      }
+    },
+    {
+      "casino-rapid-25": {
+        "visibility": [
+          "{player.isLoggedIn}",
+          "{_.withRapid}",
+          "{dyn.hsp:ng-casino-rapid-25-enabled}"
+        ],
+        "^": [
+          "query.casino-rapid-25"
+        ]
+      }
+    },
+    {
+      "live_dealer": {
+        "visibility": [
+          "true"
+        ],
+        "virtual": {
+          "_KEY_": "{cfg.live_casino_tile_design}",
+          "live_casino": "false",
+          "*": "true"
+        },
+        "data": {
+          "_KEY_": "{cfg.live_casino_tile_design}",
+          "live_casino": {},
+          "*": {
+            "catId": "all_casino_games",
+            "tags": "live"
+          }
+        },
+        "^": {
+          "_KEY_": "{cfg.live_casino_tile_design}",
+          "live_casino": [
+            "query.casino-live-games-stream"
+          ],
+          "*": {}
+        }
+      }
+    },
+    {
+      "casino_mdr": {
+        "virtual": true,
+        "data": {
+          "catId": "all_casino_games",
+          "tags": "wsl mdrace {dyn.license}"
+        }
+      }
+    },
+    {
+      "table_games": {
+        "virtual": true,
+        "data": {
+          "catId": "all_casino_games",
+          "tags": "WSL Table Games|Table Games"
+        }
+      }
+    },
+    {
+      "featured_new_games": {
+        "virtual": true,
+        "data": {
+          "catId": "all_casino_games",
+          "tags": "fng {dyn.license}"
+        }
+      }
+    },
+    {
+      "ng_casino_provider_games": {
+        "virtual": true,
+        "data": {
+          "catId": "all_casino_games",
+          "tags": "ng-casino-provider {dyn.license}"
+        }
+      }
+    },
+    {
+      "fishing": {
+        "visibility": true,
+        "virtual": true,
+        "data": {
+          "catId": "all_casino_games",
+          "tags": "Fishing"
+        }
+      }
+    },
+    {
+      "featured_games": {
+        "virtual": true,
+        "data": {
+          "catId": "all_casino_games",
+          "tags": "featuredreal {dyn.license}|picksmobile {dyn.license}"
+        }
+      }
+    },
+    {
+      "game_of_the_week": {
+        "virtual": true,
+        "data": {
+          "catId": "all_casino_games",
+          "tags": "GOTWMobile {dyn.license}"
+        }
+      }
+    },
+    {
+      "slingo": {
+        "virtual": true,
+        "data": {
+          "catId": "all_casino_games",
+          "tags": "Slingo"
+        }
+      }
+    },
+    {
+      "red_wings": {
+        "virtual": true,
+        "data": {
+          "catId": "all_casino_games",
+          "tags": "Red Wings"
+        }
+      }
+    },
+    {
+      "rapid_rewards": {
+        "virtual": true,
+        "data": {
+          "catId": "all_casino_games",
+          "tags": "Rapid Rewards"
+        }
+      }
+    },
+    {
+      "halloween": {
+        "visibility": false,
+        "virtual": true,
+        "data": {
+          "catId": "all_casino_games",
+          "tags": "Halloween"
+        }
+      }
+    },
+    {
+      "spooky_slots": {
+        "visibility": "{dyn.hsp:ng-spooky-slots-enabled}",
+        "virtual": true,
+        "data": {
+          "catId": "all_casino_games",
+          "tags": "Spooky Slot"
+        }
+      }
+    },
+    {
+      "creepy_new": {
+        "visibility": false,
+        "virtual": true,
+        "data": {
+          "catId": "all_casino_games",
+          "tags": "Creepy New"
+        }
+      }
+    },
+    {
+      "christmas": {
+        "visibility": true,
+        "virtual": true,
+        "data": {
+          "catId": "all_casino_games",
+          "tags": "Christmas offseason"
+        }
+      }
+    },
+    {
+      "epic_christmas": {
+        "visibility": "{dyn.hsp:ng-epic-christmas-enabled}",
+        "virtual": true,
+        "data": {
+          "catId": "all_casino_games",
+          "tags": "Epic Christmas {dyn.license}"
+        }
+      }
+    },
+    {
+      "games_global": {
+        "visibility": true,
+        "virtual": true,
+        "data": {
+          "catId": "all_casino_games",
+          "tags": "gamesglobalwidgetng"
+        }
+      }
+    },
+    {
+      "back_of_the_net": {
+        "visibility": false,
+        "virtual": true,
+        "data": {
+          "catId": "all_casino_games",
+          "tags": "Football"
+        }
+      }
+    },
+    {
+      "slots": {
+        "virtual": true,
+        "data": {
+          "catId": "all_casino_games",
+          "tags": "slots"
+        }
+      }
+    },
+    {
+      "slots_with_rp": {
+        "virtual": true,
+        "data": {
+          "catId": {
+            "_KEY_": "{player.isLoggedIn}",
+            "0": "slots",
+            "*": "my_games|slots"
+          },
+          "tags": "*"
+        }
+      }
+    },
+    {
+      "pff_slots": {
+        "visibility": [
+          "{static.license:IT|PT|NET}",
+          "{dyn.casinoDisabled!}"
+        ],
+        "virtual": true,
+        "data": {
+          "catId": "pff_all_casino_games",
+          "tags": "slots"
+        }
+      }
+    },
+    {
+      "pff_table_games": {
+        "visibility": [
+          "{static.license:IT|PT|NET}",
+          "{dyn.casinoDisabled!}"
+        ],
+        "virtual": true,
+        "data": {
+          "catId": "pff_all_casino_games",
+          "tags": "table games"
+        }
+      }
+    },
+    {
+      "pff_casino_poker": {
+        "virtual": "{static.license:NET}",
+        "data": {
+          "catId": "pff_table_games",
+          "tags": "poker"
+        }
+      }
+    },
+    {
+      "jackpot_games": {
+        "virtual": true,
+        "data": {
+          "catId": "all_casino_games",
+          "tags": "jackpot"
+        }
+      }
+    },
+    {
+      "daily_jackpots": {
+        "virtual": true,
+        "data": {
+          "catId": "all_casino_games",
+          "tags": "daily jackpot"
+        }
+      }
+    },
+    {
+      "megaways": {
+        "virtual": true,
+        "data": {
+          "catId": "all_casino_games",
+          "tags": "megaways"
+        }
+      }
+    },
+    {
+      "blackjack_table": {
+        "virtual": true,
+        "data": {
+          "catId": "table_games",
+          "tags": "blackjack"
+        }
+      }
+    },
+    {
+      "roulette_table": {
+        "virtual": true,
+        "data": {
+          "catId": "table_games",
+          "tags": "roulette"
+        }
+      }
+    },
+    {
+      "poker_table": {
+        "virtual": true,
+        "data": {
+          "catId": "table_games",
+          "tags": "poker"
+        }
+      }
+    },
+    {
+      "other_table": {
+        "virtual": true,
+        "data": {
+          "catId": "table_games",
+          "tags": "other table"
+        }
+      }
+    },
+    {
+      "new_slots": {
+        "virtual": true,
+        "data": {
+          "catId": "slots",
+          "tags": "new {dyn.license}"
+        }
+      }
+    },
+    {
+      "egt_slots": {
+        "visibility": "{static.license:RO}",
+        "virtual": true,
+        "data": {
+          "catId": "slots",
+          "tags": "egt slots"
+        }
+      }
+    },
+    {
+      "seasonal": {
+        "virtual": true,
+        "data": {
+          "catId": "slots",
+          "tags": "seasonal"
+        }
+      }
+    },
+    {
+      "seasonal2": {
+        "virtual": true,
+        "data": {
+          "catId": "slots",
+          "tags": "seasonal2"
+        }
+      }
+    },
+    {
+      "net_ent_showdown": {
+        "visibility": true,
+        "virtual": true,
+        "data": {
+          "catId": "all_casino_games",
+          "tags": "showdown"
+        }
+      }
+    },
+    {
+      "igt_march_mania": {
+        "visibility": true,
+        "virtual": true,
+        "data": {
+          "catId": "all_casino_games",
+          "tags": "IGT Mania"
+        }
+      }
+    },
+    {
+      "daily_drops_and_wins": {
+        "virtual": true,
+        "data": {
+          "catId": "all_casino_games",
+          "tags": "DropsAndWins {dyn.license}"
+        }
+      }
+    },
+    {
+      "casino_poker": {
+        "virtual": true,
+        "data": {
+          "catId": "table_games",
+          "tags": "poker"
+        }
+      }
+    },
+    {
+      "roulette_live_table": {
+        "virtual": true,
+        "data": {
+          "catId": "live_dealer",
+          "tags": {
+            "_KEY_": "{static.license:ES}",
+            "*": "roulette ES",
+            "0": "roulette"
+          }
+        }
+      }
+    },
+    {
+      "blackjack_live_table": {
+        "virtual": true,
+        "data": {
+          "catId": "live_dealer",
+          "tags": "blackjack"
+        }
+      }
+    },
+    {
+      "baccarat_live_table": {
+        "virtual": true,
+        "data": {
+          "catId": "live_dealer",
+          "tags": "Baccarat SicBo"
+        }
+      }
+    },
+    {
+      "casino_live_poker": {
+        "virtual": true,
+        "data": {
+          "catId": "live_dealer",
+          "tags": "poker"
+        }
+      }
+    },
+    {
+      "other_live": {
+        "virtual": true,
+        "data": {
+          "catId": "live_dealer",
+          "tags": "other table"
+        }
+      }
+    },
+    {
+      "game_shows": {
+        "virtual": true,
+        "data": {
+          "catId": "live_dealer",
+          "tags": "Game Shows"
+        }
+      }
+    },
+    {
+      "instawin": {
+        "virtual": true,
+        "data": {
+          "catId": "all_casino_games",
+          "tags": "Instawin"
+        }
+      }
+    },
+    {
+      "new_instawin": {
+        "virtual": true,
+        "data": {
+          "catId": "instawin",
+          "tags": "new {dyn.license}"
+        }
+      }
+    },
+    {
+      "scratch_instawin": {
+        "virtual": true,
+        "data": {
+          "catId": "instawin",
+          "tags": "Scratch Card"
+        }
+      }
+    },
+    {
+      "huge_multipliers": {
+        "virtual": true,
+        "data": {
+          "catId": "all_casino_games",
+          "tags": "multiplier1000 {dyn.license}|multiplier2500 {dyn.license}|multiplier5000 {dyn.license}|multiplier10000 {dyn.license}"
+        }
+      }
+    },
+    {
+      "animals": {
+        "virtual": true,
+        "data": {
+          "catId": "all_casino_games",
+          "tags": "animals"
+        }
+      }
+    },
+    {
+      "space": {
+        "virtual": true,
+        "data": {
+          "catId": "all_casino_games",
+          "tags": "space"
+        }
+      }
+    },
+    {
+      "exclusive_slot_games": {
+        "visibility": [
+          "{static.license:UK!}",
+          "{dyn.casinoDisabled!}"
+        ],
+        "virtual": true,
+        "off_tags": "highroller|new|hot|exclusive",
+        "data": {
+          "catId": "all_casino_games",
+          "tags": "wslexclusive {dyn.license}"
+        }
+      }
+    },
+    {
+      "must_drop_games": {
+        "virtual": true,
+        "data": [
+          "1015_120",
+          "1015_17",
+          "1015_4",
+          "1015_40",
+          "1015_62",
+          "1015_47",
+          "1015_163",
+          "dynamiterichesrtgrealuk",
+          "dragonsluckrtgrealuk",
+          "mysteryreelsmegawaysjprtgrealuk",
+          "treasureminertgrealuk",
+          "piratesplentybattleforgoldrtgrealuk",
+          "10001nightsrtgrealuk",
+          "vaultofanubisrealuk"
+        ]
+      }
+    },
+    {
+      "my_games": {
+        "virtual": true,
+        "data": [
+          "litespacemegaspin",
+          "evrouletterealhighps",
+          "evblackjackrealhighps",
+          "ageofthegodspsmreal",
+          "vpdeuceswild",
+          "mythicmaidenh5treales",
+          "jokerprotreales",
+          "evrouletterealhighes",
+          "thelegendofshangrilatreales",
+          "psrenoeurorsp3es",
+          "breakdabankagainrealmes",
+          "ramessesrichesrealmob",
+          "psrenoeurorsp3",
+          "reactoonzmreal",
+          "geniewildrealmob",
+          "evrouletterealro",
+          "psclassicemlbjsp",
+          "grimmuertomreal",
+          "firejokermreal",
+          "pt_prem_bj_sp1",
+          "gonzosquesth5trealpt",
+          "ftlredridinghoodtrealpt",
+          "pteurorsp1",
+          "piggyrichestrealpt",
+          "gdkstarsinvadersit",
+          "bookofdeadmrealit",
+          "evblackjackrealhighpsit",
+          "ageofthegodsmrealit",
+          "vpdeuceswild_it",
+          "litespacemegaspin",
+          "evrouletterealdk",
+          "evblackjackrealdk",
+          "bookofdeadmreal",
+          "bookofdeadmreales",
+          "bookofdeadmrealeur",
+          "bookofdeadmrealpt",
+          "evrouletterealhighpsit",
+          "evrouletterealhighbg",
+          "evrouletterealeur",
+          "evrouletterealse",
+          "gdkdiamondstarses",
+          "gdkdiamondstarsit",
+          "gdkdiamondstars",
+          "gdkdiamondstars_eur",
+          "gdkdiamondstarspt",
+          "gdkdiamondstarsse",
+          "3s_ppbjmp_rm_it",
+          "3s_ppbjsp_rm_it",
+          "3s_ppbjmp_rm",
+          "3s_ppbjsp_rm",
+          "3s_ppbjsp_rm_eur",
+          "3s_ppbjmp_rm_eur",
+          "3s_ppbjsp_rm_se",
+          "3s_ppbjmp_rm_se",
+          "gonzosquesth5treales",
+          "gonzosquesth5trealit",
+          "gonzosquesth5trealdk",
+          "gonzosquesth5treal",
+          "gonzosquestth5realro",
+          "gonzosquesth5trealeur",
+          "gonzosquesth5trealse",
+          "pa_gonzosquesth5treal",
+          "nj_gonzosquesth5treal",
+          "esqueletoexplosivoreales",
+          "esqueletoexplosivoreal",
+          "esqueletoexplosivorealeur",
+          "esqueletoexplosivorealpt",
+          "esqueletoexplosivorealse",
+          "vpjokerpoker",
+          "vpjokerpoker_eur",
+          "vpjokerpoker_se",
+          "starbursth5treales",
+          "starbursth5trealit",
+          "starbursth5trealdk",
+          "starbursth5treal",
+          "starburstth5realro",
+          "starbursth5trealeur",
+          "starbursth5trealpt",
+          "starbursth5trealse",
+          "pa_starbursth5treal",
+          "nj_starbursth5treal",
+          "ftlredridinghoodtreales",
+          "ftlredridinghoodtrealit",
+          "ftlredridinghoodtrealdk",
+          "ftlredridinghoodtreal",
+          "ftlredridinghoodtrealro",
+          "ftlredridinghoodtrealeur",
+          "ftlredridinghoodtrealse",
+          "pa_ftlredridinghoodtreal",
+          "nj_ftlredridinghoodtreal",
+          "mc_spstarsbaccomm5real",
+          "spstarsbaccomm5real_eur",
+          "spstarsbaccomm5realse",
+          "pa_mpstarsbaccomm5real",
+          "pa_spstarsbaccomm5real"
+        ]
+      }
+    }
+  ],
+  "category_casino_filters": [
+    {
+      "visibility": "{dyn.count:live_dealer}",
+      "uuid": "widget-custom-menu",
+      "style": "casino-seeall-filter-menu-style",
+      "catId": "live_dealer",
+      "lbl": "{l10n.live_dealer}",
+      "items": [
+        {
+          "visibility": "{dyn.count:live_dealer}",
+          "uuid": "widget-custom-menu-button",
+          "style": "casino-seeall-filter-menu-item-style",
+          "title": "{i18n.TXTCLI_Popular}",
+          "detail": {
+            "pageId": "live_dealer",
+            "design": "{cfg.live_casino_tile_design}"
+          }
+        },
+        {
+          "visibility": "{dyn.count:game_shows}",
+          "uuid": "widget-custom-menu-button",
+          "style": "casino-seeall-filter-menu-item-style",
+          "title": "{i18n.TXTWCL_Game_Shows}",
+          "detail": {
+            "pageId": "game_shows",
+            "design": "{cfg.live_casino_tile_design}"
+          }
+        },
+        {
+          "visibility": "{dyn.count:roulette_live_table}",
+          "uuid": "widget-custom-menu-button",
+          "style": "casino-seeall-filter-menu-item-style",
+          "title": "{i18n.TXTCLI_Roulette}",
+          "detail": {
+            "pageId": "roulette_live_table",
+            "design": "{cfg.live_casino_tile_design}"
+          }
+        },
+        {
+          "visibility": "{dyn.count:blackjack_live_table}",
+          "uuid": "widget-custom-menu-button",
+          "style": "casino-seeall-filter-menu-item-style",
+          "title": "{i18n.TXTCLI_Blackjack}",
+          "detail": {
+            "pageId": "blackjack_live_table",
+            "design": "{cfg.live_casino_tile_design}"
+          }
+        },
+        {
+          "visibility": "{dyn.count:baccarat_live_table}",
+          "uuid": "widget-custom-menu-button",
+          "style": "casino-seeall-filter-menu-item-style",
+          "title": "Baccarat & Sic Bo",
+          "detail": {
+            "pageId": "baccarat_live_table",
+            "design": "{cfg.live_casino_tile_design}"
+          }
+        },
+        {
+          "visibility": "{dyn.count:casino_live_poker}",
+          "uuid": "widget-custom-menu-button",
+          "style": "casino-seeall-filter-menu-item-style",
+          "title": "{i18n.TXTCLI_Poker}",
+          "detail": {
+            "pageId": "casino_live_poker",
+            "design": "{cfg.live_casino_tile_design}"
+          }
+        },
+        {
+          "visibility": "{dyn.count:other_live}",
+          "uuid": "widget-custom-menu-button",
+          "style": "casino-seeall-filter-menu-item-style",
+          "title": "{i18n.TXTCLI_Other__games}",
+          "detail": {
+            "pageId": "other_live",
+            "design": "{cfg.live_casino_tile_design}"
+          }
+        }
+      ]
+    },
+    {
+      "visibility": "{dyn.count:slots}",
+      "uuid": "widget-custom-menu",
+      "style": "casino-seeall-filter-menu-style",
+      "catId": "slots",
+      "lbl": "{l10n.slots}",
+      "items": [
+        {
+          "visibility": "{dyn.count:slots}",
+          "uuid": "widget-custom-menu-button",
+          "style": "casino-seeall-filter-menu-item-style",
+          "title": "{l10n.slots}",
+          "detail": {
+            "pageId": "slots"
+          }
+        },
+        {
+          "visibility": [
+            "{dyn.count:new_slots}",
+            "{cfg.lobbyBarNewSlots}"
+          ],
+          "uuid": "widget-custom-menu-button",
+          "style": "casino-seeall-filter-menu-item-style",
+          "title": "{l10n.new_slots}",
+          "detail": {
+            "pageId": "new_slots"
+          }
+        },
+        {
+          "visibility": "{dyn.count:jackpot_games}",
+          "uuid": "widget-custom-menu-button",
+          "style": "casino-seeall-filter-menu-item-style",
+          "title": "{l10n.jackpot_games}",
+          "detail": {
+            "pageId": "jackpot_games"
+          }
+        },
+        {
+          "visibility": "{dyn.count:exclusive_slot_games}",
+          "uuid": "widget-custom-menu-button",
+          "style": "casino-seeall-filter-menu-item-style",
+          "title": "{i18n.TXTMOB_Exclusive}",
+          "detail": {
+            "pageId": "exclusive_slot_games"
+          }
+        },
+        {
+          "visibility": "{dyn.count:megaways}",
+          "uuid": "widget-custom-menu-button",
+          "style": "casino-seeall-filter-menu-item-style",
+          "title": "{l10n.megaways}",
+          "detail": {
+            "pageId": "megaways"
+          }
+        }
+      ]
+    },
+    {
+      "visibility": "{dyn.count:table_games}",
+      "uuid": "widget-custom-menu",
+      "style": "casino-seeall-filter-menu-style",
+      "catId": "table_games",
+      "lbl": "{l10n.table_games}",
+      "items": [
+        {
+          "visibility": "{dyn.count:table_games}",
+          "uuid": "widget-custom-menu-button",
+          "style": "casino-seeall-filter-menu-item-style",
+          "title": "{i18n.TXTCLI_Popular}",
+          "detail": {
+            "pageId": "table_games"
+          }
+        },
+        {
+          "visibility": "{dyn.count:table_games_mp}",
+          "uuid": "widget-custom-menu-button",
+          "style": "casino-seeall-filter-menu-item-style",
+          "title": "{i18n.TXTMOB_Multi_Player}",
+          "detail": {
+            "pageId": "table_games_mp"
+          }
+        },
+        {
+          "visibility": "{dyn.count:roulette_table}",
+          "uuid": "widget-custom-menu-button",
+          "style": "casino-seeall-filter-menu-item-style",
+          "title": "{i18n.TXTCLI_Roulette}",
+          "detail": {
+            "pageId": "roulette_table"
+          }
+        },
+        {
+          "visibility": "{dyn.count:blackjack_table}",
+          "uuid": "widget-custom-menu-button",
+          "style": "casino-seeall-filter-menu-item-style",
+          "title": "{i18n.TXTCLI_Blackjack}",
+          "detail": {
+            "pageId": "blackjack_table"
+          }
+        },
+        {
+          "visibility": "{dyn.count:poker_table}",
+          "uuid": "widget-custom-menu-button",
+          "style": "casino-seeall-filter-menu-item-style",
+          "title": "{i18n.TXTCLI_Poker}",
+          "detail": {
+            "pageId": "poker_table"
+          }
+        },
+        {
+          "visibility": "{dyn.count:other_table}",
+          "uuid": "widget-custom-menu-button",
+          "style": "casino-seeall-filter-menu-item-style",
+          "title": "{i18n.TXTCLI_Other__games}",
+          "detail": {
+            "pageId": "other_table"
+          }
+        }
+      ]
+    },
+    {
+      "visibility": "{dyn.count:live_dealer}",
+      "uuid": "widget-custom-menu",
+      "style": "casino-seeall-filter-menu-style",
+      "catId": "live_dealer",
+      "lbl": "{l10n.live_dealer}",
+      "items": [
+        {
+          "visibility": "{dyn.count:live_dealer}",
+          "uuid": "widget-custom-menu-button",
+          "style": "casino-seeall-filter-menu-item-style",
+          "title": "{i18n.TXTCLI_Popular}",
+          "detail": {
+            "pageId": "live_dealer",
+            "design": "{cfg.live_casino_tile_design}"
+          }
+        },
+        {
+          "visibility": "{dyn.count:game_shows}",
+          "uuid": "widget-custom-menu-button",
+          "style": "casino-seeall-filter-menu-item-style",
+          "title": "{i18n.TXTWCL_Game_Shows}",
+          "detail": {
+            "pageId": "game_shows",
+            "design": "{cfg.live_casino_tile_design}"
+          }
+        },
+        {
+          "visibility": "{dyn.count:roulette_live_table}",
+          "uuid": "widget-custom-menu-button",
+          "style": "casino-seeall-filter-menu-item-style",
+          "title": "{i18n.TXTCLI_Roulette}",
+          "detail": {
+            "pageId": "roulette_live_table",
+            "design": "{cfg.live_casino_tile_design}"
+          }
+        },
+        {
+          "visibility": "{dyn.count:blackjack_live_table}",
+          "uuid": "widget-custom-menu-button",
+          "style": "casino-seeall-filter-menu-item-style",
+          "title": "{i18n.TXTCLI_Blackjack}",
+          "detail": {
+            "pageId": "blackjack_live_table",
+            "design": "{cfg.live_casino_tile_design}"
+          }
+        },
+        {
+          "visibility": "{dyn.count:baccarat_live_table}",
+          "uuid": "widget-custom-menu-button",
+          "style": "casino-seeall-filter-menu-item-style",
+          "title": "Baccarat & Sic Bo",
+          "detail": {
+            "pageId": "baccarat_live_table",
+            "design": "{cfg.live_casino_tile_design}"
+          }
+        },
+        {
+          "visibility": "{dyn.count:casino_live_poker}",
+          "uuid": "widget-custom-menu-button",
+          "style": "casino-seeall-filter-menu-item-style",
+          "title": "{i18n.TXTCLI_Poker}",
+          "detail": {
+            "pageId": "casino_live_poker",
+            "design": "{cfg.live_casino_tile_design}"
+          }
+        },
+        {
+          "visibility": "{dyn.count:other_live}",
+          "uuid": "widget-custom-menu-button",
+          "style": "casino-seeall-filter-menu-item-style",
+          "title": "{i18n.TXTCLI_Other__games}",
+          "detail": {
+            "pageId": "other_live"
+          }
+        }
+      ]
+    },
+    {
+      "visibility": "{dyn.count:instawin}",
+      "uuid": "widget-custom-menu",
+      "style": "casino-seeall-filter-menu-style",
+      "catId": "instawin",
+      "lbl": "{i18n.TXTWCL_Instant_Win}",
+      "items": [
+        {
+          "visibility": "{dyn.count:instawin}",
+          "uuid": "widget-custom-menu-button",
+          "style": "casino-seeall-filter-menu-item-style",
+          "title": "{i18n.TXTCLI_Popular}",
+          "detail": {
+            "pageId": "instawin"
+          }
+        },
+        {
+          "visibility": "{dyn.count:new_instawin}",
+          "uuid": "widget-custom-menu-button",
+          "style": "casino-seeall-filter-menu-item-style",
+          "title": "{i18n.TXTCLI_New}",
+          "detail": {
+            "pageId": "new_instawin"
+          }
+        },
+        {
+          "visibility": "{dyn.count:scratch_instawin}",
+          "uuid": "widget-custom-menu-button",
+          "style": "casino-seeall-filter-menu-item-style",
+          "title": "{i18n.TXTWCL_Scratch_Cards}",
+          "detail": {
+            "pageId": "scratch_instawin"
+          }
+        }
+      ]
+    }
+  ],
+  "casino_game_category_legal_footers": [
+    {
+      "footerSublicense": "{player.footerSublicenseVegas}",
+      "uuid": "widget-legal-footer",
+      "style": "legal-footer-casino-style"
+    }
+  ],
+  "lobbybar-menu": [
+    {
+      "visibility": [
+        "{spec.mid}",
+        "{static.license:ES|NET!}",
+        "{cfg.lobbyBar}",
+        "{dyn.hsp:ng-casino-promo-banner-disabled!}"
+      ],
+      "style": "navigation-lobby-web-banner-style",
+      "data": {
+        "zone": {
+          "_KEY_": "{static.license:USPA|USNJ|USMI}",
+          "true": "POKERSTARSCASINONGTOPV2",
+          "false": "POKERSTARSCASINONGTOPV3"
+        }
+      }
+    },
+    {
+      "navigation_items": {
+        "_KEY_": "{static.license:USA}",
+        "0": [
+          {
+            "visibility": "true",
+            "title": "{i18n.TXTWCL_My_Casino}",
+            "style": "navigation-lobby-tab-style",
+            "icon": "ic_casino_tab_for_you"
+          },
+          {
+            "visibility": "{dyn.count:slots}",
+            "title": "{i18n.TXTCLI_Slots}",
+            "style": "navigation-lobby-tab-style",
+            "icon": "ic_casino_tab_slots",
+            "catId": "slots"
+          },
+          {
+            "visibility": "{dyn.count:live_dealer}",
+            "title": "{i18n.TXTCLI_Live_Casino}",
+            "style": "navigation-lobby-tab-style",
+            "icon": "ic_casino_tab_live_dealer",
+            "catId": "live_dealer"
+          },
+          {
+            "visibility": "{dyn.count:new_slots}",
+            "title": "{i18n.TXTMOB_New_Games}",
+            "style": "navigation-lobby-tab-style",
+            "icon": "ic_casino_tab_all_games",
+            "catId": "new_slots"
+          },
+          {
+            "visibility": "{dyn.count:table_games}",
+            "title": "{i18n.TXTWCL_Table_Games}",
+            "style": "navigation-lobby-tab-style",
+            "icon": "ic_casino_tab_table_games",
+            "catId": "table_games"
+          }
+        ],
+        "*": [
+          {
+            "visibility": "true",
+            "title": "{i18n.TXTWCL_For_You}",
+            "style": "navigation-lobby-tab-style",
+            "icon": "ic_casino_tab_for_you"
+          },
+          {
+            "visibility": "{dyn.count:all_casino_games}",
+            "title": "{i18n.TXTCLI_All_Games}",
+            "style": "navigation-lobby-tab-style",
+            "icon": "ic_casino_tab_all_games",
+            "catId": "all_casino_games"
+          },
+          {
+            "visibility": "{dyn.count:jackpot_games}",
+            "title": "{i18n.TXTMOB_Jackpots_2}",
+            "style": "navigation-lobby-tab-style",
+            "icon": "ic_casino_tab_jackpot",
+            "catId": "jackpot_games"
+          },
+          {
+            "visibility": "{dyn.count:slots}",
+            "title": "{i18n.TXTMOB_Slot_Games}",
+            "style": "navigation-lobby-tab-style",
+            "icon": "ic_casino_tab_slots",
+            "catId": "slots"
+          },
+          {
+            "visibility": "{dyn.count:live_dealer}",
+            "title": "{i18n.TXTCLI_Live_Casino}",
+            "style": "navigation-lobby-tab-style",
+            "icon": "ic_casino_tab_live_dealer",
+            "catId": "live_dealer"
+          },
+          {
+            "visibility": "{dyn.count:table_games}",
+            "title": "{i18n.TXTMOB_Card_X_Table}",
+            "style": "navigation-lobby-tab-style",
+            "icon": "ic_casino_tab_table_games",
+            "catId": "table_games"
+          },
+          {
+            "visibility": "{dyn.count:new_slots}",
+            "title": "{i18n.TXTMOB_New_Games}",
+            "style": "navigation-lobby-tab-style",
+            "icon": "ic_casino_tab_new_games",
+            "catId": "new_slots"
+          },
+          {
+            "visibility": "{dyn.count:blackjack_table}",
+            "title": "{i18n.TXTCLI_Blackjack}",
+            "style": "navigation-lobby-tab-style",
+            "icon": "ic_casino_tab_blackjack",
+            "catId": "blackjack_table"
+          }
+        ]
+      }
+    }
+  ],
+  "rows": [
+    {
+      "visibility": [
+        "{spec.mid}",
+        "{static.license:ES|NET!}",
+        "{cfg.lobbyBar!}",
+        "{dyn.casinoDisabled!}",
+        "{dyn.hsp:ng-casino-promo-banner-disabled!}"
+      ],
+      "uuid": "widget-lobby-top-cell-web",
+      "style": "lobby-promo-web-widget-style",
+      "data": {
+        "zone": {
+          "_KEY_": "{static.license:USPA|USNJ|USMI}",
+          "true": "POKERSTARSCASINONGTOPV2",
+          "false": "POKERSTARSCASINONGTOPV3"
+        },
+        "topCell": true
+      }
+    },
+    {
+      "visibility": [
+        "{dyn.hsp:ng-casino-mdr-active}",
+        "{player.withVegasBrandingActive!}"
+      ],
+      "uuid": "widget-lobby-cell-icons",
+      "catId": "casino_mdr",
+      "style": "lobby-icons-mosaic-square-style",
+      "mosaicRules": [
+        "211",
+        "112",
+        "1"
+      ],
+      "lbl": "$1,000,000 {i18n.casino_races}",
+      "detail": {
+        "title": "{i18n.TXTCLI_More+}"
+      }
+    },
+    {
+      "visibility": [
+        false,
+        "{static.license:COM|EU|UK|DK|SE}"
+      ],
+      "uuid": "widget-lobby-cell-icons",
+      "catId": "back_of_the_net",
+      "style": "lobby-icons-mosaic-square-narrow-style",
+      "mosaicRules": [
+        "1"
+      ],
+      "lbl": "{l10n.back_of_the_net}",
+      "detail": {
+        "title": "{i18n.TXTCLI_More+}"
+      }
+    },
+    {
+      "uuid": "widget-lobby-cell-icons",
+      "catId": "my_games",
+      "style": "lobby-icons-mosaic-square-narrow-style",
+      "mosaicRules": [
+        "1"
+      ],
+      "lbl": "{l10n.recently_played}",
+      "detail": {
+        "title": "{i18n.TXTCLI_More+}"
+      }
+    },
+    {
+      "visibility": "{dyn.hsp:ng-casino-provider-marketing-enabled}",
+      "uuid": "widget-lobby-cell-icons",
+      "catId": "ng_casino_provider_games",
+      "style": "lobby-icons-mosaic-square-narrow-style",
+      "mosaicRules": [
+        "1"
+      ],
+      "lbl": "{i18n.TXTMOB_New_Games}",
+      "detail": {
+        "title": "{i18n.TXTCLI_More+}"
+      }
+    },
+    {
+      "visibility": "{dyn.hsp:ng-casino-provider-marketing-rw-enabled}",
+      "uuid": "widget-lobby-cell-big-background-icons",
+      "catId": "ng_casino_provider_games",
+      "style": "lobby-ng-casino-provider-widget-mosaic-with-big-background-text-style",
+      "mosaicRules": [
+        "1"
+      ],
+      "lbl": "{i18n.TXTMOB_New_Games}",
+      "detail": {
+        "title": "{i18n.TXTCLI_More+}"
+      }
+    },
+    {
+      "visibility": [
+        "{player.isLoggedIn}",
+        "{dyn.cbg:visible}"
+      ],
+      "uuid": "widget-lobby-sotd",
+      "style": "lobby-sotd-widget-style"
+    },
+    {
+      "visibility": [
+        "{player.isLoggedIn}",
+        "{dyn.cbg:visible_multi}"
+      ],
+      "uuid": "widget-lobby-sotd-multi",
+      "style": "lobby-icons-mosaic-square-style",
+      "catId": "sotd",
+      "mosaicRules": [
+        "2"
+      ],
+      "lbl": "{l10n.sotd}"
+    },
+    {
+      "visibility": "{player.isLoggedIn}",
+      "uuid": "widget-lobby-cell-icons",
+      "catId": "free_spin_bonuses",
+      "style": "lobby-icons-mosaic-square-narrow-style",
+      "mosaicRules": [
+        "1"
+      ],
+      "lbl": "{l10n.free_spin_bonuses}",
+      "detail": {
+        "title": "{i18n.TXTCLI_More+}"
+      }
+    },
+    {
+      "_comment_": "Because you played X",
+      "visibility": [
+        "{player.isLoggedIn}",
+        "{_.withRapid}",
+        "{dyn.hsp:ng-casino-rapid-2-enabled}"
+      ],
+      "uuid": "widget-lobby-cell-icons",
+      "catId": "casino-rapid-2",
+      "style": "lobby-icons-mosaic-square-narrow-style",
+      "mosaicRules": [
+        "1"
+      ],
+      "detail": {
+        "title": "{i18n.TXTCLI_More+}"
+      }
+    },
+    {
+      "_comment_": "We think you'll like",
+      "visibility": [
+        "{player.isLoggedIn}",
+        "{_.withRapid}",
+        "{dyn.hsp:ng-casino-rapid-27-enabled}"
+      ],
+      "uuid": "widget-lobby-cell-icons",
+      "catId": "casino-rapid-27",
+      "style": "lobby-icons-mosaic-square-narrow-style",
+      "mosaicRules": [
+        "1"
+      ],
+      "detail": {
+        "title": "{i18n.TXTMOB_See_All}"
+      }
+    },
+    {
+      "_comment_": "Top games in <country>",
+      "visibility": [
+        "{_.withRapid}",
+        "{dyn.hsp:ng-casino-rapid-19-enabled}"
+      ],
+      "uuid": "widget-lobby-cell-icons",
+      "catId": "casino-rapid-19",
+      "style": "lobby-icons-mosaic-square-narrow-style",
+      "mosaicRules": [
+        "1"
+      ],
+      "detail": {
+        "title": "{i18n.TXTMOB_See_All}"
+      }
+    },
+    {
+      "_comment_": "Trending Now",
+      "visibility": [
+        "{player.isLoggedIn}",
+        "{_.withRapid}",
+        "{dyn.hsp:ng-casino-rapid-3-enabled}"
+      ],
+      "uuid": "widget-lobby-cell-icons",
+      "catId": "casino-rapid-3",
+      "style": "lobby-icons-mosaic-square-narrow-style",
+      "mosaicRules": [
+        "1"
+      ],
+      "detail": {
+        "title": "{i18n.TXTMOB_See_All}"
+      }
+    },
+    {
+      "_comment_": "New for you",
+      "visibility": [
+        "{player.isLoggedIn}",
+        "{_.withRapid}",
+        "{dyn.hsp:ng-casino-rapid-25-enabled}"
+      ],
+      "uuid": "widget-lobby-cell-icons",
+      "catId": "casino-rapid-25",
+      "style": "lobby-icons-mosaic-square-narrow-style",
+      "mosaicRules": [
+        "1"
+      ],
+      "detail": {
+        "title": "{i18n.TXTMOB_See_All}"
+      }
+    },
+    {
+      "visibility": [
+        "{dyn.hsp:ng-seasonal-active}",
+        "{static.license:USPA|USMI|USNJ}",
+        "{dyn.hsp:ng-casino-promo-banner-disabled!}"
+      ],
+      "uuid": "widget-lobby-top-cell-web",
+      "style": "lobby-promo-web-widget-style",
+      "data": {
+        "zone": "POKERSTARSCASINONGSUB1",
+        "topCell": true
+      }
+    },
+    {
+      "visibility": [
+        "{dyn.hsp:ng-seasonal-active}"
+      ],
+      "uuid": "widget-lobby-cell-icons",
+      "catId": "seasonal",
+      "style": "lobby-icons-mosaic-square-narrow-style",
+      "mosaicRules": [
+        "1"
+      ],
+      "lbl": "{l10n.seasonal}",
+      "detail": {
+        "title": "{i18n.TXTCLI_More+}"
+      }
+    },
+    {
+      "visibility": [
+        "{dyn.hsp:ng-seasonal2-active}",
+        "{static.license:USPA|USMI|USNJ}",
+        "{dyn.hsp:ng-casino-promo-banner-disabled!}"
+      ],
+      "uuid": "widget-lobby-top-cell-web",
+      "style": "lobby-promo-web-widget-style",
+      "data": {
+        "zone": "POKERSTARSCASINONGSUB2",
+        "topCell": true
+      }
+    },
+    {
+      "visibility": [
+        "{dyn.hsp:ng-seasonal2-active}"
+      ],
+      "uuid": "widget-lobby-cell-icons",
+      "catId": "seasonal2",
+      "style": "lobby-icons-mosaic-square-narrow-style",
+      "mosaicRules": [
+        "1"
+      ],
+      "lbl": "{l10n.seasonal2}",
+      "detail": {
+        "title": "{i18n.TXTCLI_More+}"
+      }
+    },
+    {
+      "visibility": "{static.license:USPA|USNJ|USMI}",
+      "uuid": "widget-lobby-cell-icons",
+      "catId": "net_ent_showdown",
+      "style": "lobby-icons-mosaic-square-style",
+      "mosaicRules": [
+        "211",
+        "112",
+        "1"
+      ],
+      "lbl": "{l10n.net_ent_showdown}",
+      "detail": {
+        "title": "{i18n.TXTCLI_More}"
+      }
+    },
+    {
+      "visibility": "{static.license:USPA|USMI}",
+      "uuid": "widget-lobby-cell-icons",
+      "catId": "igt_march_mania",
+      "style": "lobby-icons-mosaic-square-style",
+      "mosaicRules": [
+        "211",
+        "112",
+        "1"
+      ],
+      "lbl": "{l10n.igt_march_mania}",
+      "detail": {
+        "title": "{i18n.TXTCLI_More}"
+      }
+    },
+    {
+      "visibility": [
+        "{static.license:USPA|USNJ}",
+        "{spec.mid}"
+      ],
+      "uuid": "widget-lobby-cell-icons",
+      "catId": "table_games",
+      "style": "lobby-icons-mosaic-square-style",
+      "mosaicRules": [
+        "1"
+      ],
+      "lbl": "{l10n.table_games}",
+      "detail": {
+        "title": "{i18n.TXTCLI_More+}"
+      }
+    },
+    {
+      "visibility": [
+        "{app.tablet_device!}"
+      ],
+      "uuid": "widget-lobby-cell-icons",
+      "catId": "game_of_the_week",
+      "style": "lobby-icons-mosaic-square-vertical-no-count-style",
+      "mosaicRules": [
+        "1"
+      ],
+      "lbl": "{l10n.game_of_the_week}",
+      "detail": {
+        "title": "{i18n.TXTCLI_More+}"
+      },
+      "maxItems": 1
+    },
+    {
+      "visibility": "{dyn.betaFeatures}",
+      "uuid": "widget-lobby-cell-big-background-icons",
+      "catId": "slots",
+      "style": "lobby-icons-widget-mosaic-with-big-background-text-style",
+      "mosaicRules": [
+        "1"
+      ],
+      "lbl": "Ronaldo Picks",
+      "detail": {
+        "title": "{i18n.TXTCLI_More+}"
+      }
+    },
+    {
+      "visibility": "{spec.mid}",
+      "uuid": "widget-lobby-cell-icons",
+      "catId": "featured_games",
+      "style": "lobby-icons-mosaic-square-style",
+      "mosaicRules": [
+        "1"
+      ],
+      "lbl": "{l10n.featured_games}",
+      "detail": {
+        "title": "{i18n.TXTCLI_More+}"
+      }
+    },
+    {
+      "visibility": [
+        "{dyn.casinoDisabled!}",
+        "{static.license:USMI}"
+      ],
+      "uuid": "widget-lobby-cell-icons",
+      "catId": "red_wings",
+      "style": "lobby-icons-mosaic-square-style",
+      "mosaicRules": [
+        "1"
+      ],
+      "lbl": "Red Wings Games",
+      "detail": {
+        "title": "{i18n.TXTCLI_More+}"
+      }
+    },
+    {
+      "visibility": [
+        "{static.license:ES|IT}",
+        "{dyn.count:games_global}"
+      ],
+      "uuid": "widget-lobby-cell-icons",
+      "catId": "games_global",
+      "style": "lobby-icons-mosaic-square-narrow-style",
+      "mosaicRules": [
+        "1"
+      ],
+      "lbl": "{l10n.games_global}",
+      "detail": {
+        "title": "{i18n.TXTCLI_More+}"
+      }
+    },
+    {
+      "visibility": "{static.license:USNJ|USPA|USMI}",
+      "uuid": "widget-lobby-cell-icons",
+      "catId": "rapid_rewards",
+      "style": "lobby-icons-mosaic-square-narrow-style",
+      "mosaicRules": [
+        "1"
+      ],
+      "lbl": "{l10n.rapid_rewards}",
+      "detail": {
+        "title": "{i18n.TXTCLI_More+}"
+      }
+    },
+    {
+      "visibility": "{static.license:USNJ|USPA|USMI!}",
+      "uuid": "widget-lobby-cell-icons",
+      "catId": "halloween",
+      "style": "lobby-icons-mosaic-square-style",
+      "mosaicRules": [
+        "1"
+      ],
+      "lbl": "{l10n.trick_or_treat}",
+      "detail": {
+        "title": "{i18n.TXTCLI_More+}"
+      }
+    },
+    {
+      "visibility": false,
+      "uuid": "widget-lobby-cell-icons",
+      "catId": "christmas",
+      "style": "lobby-icons-mosaic-square-style",
+      "mosaicRules": [
+        "1"
+      ],
+      "lbl": "{l10n.a_christmas_spin}",
+      "detail": {
+        "title": "{i18n.TXTCLI_More+}"
+      }
+    },
+    {
+      "visibility": "{dyn.hsp:ng-epic-christmas-enabled}",
+      "uuid": "widget-lobby-cell-icons",
+      "catId": "epic_christmas",
+      "style": "lobby-icons-mosaic-square-narrow-style",
+      "mosaicRules": [
+        "1"
+      ],
+      "lbl": "{l10n.epic_christmas}",
+      "detail": {
+        "title": "{i18n.TXTCLI_More+}"
+      }
+    },
+    {
+      "visibility": [
+        "{dyn.casinoDisabled!}",
+        "{static.license:RO}"
+      ],
+      "uuid": "widget-lobby-cell-icons",
+      "catId": "egt_slots",
+      "style": "lobby-icons-mosaic-square-style",
+      "mosaicRules": [
+        "1111",
+        "1",
+        "211"
+      ],
+      "lbl": "EGT",
+      "detail": {
+        "title": "{i18n.TXTMOB_See_All}"
+      }
+    },
+    {
+      "visibility": [
+        "{static.license:UK|IT|COM|ES|EU!}",
+        "{spec.mid}"
+      ],
+      "uuid": "widget-lobby-cell-icons",
+      "catId": "new_slots",
+      "style": "lobby-icons-mosaic-square-style",
+      "mosaicRules": [
+        "1",
+        "1111",
+        "1111",
+        "1",
+        "1"
+      ],
+      "lbl": "{l10n.new_slots}",
+      "detail": {
+        "title": "{i18n.TXTCLI_More+}"
+      }
+    },
+    {
+      "visibility": false,
+      "uuid": "widget-lobby-cell-icons",
+      "catId": "creepy_new",
+      "style": "lobby-icons-mosaic-square-narrow-style",
+      "mosaicRules": [
+        "1"
+      ],
+      "lbl": "{l10n.creepy_new}",
+      "detail": {
+        "title": "{i18n.TXTCLI_More+}"
+      }
+    },
+    {
+      "visibility": "{dyn.hsp:ng-must-go-widget}",
+      "uuid": "widget-lobby-must-go-jackpots",
+      "catId": "must_drop_games",
+      "orientation": "{dyn.orientation}",
+      "lbl": "Must Go Jackpot",
+      "style": "lobby-widget-jackpot-must-go-style",
+      "mosaicRules": [
+        "1"
+      ],
+      "detail": {
+        "title": {
+          "_KEY_": "{app.device}",
+          "*": "{i18n.TXTCLI_More}",
+          "tablet": ""
+        }
+      }
+    },
+    {
+      "visibility": [
+        "{spec.mid}",
+        "{static.license:EU|RO}"
+      ],
+      "uuid": "widget-lobby-cell-big-background-icons",
+      "catId": "daily_drops_and_wins",
+      "style": "lobby-daily-drops-widget-mosaic-with-big-background-text-style",
+      "mosaicRules": [
+        "1"
+      ],
+      "lbl": "{l10n.daily_drops_and_wins}",
+      "detail": {
+        "title": "{i18n.TXTCLI_More+}"
+      }
+    },
+    {
+      "visibility": "{dyn.or={cfg.lobbyBar!}|{static.license:USA}}",
+      "uuid": "widget-lobby-cell-icons",
+      "catId": "slots",
+      "style": "lobby-icons-mosaic-square-style",
+      "mosaicRules": [
+        "1111",
+        "211",
+        "1111",
+        "1111",
+        "112",
+        "1"
+      ],
+      "lbl": "{l10n.slots}",
+      "detail": {
+        "title": "{i18n.TXTCLI_More+}"
+      }
+    },
+    {
+      "visibility": "{player.casinoRacesVisible}",
+      "uuid": "widget-lobby-cell-divider",
+      "style": "lobby-noline-divider-widget-style"
+    },
+    {
+      "visibility": "{player.casinoRacesVisible}",
+      "uuid": "casino-races-lobby-widget",
+      "style": "@lobby-casino-races-widget-style"
+    },
+    {
+      "visibility": [
+        "{dyn.or={cfg.lobbyBar!}|{static.license:DK|SE}}",
+        "{player.casinoLiveGamesVisible}",
+        "{spec.mid}"
+      ],
+      "uuid": "widget-lobby-cell-icons",
+      "catId": "live_dealer",
+      "style": "poster-icons-cell-style",
+      "mosaicRules": [
+        "6"
+      ],
+      "lbl": "{i18n.TXTCLI_Live_Casino}",
+      "detail": {
+        "title": "{i18n.TXTCLI_More+}",
+        "design": "{cfg.live_casino_tile_design}"
+      }
+    },
+    {
+      "visibility": [
+        "{static.license:UK}",
+        "{dyn.count:fishing}"
+      ],
+      "uuid": "widget-lobby-cell-icons",
+      "catId": "fishing",
+      "style": "poster-icons-cell-style",
+      "mosaicRules": [
+        "6"
+      ],
+      "_comment_": "TODO: i18n",
+      "lbl": "Fishing Reels",
+      "detail": {
+        "title": "{i18n.TXTCLI_More+}"
+      }
+    },
+    {
+      "visibility": [
+        "{dyn.count:roulette_live_table}",
+        "{static.license:ES}",
+        "{dyn.casinoDisabled!}"
+      ],
+      "uuid": "widget-lobby-cell-icons",
+      "catId": "roulette_live_table",
+      "style": "poster-icons-cell-style",
+      "mosaicRules": [
+        "6"
+      ],
+      "lbl": "{i18n.TXTCLI_Roulette}",
+      "detail": {
+        "title": "{i18n.TXTCLI_More+}"
+      }
+    },
+    {
+      "visibility": "{static.license:USPA|USMI|USNJ}",
+      "uuid": "widget-lobby-cell-icons",
+      "catId": "huge_multipliers",
+      "style": "lobby-icons-mosaic-square-style",
+      "mosaicRules": [
+        "211",
+        "112",
+        "1"
+      ],
+      "lbl": "{l10n.huge_multipliers}",
+      "detail": {
+        "title": "{i18n.TXTCLI_More+}"
+      }
+    },
+    {
+      "visibility": [
+        "{dyn.casinoDisabled!}",
+        "{static.license:USA}"
+      ],
+      "uuid": "widget-lobby-cell-icons",
+      "catId": "slingo",
+      "style": "lobby-icons-mosaic-square-style",
+      "mosaicRules": [
+        "1"
+      ],
+      "lbl": "Slingo",
+      "detail": {
+        "title": "{i18n.TXTCLI_More+}"
+      }
+    },
+    {
+      "visibility": "{static.license:DK|SE|USA}",
+      "uuid": "widget-lobby-cell-icons",
+      "catId": "exclusive_slot_games",
+      "style": "lobby-icons-mosaic-square-style",
+      "mosaicRules": [
+        "1",
+        "1",
+        "1",
+        "211",
+        "112"
+      ],
+      "lbl": "{l10n.exclusive_slot_games}",
+      "detail": {
+        "title": "{i18n.TXTCLI_More+}"
+      }
+    },
+    {
+      "visibility": "{static.license:USPA|USMI|USNJ}",
+      "uuid": "widget-lobby-cell-icons",
+      "catId": "live_dealer",
+      "style": {
+        "_KEY_": "{cfg.live_casino_tile_design}",
+        "live_casino": "lobby-icons-mosaic-square-live-casino-style",
+        "*": "lobby-icons-mosaic-square-style"
+      },
+      "mosaicRules": {
+        "_KEY_": "{cfg.live_casino_tile_design}",
+        "live_casino": [
+          "6"
+        ],
+        "*": [
+          "1"
+        ]
+      },
+      "lbl": "{i18n.TXTCLI_Live_Casino}",
+      "detail": {
+        "title": "{i18n.TXTCLI_More+}",
+        "design": "{cfg.live_casino_tile_design}"
+      }
+    },
+    {
+      "visibility": "{static.license:USPA|USMI|USNJ}",
+      "uuid": "widget-lobby-cell-icons",
+      "catId": "space",
+      "style": "lobby-icons-mosaic-square-narrow-style",
+      "mosaicRules": [
+        "1"
+      ],
+      "lbl": "{l10n.space}",
+      "detail": {
+        "title": "{i18n.TXTCLI_More+}"
+      }
+    },
+    {
+      "uuid": "widget-lobby-cell-icons",
+      "catId": "jackpot_games",
+      "style": "lobby-icons-mosaic-square-style",
+      "mosaicRules": [
+        "1",
+        "1111",
+        "1",
+        "1"
+      ],
+      "lbl": "{l10n.jackpot_games}",
+      "detail": {
+        "title": "{i18n.TXTCLI_More+}"
+      }
+    },
+    {
+      "visibility": "{dyn.hsp:ng-spooky-slots-enabled}",
+      "uuid": "widget-lobby-cell-icons",
+      "catId": "spooky_slots",
+      "style": "lobby-icons-mosaic-square-narrow-style",
+      "mosaicRules": [
+        "1"
+      ],
+      "lbl": "{l10n.spooky_slots}",
+      "detail": {
+        "title": "{i18n.TXTCLI_More+}"
+      }
+    },
+    {
+      "visibility": [
+        "{cfg.lobbyBar!}",
+        "{spec.mid}"
+      ],
+      "uuid": "widget-lobby-cell-icons",
+      "catId": "table_games",
+      "style": "lobby-icons-mosaic-square-style",
+      "mosaicRules": [
+        "22",
+        "112",
+        "112",
+        "1",
+        "22"
+      ],
+      "lbl": "{l10n.table_games}",
+      "detail": {
+        "title": "{i18n.TXTCLI_More+}"
+      }
+    },
+    {
+      "visibility": "{player.withPlayMoneyGames}",
+      "uuid": "widget-lobby-cell-divider",
+      "style": "lobby-noline-divider-widget-style"
+    },
+    {
+      "visibility": [
+        "{player.withPlayMoneyGames}",
+        "{static.license:IT}"
+      ],
+      "uuid": "widget-lobby-image",
+      "style": "lobby-image-widget-style",
+      "data": {
+        "uri": "{cfg.cdn}/starscasino/android/public/promo/pff/yellow18/pc_header_01_{app.device}_{player.sublicenseVegas}{app.retina}.jpg"
+      }
+    },
+    {
+      "visibility": "{player.withPlayMoneyGames}",
+      "uuid": "widget-lobby-cell-icons",
+      "catId": "pff_slots",
+      "style": "lobby-icons-mosaic-2x1-style",
+      "mosaicRules": [
+        "2"
+      ],
+      "lbl": "{l10n.pff_slots}",
+      "detail": {
+        "title": "{i18n.TXTCLI_More+}"
+      }
+    },
+    {
+      "visibility": "{static.license:NET}",
+      "uuid": "widget-lobby-cell-icons",
+      "catId": "pff_casino_poker",
+      "style": "lobby-icons-mosaic-square-style",
+      "mosaicRules": [
+        "211",
+        "112"
+      ],
+      "lbl": "{l10n.video_poker}",
+      "detail": {
+        "title": "{i18n.TXTCLI_More+}"
+      }
+    },
+    {
+      "visibility": "{player.withPlayMoneyGames}",
+      "uuid": "widget-lobby-cell-icons",
+      "catId": "pff_table_games",
+      "style": "lobby-icons-mosaic-2x1-style",
+      "mosaicRules": [
+        "2"
+      ],
+      "lbl": "{l10n.pff_table_games}",
+      "detail": {
+        "title": "{i18n.TXTCLI_More+}"
+      }
+    },
+    {
+      "visibility": [
+        "{static.brand:SC}",
+        "{static.withPoker}"
+      ],
+      "uuidRef": "{static.uuid}",
+      "uuid": "widget-lobby-cell-divider",
+      "style": "lobby-noline-divider-widget-style"
+    },
+    {
+      "visibility": [
+        "{static.brand:SC}",
+        "{dyn.casinoDisabled}"
+      ],
+      "uuid": "widget-lobby-outage",
+      "style": "casino_banner_widget"
+    },
+    {
+      "visibility": [
+        "{static.brand:SC}",
+        "{dyn.casinoDisabled}"
+      ],
+      "uuidRef": "{static.uuid}",
+      "uuid": "widget-lobby-cell-divider",
+      "style": "lobby-noline-divider-widget-style"
+    },
+    {
+      "visibility": [
+        "{dyn.or=dyn.poker:ringGamesLobbyDown|dyn.poker:mainLobbyDown}",
+        "{static.brand:SC}",
+        "{static.withPoker}"
+      ],
+      "uuid": "widget-poker-lobby-warning",
+      "style": "warning-widget-style",
+      "title": {
+        "_KEY_": [
+          "{dyn.poker:ringGamesLobbyDown}",
+          "{dyn.poker:mainLobbyDown}"
+        ],
+        "*": "TXTMOB_Ring_Games_and_Tournaments_are_ELL",
+        "0": {
+          "_KEY_": "{dyn.poker:ringGamesLobbyDown}",
+          "*": "TXTMOB_Ring_Games_are_currently_not_a_ELL",
+          "0": "TXTMOB_Tournaments_are_currently_not__ELL"
+        }
+      },
+      "message": "TXTCLI_We_deal_millions_of_hands_per__ELL"
+    },
+    {
+      "visibility": [
+        "{static.brand:SC}",
+        "{static.withPoker}"
+      ],
+      "uuid": "widget-lobby-image",
+      "style": "lobby-image-widget-style",
+      "data": {
+        "uri": {
+          "_KEY_": "{static.license:USMI}",
+          "0": "{cfg.cdn}/pokerstars/android/public/headers/poker_header_{app.device}_en{app.retina}.jpg",
+          "*": "{cfg.cdn}/pokerstars/android/public/headers/poker_header_usmi_{app.device}_en{app.retina}.jpg"
+        }
+      }
+    },
+    {
+      "visibility": [
+        "{player.isLoggedIn}",
+        "{static.brand:SC}",
+        "{static.withPoker}"
+      ],
+      "uuid": "widget-lobby-cell-icons",
+      "catId": "poker-currentlyplaying_all",
+      "style": "pkr-lobby-horizontal-icons-style",
+      "mosaicRules": [
+        "4"
+      ],
+      "lbl": "{i18n.TXTCLI_My_Games}",
+      "detail": {
+        "title": "{i18n.TXTMOB_See_All}",
+        "primaryCat": false
+      }
+    },
+    {
+      "visibility": [
+        "{static.brand:SC}",
+        "{static.withPoker}"
+      ],
+      "uuid": "widget-lobby-cell-icons",
+      "catId": "poker-sagnlhe",
+      "style": "pkr-lobby-horizontal-icons-style",
+      "mosaicRules": [
+        "4"
+      ],
+      "lbl": "{i18n.TXTMOB_Spin_X_Gos}",
+      "detail": {
+        "title": "{i18n.TXTMOB_See_All}",
+        "primaryCat": true
+      }
+    },
+    {
+      "visibility": [
+        "{static.brand:SC}",
+        "{static.withPoker}"
+      ],
+      "uuid": "widget-lobby-cell-icons",
+      "catId": "poker-sngnlhe",
+      "style": "pkr-lobby-horizontal-icons-style",
+      "mosaicRules": [
+        "4"
+      ],
+      "lbl": "{i18n.TXTMOB_HoldXem_Sit_X_Gos}",
+      "detail": {
+        "title": "{i18n.TXTMOB_See_All}",
+        "primaryCat": true
+      }
+    },
+    {
+      "uuid": "widget-lobby-cell-divider",
+      "style": "lobby-noline-divider-widget-style"
+    },
+    {
+      "footerSublicense": "{player.footerSublicenseVegas}",
+      "uuid": "widget-legal-footer",
+      "style": "legal-footer-casino-style"
+    }
+  ]
+}
